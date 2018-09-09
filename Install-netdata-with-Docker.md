@@ -1,3 +1,8 @@
+## :warning: WARNING :warning: 
+
+Due to https://github.com/firehol/netdata/pull/3995 we are running netdata in docker with an ENTRYPOINT directive, not a COMMAND directive. Please adapt your execution scripts accordingly.
+More information about ENTRYPOINT vs COMMAND is presented by goinbigdata [here](http://goinbigdata.com/docker-run-vs-cmd-vs-entrypoint/) and by docker docs [here](https://docs.docker.com/engine/reference/builder/#understand-how-cmd-and-entrypoint-interact)
+
 ## Limitations
 
 Running netdata in a container can limit its capabilities. Some data is not accessible or not as detailed as when running netdata on the host.
@@ -39,85 +44,67 @@ services:
       - /var/run/docker.sock:/var/run/docker.sock:ro
 ```
 
+### Docker container names resolution
+
+If you want to have your container names resolved by netdata it needs to have access to docker group. To achive that just add environment variable `PGID=999` to netdata container, where `999` is a docker group id from your host. This number can be found by running:
+```bash
+grep docker /etc/group | awk -F ':' '{print $3}'
+```
+
 ## Install Netdata using Docker Compose with SSL/TLS enabled http proxy
 
-You can use use the following docker-compose.yml file to run netdata with docker.
-
-Designed to be used together with [letsencrypt-nginx-proxy-companion](https://github.com/evertramos/docker-compose-letsencrypt-nginx-proxy-companion) by Evert Ramos
-
-Replace the Domains and Email-Adress for Letsencrypt before starting.
+You can use use the following docker-compose.yml and Caddyfile files to run netdata with docker.
+Replace the Domains and email address for Letsencrypt before starting.
 
 ### Prerequisites
 * [Docker](https://docs.docker.com/install/#server)
 * [Docker Compose](https://docs.docker.com/compose/install/)
-* [letsencrypt-nginx-proxy-companion](https://github.com/evertramos/docker-compose-letsencrypt-nginx-proxy-companion)
 * Domain configured in DNS pointing to host.
 
-start with `docker-compose up -d` (after starting proxy!)
+### Caddyfile
+
+This file needs to be placed in /opt with nams Caddyfile. Here you customize your domain and you need to provide your email address to obtain Letsencrypt certificate.
+Certificate renewal will happen automatically and will be executed internally by caddy server.
+
+```
+netdata.example.org {
+  proxy / netdata:19999
+  tls admin@example.org
+}
+```
 
 ### docker-compose.yml
+
+After setting Caddyfile run this with `docker-compose up -d` to have fully functioning netdata setup behind HTTP reverse proxy.
+
 ```yaml
-# docker-compose.yml
-# netdata in docker container with access to host network (for network metrics).
-# for use with letsencrypt-nginx-proxy-companion by Evert Ramos
-# https://github.com/evertramos/docker-compose-letsencrypt-nginx-proxy-companion
-# uses socat to proxy netdata to reverse proxy
-# a separate network is defined to bind netdata to a fix ip address
-# this ip address is used for the socat target
-#
 version: '3'
+volumes:
+  caddy:
+
 services:
+  caddy:
+    image: abiosoft/caddy
+    ports:
+      - 80:80
+      - 443:443
+    volumes:
+      - /opt/Caddyfile:/etc/Caddyfile
+      - caddy:/root/.caddy
+    environment:
+      ACME_AGREE: 'true'
   netdata:
+    restart: always
+    hostname: netdata.example.org
     image: firehol/netdata
-    hostname: example.com # set to fqdn of host
     cap_add:
       - SYS_PTRACE
     volumes:
       - /proc:/host/proc:ro
       - /sys:/host/sys:ro
       - /var/run/docker.sock:/var/run/docker.sock:ro
-      #- ./netdata.conf:/etc/netdata.conf:ro
-    security_opt:
-      - apparmor=unconfined
-      - seccomp=unconfined
-    logging:
-      driver: "json-file"
-      options:
-        max-size: "50m"
-        max-file: "1"
-    network_mode: host
-    command:  /usr/sbin/netdata -D -s /host -p 19999 -i 192.168.88.1
-
-  socat:
-    image: alpine/socat:latest
-    environment:
-      - VIRTUAL_HOST=netdata.example.com
-      - LETSENCRYPT_HOST=netdata.example.com
-      - LETSENCRYPT_EMAIL=your_email@domain.com
-      - VIRTUAL_PORT=19999
-    entrypoint: socat TCP-LISTEN:19999,nodelay,fork,reuseaddr TCP:192.168.88.1:19999
-    expose:
-      - 19999
-    networks:
-      - webproxy
-      - netdata
-
-networks:
-  webproxy:
-    external:
-      name: webproxy
-  netdata:
-    driver: bridge
-    ipam:
-      driver: default
-      config:
-        - subnet: 192.168.88.0/24
 ```
 
 ### Restrict access with basic auth
 
-[letsencrypt-nginx-proxy-companion](https://github.com/evertramos/docker-compose-letsencrypt-nginx-proxy-companion) comes with **automatic basic auth support.**
-
-Just add a htpasswd file at `./data/htpasswd/netdata.example.com` in the _webproxy_ project!
-https://github.com/jwilder/nginx-proxy#basic-authentication-support
-
+You can restrict access by following [official caddy guide](https://caddyserver.com/docs/basicauth) and adding lines to Caddyfile.
