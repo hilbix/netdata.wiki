@@ -31,6 +31,9 @@ You can run the following command by hand, to test alarms configuration:
 # become user netdata
 su -s /bin/bash netdata
 
+# enable debugging info on the console
+export NETDATA_ALARM_NOTIFY_DEBUG=1
+
 # send test alarms to sysadmin
 /usr/libexec/netdata/plugins.d/alarm-notify.sh test
 
