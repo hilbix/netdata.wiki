@@ -48,7 +48,7 @@ services:
 
 If you want to have your container names resolved by netdata it needs to have access to docker group. To achive that just add environment variable `PGID=999` to netdata container, where `999` is a docker group id from your host. This number can be found by running:
 ```bash
-grep docker /etc/group | awk -F ':' '{print $3}'
+grep docker /etc/group | cut -d ':' -f 3
 ```
 
 ## Install Netdata using Docker Compose with SSL/TLS enabled http proxy
