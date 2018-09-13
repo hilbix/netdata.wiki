@@ -7,7 +7,7 @@ To collect non-system metrics, netdata supports a plugin architecture. The follo
 - **[Web Logs](#web-log-parsers)**, such as apache, nginx, lighttpd, gunicorn, squid access logs, apache cache.log
 - **[Load Balancers](#load-balancers)**, like haproxy
 - **[Message Brokers](#message-brokers)**, like rabbitmq, beanstalkd
-- **[Database Servers](#database-servers)**, such as mysql, mariadb, postgres, couchdb, mongodb
+- **[Database Servers](#database-servers)**, such as mysql, mariadb, postgres, couchdb, mongodb, rethinkdb
 - **[Social Sharing Servers](#social-sharing-servers)**, like retroshare
 - **[Proxy Servers](#proxy-servers)**, like squid
 - **[HTTP accelerators](#http-accelerators)**, like varnish cache
