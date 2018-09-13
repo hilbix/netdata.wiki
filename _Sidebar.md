@@ -148,6 +148,7 @@ Notes on memory management
 * [puppet](https://github.com/firehol/netdata/tree/master/python.d#puppet)
 * [rabbitmq](https://github.com/firehol/netdata/tree/master/python.d#rabbitmq)
 * [redis](https://github.com/firehol/netdata/tree/master/python.d#redis)
+* [rethinkdb](https://github.com/firehol/netdata/tree/master/python.d#rethinkdb)
 * [retroshare](https://github.com/firehol/netdata/tree/master/python.d#retroshare)
 * [sensors](https://github.com/firehol/netdata/tree/master/python.d#sensors)
 * [spigotmc](https://github.com/firehol/netdata/tree/master/python.d#spigotmc)
