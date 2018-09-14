@@ -213,7 +213,7 @@ Netdata is stable. We use it on production systems without any issues.
 
 Yeap! Check the [releases page](https://github.com/firehol/netdata/releases).
 
-## Why you wrote data collection?
+## Why did you write another data collector system?
 
 Well... there are plenty of data collectors already. But we have one or more of the following problems with them:
 
