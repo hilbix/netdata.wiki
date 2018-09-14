@@ -41,7 +41,7 @@ A few months ago, when [I decided to let the netdata users decide the features t
 
 I think I get it now.
 
-Health monitoring is problematic for most people. I have not seen a single sys-adm or dev-op totaly happy with the tools he/she has.
+Health monitoring is problematic for most people. I have not seen a single sys-admin or dev-op totally happy with the tools he/she has.
 
 So, I decided to build a health monitoring system in netdata that will overcome most of the problems other systems have:
 
@@ -63,7 +63,7 @@ Then we come to configuration. All of you that use netdata already, know I hate 
 
 So, netdata comes with pre-defined alarms for detecting the most common problems. Out of the box:
 
-- it will trigger alarms when the applications it monitors stop
+- it will trigger alarms when the applications it monitors stops
 - it will detect network interfaces errors
 - it will detect disks not catching up with the load they are offered
 - it will detect low disk space on any disk
@@ -74,4 +74,4 @@ Even when you need to configure alarms by hand, netdata offers **Alarm Templates
 
 netdata also offers **Context Based Variables**. When you configure an alarm to a chart, netdata automatically brings you as variables all the chart dimensions and all the dimensions and alarms of the charts that belong to the same family (e.g. family = `eth0` or `sda` or `mysql server 1`). This creates a context where similar things are available to be used with their "first" name.
 
-netdata alarms are based on **expressions**. These expressions can use data from any chart, any dimension, any metric. If you want, you can correlate the backlog of the disk, to the number of database queries, to the packets rate of a network interface, to number of requests to a web server. This together with poweful **database lookup and reduce functions** allow you to create alarms for everything imaginable.
+netdata alarms are based on **expressions**. These expressions can use data from any chart, any dimension, any metric. If you want, you can correlate the backlog of the disk, to the number of database queries, to the packets rate of a network interface, to number of requests to a web server. This together with powerful **database lookup and reduce functions** allow you to create alarms for everything imaginable.
