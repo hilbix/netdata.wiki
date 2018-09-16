@@ -181,7 +181,7 @@ package|description
 :-----:|-----------
 `bash`|for shell plugins and **alarm notifications**
 `curl`|for shell plugins and **alarm notifications**
-`iproute`|for monitoring **Linux traffic QoS**
+`iproute` or `iproute2`|for monitoring **Linux traffic QoS**<br/>use `iproute2` if `iproute` reports as not available or obsolete
 `python`|for most of the external plugins
 `python-yaml`|used for monitoring **beanstalkd**
 `python-beanstalkc`|used for monitoring **beanstalkd**
