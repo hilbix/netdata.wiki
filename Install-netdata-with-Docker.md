@@ -38,6 +38,8 @@ services:
       - 19999:19999
     cap_add:
       - SYS_PTRACE
+    security_opt:
+      - apparmor:unconfined
     volumes:
       - /proc:/host/proc:ro
       - /sys:/host/sys:ro
@@ -99,6 +101,8 @@ services:
     image: firehol/netdata
     cap_add:
       - SYS_PTRACE
+    security_opt:
+      - apparmor:unconfined
     volumes:
       - /proc:/host/proc:ro
       - /sys:/host/sys:ro
