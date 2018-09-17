@@ -23,6 +23,7 @@ docker run -d --name=netdata \
   -v /sys:/host/sys:ro \
   -v /var/run/docker.sock:/var/run/docker.sock:ro \
   --cap-add SYS_PTRACE \
+  --security-opt apparmor=unconfined \
   firehol/netdata
 ```
 
