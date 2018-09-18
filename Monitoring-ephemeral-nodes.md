@@ -11,7 +11,7 @@ Auto-scaling detects the need for additional resources and boots VMs on demand, 
 
 What a fantastic feature for controlling infrastructure costs! Pay only for what you need for the time you need it!
 
-In auto-scaling, all servers are ephemeral, they live for just of few hours. Every VM is a brand new instance of the application, that was automatically created based on a template.
+In auto-scaling, all servers are ephemeral, they live for just a few hours. Every VM is a brand new instance of the application, that was automatically created based on a template.
 
 So, how can we monitor them? How can we be sure that everything is working as expected on all of them?
 
