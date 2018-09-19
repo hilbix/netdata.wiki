@@ -149,19 +149,19 @@ Of course, there are many more methods you could use to protect netdata:
 
 ## registry or how to not send any information to a third party server
 
-the default configuration uses a public registry under registry.my-netdata.io (more information about the registry here: [mynetdata-menu-item](https://github.com/firehol/netdata/wiki/mynetdata-menu-item) ). please be aware if you use that public registry you submit at least the following information to a third party server, which might violate your security policies: 
-- your public ip where the browser runs
-- the url where you open the web-ui in the browser (via http request referer)
-- the hostnames of the netdata servers
+The default configuration uses a public registry under registry.my-netdata.io (more information about the registry here: [mynetdata-menu-item](https://github.com/firehol/netdata/wiki/mynetdata-menu-item) ). Please be aware that if you use that public registry, you submit at least the following information to a third party server, which might violate your security policies: 
+- Your public ip where the browser runs
+- The url where you open the web-ui in the browser (via http request referer)
+- The hostnames of the netdata servers
 
-you're highly advised to run your own registry which is pretty simple to do:
-- if you have just one netdata web-ui turn on registry and set the url of that web-ui as "registry to announce"
+You are able to run your own registry, which is pretty simple to do:
+- If you have just one netdata web-ui, turn on registry and set the url of that web-ui as "registry to announce"
 ```
 [registry]
 enabled = yes
 registry to announce = URL_OF_THE_NETDATA_WEB-UI
 ```
-- if you run multiple netdata servers with web-ui you need to define one as registry. on that node activate the registry and setting its url as "registry to announce". on all other nodes do not enable the registry but define the same url.
+- If you run multiple netdata servers with web-ui, you need to define one as registry. On that node activate the registry and setting its url as "registry to announce". On all other nodes do not enable the registry but define the same url.
 
 restart netdata and check with developer tools of your browser which registry is called.
 
