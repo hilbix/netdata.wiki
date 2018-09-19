@@ -147,9 +147,9 @@ Of course, there are many more methods you could use to protect netdata:
 
 - install all your netdata in **headless data collector** mode, forwarding all metrics in real-time to a master netdata server, which will be protected with authentication using an nginx server running locally at the master netdata server. This requires more resources (you will need a bigger master netdata server), but does not require any firewall changes, since all the slave netdata servers will not be listening for incoming connections.
 
-## registry or how to not send any information to a thirdparty server
+## registry or how to not send any information to a third party server
 
-the default configuration uses a public registry under registry.my-netdata.io (more information about the registry here: [mynetdata-menu-item](https://github.com/firehol/netdata/wiki/mynetdata-menu-item) ). please be aware if you use that public registry you submit at least following informations to a thirdparty server which might violates your policies: 
+the default configuration uses a public registry under registry.my-netdata.io (more information about the registry here: [mynetdata-menu-item](https://github.com/firehol/netdata/wiki/mynetdata-menu-item) ). please be aware if you use that public registry you submit at least the following information to a third party server, which might violate your security policies: 
 - your public ip where the browser runs
 - the url where you open the web-ui in the browser (via http request referer)
 - the hostnames of the netdata servers
