@@ -51,7 +51,7 @@ bash <(curl -Ss https://my-netdata.io/kickstart.sh)
 # or
 
 # install required packages for all netdata plugins
-bash <(curl -Ss https://my-netdata.io/kickstart.sh) all
+bash <(curl -Ss https://my-netdata.io/kickstart.sh) netdata-all
 ```
 
 The above:
