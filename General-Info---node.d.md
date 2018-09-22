@@ -12,7 +12,7 @@ In some older systems, the package named `node` is not node.js. It is a terminal
 
 ## configuring `node.d.plugin`
 
-`node.d.plugin` can work even without any configuration. Its default configuration file is [/etc/netdata/node.d.conf](https://github.com/firehol/netdata/blob/master/conf.d/node.d.conf).
+`node.d.plugin` can work even without any configuration. Its default configuration file is [/etc/netdata/node.d.conf](https://github.com/netdata/netdata/blob/master/conf.d/node.d.conf).
 
 ## debugging modules written for node.d.plugin
 
@@ -168,4 +168,4 @@ The `service` object defines a set of functions to allow you send information to
 
 ---
 
-*FIXME: document an operational node.d.plugin data collector - the best example is the [snmp collector](https://github.com/firehol/netdata/blob/master/node.d/snmp.node.js)*
+*FIXME: document an operational node.d.plugin data collector - the best example is the [snmp collector](https://github.com/netdata/netdata/blob/master/node.d/snmp.node.js)*

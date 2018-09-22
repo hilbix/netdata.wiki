@@ -63,7 +63,7 @@ In the next section, we will cover how to monitor and chart these exposed stats 
 
 ### Using netdata go_expvar module
 
-The `go_expvar` module is disabled by default. To enable it, edit the [`python.d.conf`](https://github.com/firehol/netdata/blob/master/conf.d/python.d.conf) file found in the netdata config dir (`/etc/netdata/` by default), and change the `go_expvar` variable to `yes`:
+The `go_expvar` module is disabled by default. To enable it, edit the [`python.d.conf`](https://github.com/netdata/netdata/blob/master/conf.d/python.d.conf) file found in the netdata config dir (`/etc/netdata/` by default), and change the `go_expvar` variable to `yes`:
 
 ```
 # Enable / Disable python.d.plugin modules
@@ -79,7 +79,7 @@ go_expvar: yes
 ...
 ```
 
-Next, we need to edit the module configuration file (found at [`/etc/netdata/python.d/go_expvar.conf`](https://github.com/firehol/netdata/blob/master/conf.d/python.d/go_expvar.conf) by default). The module configuration consists of jobs, where each job can be used to monitor a separate Go application. Let's see a sample job configuration:
+Next, we need to edit the module configuration file (found at [`/etc/netdata/python.d/go_expvar.conf`](https://github.com/netdata/netdata/blob/master/conf.d/python.d/go_expvar.conf) by default). The module configuration consists of jobs, where each job can be used to monitor a separate Go application. Let's see a sample job configuration:
 
 ```
 # /etc/netdata/python.d/go_expvar.conf
@@ -129,12 +129,12 @@ The `extra_charts` variable is a YaML list of netdata chart definitions. Each ch
     options:    a key-value mapping of chart options
     lines:      a list of line definitions
 
-**Note: please do not use dots in the chart or line ID field. See [this issue](https://github.com/firehol/netdata/pull/1902#issuecomment-284494195) for explanation.**
+**Note: please do not use dots in the chart or line ID field. See [this issue](https://github.com/netdata/netdata/pull/1902#issuecomment-284494195) for explanation.**
 
 Please see these two links to the official netdata documentation for more information about the values:
 
-- [External plugins - charts](https://github.com/firehol/netdata/wiki/External-Plugins#chart)
-- [Chart variables](https://github.com/firehol/netdata/wiki/How-to-write-new-module#global-variables-order-and-chart)
+- [External plugins - charts](https://github.com/netdata/netdata/wiki/External-Plugins#chart)
+- [Chart variables](https://github.com/netdata/netdata/wiki/How-to-write-new-module#global-variables-order-and-chart)
 
 **Line definitions**
 
@@ -153,7 +153,7 @@ Each chart can define multiple lines (dimensions). A line definition is a key-va
     hidden: False
 
 Please see the following link for more information about the options and their default values:
-[External plugins - dimensions](https://github.com/firehol/netdata/wiki/External-Plugins#dimension)
+[External plugins - dimensions](https://github.com/netdata/netdata/wiki/External-Plugins#dimension)
 
 Apart from top-level expvars, this plugin can also parse expvars stored in a multi-level map; All dicts in the resulting JSON document are then flattened to one level. Expvar names are joined together with '.' when flattening.
 

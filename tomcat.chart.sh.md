@@ -1,4 +1,4 @@
-Plugin contributed by [jgeromero](https://github.com/jgeromero) with PR [#277](https://github.com/firehol/netdata/pull/277).
+Plugin contributed by [jgeromero](https://github.com/jgeromero) with PR [#277](https://github.com/netdata/netdata/pull/277).
 
 * Tested on Tomcat Version 7.0.54 on Ubuntu Server 14.04.1 LTS
 * Requires xmlstarlet
@@ -9,4 +9,4 @@ Screenshot:
 
 The plugin can monitor only one tomcat server. The default URL it expects is: `http://localhost:8080/manager/status?XML=true`.
 
-The BASH source code of the plugin is here: https://github.com/firehol/netdata/blob/master/charts.d/tomcat.chart.sh
+The BASH source code of the plugin is here: https://github.com/netdata/netdata/blob/master/charts.d/tomcat.chart.sh

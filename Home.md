@@ -2,17 +2,17 @@
 
 # Welcome to netdata!
 
-> [![User Base](https://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_entries&dimensions=persons&label=user%20base&units=null&value_color=blue&precision=0&v42)](https://registry.my-netdata.io/#netdata_registry) [![Monitored Servers](https://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_entries&dimensions=machines&label=servers%20monitored&units=null&value_color=orange&precision=0&v42)](https://registry.my-netdata.io/#netdata_registry) [![Sessions Served](https://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_sessions&label=sessions%20served&units=null&value_color=yellowgreen&precision=0&v42)](https://registry.my-netdata.io/#netdata_registry)<br/>_(the figures come from **[netdata registry](https://github.com/firehol/netdata/wiki/mynetdata-menu-item)** data, showing only installations that use the public global registry, counting since May 16th 2016)_
+> [![User Base](https://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_entries&dimensions=persons&label=user%20base&units=null&value_color=blue&precision=0&v42)](https://registry.my-netdata.io/#netdata_registry) [![Monitored Servers](https://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_entries&dimensions=machines&label=servers%20monitored&units=null&value_color=orange&precision=0&v42)](https://registry.my-netdata.io/#netdata_registry) [![Sessions Served](https://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_sessions&label=sessions%20served&units=null&value_color=yellowgreen&precision=0&v42)](https://registry.my-netdata.io/#netdata_registry)<br/>_(the figures come from **[netdata registry](https://github.com/netdata/netdata/wiki/mynetdata-menu-item)** data, showing only installations that use the public global registry, counting since May 16th 2016)_
 >
 > [![New Users Today](http://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_entries&dimensions=persons&after=-86400&options=unaligned&group=incremental-sum&label=new%20users%20today&units=null&value_color=blue&precision=0&v42)](https://registry.my-netdata.io/#menu_netdata_submenu_registry) [![New Machines Today](https://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_entries&dimensions=machines&group=incremental-sum&after=-86400&options=unaligned&label=servers%20added%20today&units=null&value_color=orange&precision=0&v42)](https://registry.my-netdata.io/#menu_netdata_submenu_registry) [![Sessions Today](https://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_sessions&after=-86400&group=incremental-sum&options=unaligned&label=sessions%20served%20today&units=null&value_color=yellowgreen&precision=0&v42)](https://registry.my-netdata.io/#menu_netdata_submenu_registry)<br/>_Check **[[Generating Badges]]** for more information._
 
 ## latest news
 
-> 🥇 **[Check here the changelog of the current netdata vs the latest release (v1.10.0)](https://github.com/firehol/netdata/issues/3583)**
+> 🥇 **[Check here the changelog of the current netdata vs the latest release (v1.10.0)](https://github.com/netdata/netdata/issues/3583)**
 
 ---
 
-`Mar 27th, 2018` - **[netdata v1.10.0 released!](https://github.com/firehol/netdata/releases)**
+`Mar 27th, 2018` - **[netdata v1.10.0 released!](https://github.com/netdata/netdata/releases)**
 
  - new web server, a lot faster and more secure
  - updated all javascript libraries to their latest versions (fixed compatibility issues - now netdata chart can now be embedded on **Atlassian Confluence** pages and remain fully interactive!)
@@ -109,7 +109,7 @@ To do this, I decided that:
 
 Enterprises usually have dedicated resources and departments for collecting and analyzing system and application metrics at similar resolution and scale. netdata attempts to offer this functionality to everyone, without the dedicated resources - of course within limits.
 
-For big setups, netdata can [archive its metrics](https://github.com/firehol/netdata/wiki/netdata-backends) to `graphite`, `opentsdb`, `prometheus` and all compatible ones (`kairosdb`, `influxdb`, etc). This allows even enterprises with dedicated departments and infrastructure, to use netdata for data collection and real-time alarms.
+For big setups, netdata can [archive its metrics](https://github.com/netdata/netdata/wiki/netdata-backends) to `graphite`, `opentsdb`, `prometheus` and all compatible ones (`kairosdb`, `influxdb`, etc). This allows even enterprises with dedicated departments and infrastructure, to use netdata for data collection and real-time alarms.
 
 Metrics in netdata are organized in collections called **charts**. Charts are meaningful entities, they have a purpose, a scope. This makes netdata extremely useful for learning the underlying technologies, for understanding how things work and what is available.
 
@@ -133,7 +133,7 @@ Netdata also supports real-time alarms. Netdata alarms can be setup on any metri
 - kavenegar
 - syslog
 
-Alarms are role based (each alarm can go to one or more roles), roles are multi-recipient and multi-channel (i.e. `sysadmin` = several email recipients + pushover) and each recipient may filter severity. You can also add more notification methods quite easily ([it is a shell script](https://github.com/firehol/netdata/blob/master/plugins.d/alarm-notify.sh)).
+Alarms are role based (each alarm can go to one or more roles), roles are multi-recipient and multi-channel (i.e. `sysadmin` = several email recipients + pushover) and each recipient may filter severity. You can also add more notification methods quite easily ([it is a shell script](https://github.com/netdata/netdata/blob/master/plugins.d/alarm-notify.sh)).
 
 The number of metrics collected by netdata provides very interesting alarms. Install netdata and run this:
 
@@ -169,7 +169,7 @@ When you use **netdata**, adding 10 more servers or collecting 10000 more metric
 **netdata** collected metrics can be pushed to central time-series databases (like `graphite`, `opentsdb` or `prometheus`) for archiving (check **[[netdata backends]]**), and **netdata** can push these data at a lower frequency/detail to allow these servers scale. This is not required though. It exists only for long-term archiving and **netdata** never uses these databases as a data source.
 
 ### real-time
-Everything **netdata** does is **per-second** so that the dashboards presented are just a second behind reality, much like the console tools do. Of course, when [**netdata** is installed on weak IoT devices](https://github.com/firehol/netdata/wiki/Performance#running-netdata-in-embedded-devices), this frequency can be lowered, to control the CPU utilization of the device.
+Everything **netdata** does is **per-second** so that the dashboards presented are just a second behind reality, much like the console tools do. Of course, when [**netdata** is installed on weak IoT devices](https://github.com/netdata/netdata/wiki/Performance#running-netdata-in-embedded-devices), this frequency can be lowered, to control the CPU utilization of the device.
 
 **netdata** is adaptive. It adapts its internal structures to the system it runs, so that the repeating task of data collection is performed utilizing the minimum of CPU resources.
 
@@ -179,10 +179,10 @@ The web dashboards are also real-time and interactive. **netdata** achieves this
 - fully interactive real-time web dashboards, with some CPU pressure on the web browser while the dashboard is shown.
 
 ### performance monitoring
-**netdata** collects and visualizes metrics. If it is a number and it can be collected somehow, netdata can visualize it. Out of the box, it comes with plugins that collect hundreds of system metrics and metrics of [popular applications](https://github.com/firehol/netdata/wiki/Add-more-charts-to-netdata).
+**netdata** collects and visualizes metrics. If it is a number and it can be collected somehow, netdata can visualize it. Out of the box, it comes with plugins that collect hundreds of system metrics and metrics of [popular applications](https://github.com/netdata/netdata/wiki/Add-more-charts-to-netdata).
 
 ### health monitoring
-**netdata** provides powerful [alarms and notifications](https://github.com/firehol/netdata/wiki/health-monitoring). It comes preconfigured with dozens of alarms to detect common health and performance issues and it also accepts custom alarms defined by you.
+**netdata** provides powerful [alarms and notifications](https://github.com/netdata/netdata/wiki/health-monitoring). It comes preconfigured with dozens of alarms to detect common health and performance issues and it also accepts custom alarms defined by you.
 
 ---
 
@@ -211,7 +211,7 @@ Netdata is stable. We use it on production systems without any issues.
 
 ## Is it released?
 
-Yeap! Check the [releases page](https://github.com/firehol/netdata/releases).
+Yeap! Check the [releases page](https://github.com/netdata/netdata/releases).
 
 ## Why did you write another data collector system?
 

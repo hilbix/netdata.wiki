@@ -23,7 +23,7 @@ Internally the following plugins have been implemented:
  - `ksm` Kernel Same-Page Merging performance (several files under `/sys/kernel/mm/ksm`).
  - `netdata` (internal netdata resources utilization)
 
-In case this page is left behind in updates, the source code for runs these internal plugins is [here](https://github.com/firehol/netdata/blob/master/src/plugin_proc.c).
+In case this page is left behind in updates, the source code for runs these internal plugins is [here](https://github.com/netdata/netdata/blob/master/src/plugin_proc.c).
 
 
 ## QoS
@@ -32,9 +32,9 @@ Netdata monitors `tc` QoS classes for all interfaces.
 
 If you also use [FireQOS](http://firehol.org/tutorial/fireqos-new-user/)) it will collect interface and class names.
 
-There is a [shell helper](https://github.com/firehol/netdata/blob/master/plugins.d/tc-qos-helper.sh) for this (all parsing is done by the plugin in `C` code - this shell script is just a configuration for the command to run to get `tc` output).
+There is a [shell helper](https://github.com/netdata/netdata/blob/master/plugins.d/tc-qos-helper.sh) for this (all parsing is done by the plugin in `C` code - this shell script is just a configuration for the command to run to get `tc` output).
 
-The source of the tc plugin is [here](https://github.com/firehol/netdata/blob/master/src/plugin_tc.c). It is somewhat complex, because a state machine was needed to keep track of all the `tc` classes, including the pseudo classes tc dynamically creates.
+The source of the tc plugin is [here](https://github.com/netdata/netdata/blob/master/src/plugin_tc.c). It is somewhat complex, because a state machine was needed to keep track of all the `tc` classes, including the pseudo classes tc dynamically creates.
 
 
 ## Netfilter Accounting
@@ -51,4 +51,4 @@ A thread is spawned that requests to sleep for a few microseconds. When the syst
 
 This number is useful in real-time environments, where CPU jitter can affect the quality of the service (like VoIP media gateways).
 
-The source code is [here](https://github.com/firehol/netdata/blob/master/src/plugin_idlejitter.c).
+The source code is [here](https://github.com/netdata/netdata/blob/master/src/plugin_idlejitter.c).

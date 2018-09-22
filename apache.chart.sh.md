@@ -2,7 +2,7 @@
 
 The `apache` collector visualizes key performance data for an apache web server.
 
-The source code is [here](https://github.com/firehol/netdata/blob/master/charts.d/apache.chart.sh).
+The source code is [here](https://github.com/netdata/netdata/blob/master/charts.d/apache.chart.sh).
 
 ## Example netdata charts
 

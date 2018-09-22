@@ -1,4 +1,4 @@
-Each netdata is able to replicate/mirror its database to another netdata, by streaming collected metrics, in real-time to it. This is quite different to [data archiving to third party time-series databases](https://github.com/firehol/netdata/wiki/netdata-backends).
+Each netdata is able to replicate/mirror its database to another netdata, by streaming collected metrics, in real-time to it. This is quite different to [data archiving to third party time-series databases](https://github.com/netdata/netdata/wiki/netdata-backends).
 
 When a netdata streams metrics to another netdata, the receiving one is able to perform everything a netdata performs:
 
@@ -145,7 +145,7 @@ The above is the receiver configuration of a single host, at the receiver end. `
 
 ##### allow from
 
-`allow from` settings are [netdata simple patterns](https://github.com/firehol/netdata/wiki/Configuration#netdata-simple-patterns): string matches that use `*` as wildcard (any number of times) and a `!` prefix for a negative match. So: `allow from = !10.1.2.3 10.*` will allow all IPs in `10.*` except `10.1.2.3`. The order is important: left to right, the first positive or negative match is used.
+`allow from` settings are [netdata simple patterns](https://github.com/netdata/netdata/wiki/Configuration#netdata-simple-patterns): string matches that use `*` as wildcard (any number of times) and a `!` prefix for a negative match. So: `allow from = !10.1.2.3 10.*` will allow all IPs in `10.*` except `10.1.2.3`. The order is important: left to right, the first positive or negative match is used.
 
 `allow from` is available in netdata v1.9+
 

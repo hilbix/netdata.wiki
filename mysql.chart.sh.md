@@ -5,7 +5,7 @@
 
 Documentation is not written yet. This is just a quick and dirty guide.
 
-The shell script code is [here](https://github.com/firehol/netdata/blob/master/charts.d/mysql.chart.sh)
+The shell script code is [here](https://github.com/netdata/netdata/blob/master/charts.d/mysql.chart.sh)
 
 This collector supports any number of mysql servers.
 It generates 20+ charts for each mysql server.

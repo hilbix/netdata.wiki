@@ -163,7 +163,7 @@ The `master` netdata node can also archive metrics, for all `slaves`, to a time-
 - json document DBs
 - all the compatibles to the above (e.g. kairosdb, influxdb, etc)
 
-Check the netdata [backends documentation](https://github.com/firehol/netdata/wiki/netdata-backends) for configuring this.
+Check the netdata [backends documentation](https://github.com/netdata/netdata/wiki/netdata-backends) for configuring this.
 
 This is how such a solution will work:
 

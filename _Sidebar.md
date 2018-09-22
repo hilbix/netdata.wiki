@@ -2,7 +2,7 @@
 * [[Home]]
 * [[Why netdata?]]
 * **[[Installation]]**
-* [Installation with docker](https://github.com/firehol/netdata/wiki/Install-netdata-with-Docker)
+* [Installation with docker](https://github.com/netdata/netdata/wiki/Install-netdata-with-Docker)
 * [[Command Line Options]]
 * [[Configuration]]
 * [[Log Files]]
@@ -22,7 +22,7 @@ Special Uses
 * [[high performance netdata]]<br/>netdata public on the internet
 
 Notes on memory management
-* [Memory deduplication](https://github.com/firehol/netdata/wiki/Memory-Deduplication---Kernel-Same-Page-Merging---KSM)<br/>half netdata memory requirements
+* [Memory deduplication](https://github.com/netdata/netdata/wiki/Memory-Deduplication---Kernel-Same-Page-Merging---KSM)<br/>half netdata memory requirements
 * [[netdata virtual memory size]]
 
 ---
@@ -39,35 +39,35 @@ Notes on memory management
 <br/>archiving netdata collected metrics to a time-series database
 
 * [[netdata-backends]]<br/>`graphite`, `opentsdb`, `kairosdb`, `influxdb`, `elasticsearch`, `blueflood`
-* [netdata with prometheus](https://github.com/firehol/netdata/wiki/Using-Netdata-with-Prometheus)
-* Walk Through: [netdata with prometheus and grafana](https://github.com/firehol/netdata/wiki/Netdata,-Prometheus,-and-Grafana-Stack)
+* [netdata with prometheus](https://github.com/netdata/netdata/wiki/Using-Netdata-with-Prometheus)
+* Walk Through: [netdata with prometheus and grafana](https://github.com/netdata/netdata/wiki/Netdata,-Prometheus,-and-Grafana-Stack)
 
 ---
 
 **Health monitoring - Alarms**
 <br/>alarms and alarm notifications in netdata
 
-* [Overview](https://github.com/firehol/netdata/wiki/health-monitoring)
-* [Reference](https://github.com/firehol/netdata/wiki/health-configuration-reference)<br/>reference for writing alarms
-* [Examples](https://github.com/firehol/netdata/wiki/health-configuration-examples)<br/>simple how-to for writing alarms
-* [Notifications Configuration](https://github.com/firehol/netdata/wiki/alarm-notifications)<br/>
-  - [web notifications](https://github.com/firehol/netdata/wiki/web-browser-notifications)
-  - [alerta.io](https://github.com/firehol/netdata/wiki/Alerta-monitoring-system)
-  - [discordapp.com](https://github.com/firehol/netdata/wiki/discord-notifications)
-  - [emails](https://github.com/firehol/netdata/wiki/email-notifications)
-  - [flock.com](https://github.com/firehol/netdata/wiki/flock-notifications)
-  - [irc](https://github.com/firehol/netdata/wiki/IRC-notifications)
-  - [kavenegar.com](https://github.com/firehol/netdata/wiki/kavenegar-notifications)
-  - [messagebird.com](https://github.com/firehol/netdata/wiki/messagebird-notifications)
-  - [pagerduty.com](https://github.com/firehol/netdata/wiki/pagerduty-notifications)
-  - [pushbullet.com](https://github.com/firehol/netdata/wiki/pushbullet-notifications)
-  - [pushover.net](https://github.com/firehol/netdata/wiki/pushover-notifications)
-  - [rocketchat](https://github.com/firehol/netdata/wiki/RocketChat-notifications)
-  - [slack.com](https://github.com/firehol/netdata/wiki/slack-notifications)
-  - [system log](https://github.com/firehol/netdata/wiki/Syslog-Notifications)
-  - [telegram.org](https://github.com/firehol/netdata/wiki/telegram-notifications)
-  - [twilio.com](https://github.com/firehol/netdata/wiki/twilio-notifications)
-  - [Amazon SNS](https://github.com/firehol/netdata/wiki/Amazon-SNS-Notifications)
+* [Overview](https://github.com/netdata/netdata/wiki/health-monitoring)
+* [Reference](https://github.com/netdata/netdata/wiki/health-configuration-reference)<br/>reference for writing alarms
+* [Examples](https://github.com/netdata/netdata/wiki/health-configuration-examples)<br/>simple how-to for writing alarms
+* [Notifications Configuration](https://github.com/netdata/netdata/wiki/alarm-notifications)<br/>
+  - [web notifications](https://github.com/netdata/netdata/wiki/web-browser-notifications)
+  - [alerta.io](https://github.com/netdata/netdata/wiki/Alerta-monitoring-system)
+  - [discordapp.com](https://github.com/netdata/netdata/wiki/discord-notifications)
+  - [emails](https://github.com/netdata/netdata/wiki/email-notifications)
+  - [flock.com](https://github.com/netdata/netdata/wiki/flock-notifications)
+  - [irc](https://github.com/netdata/netdata/wiki/IRC-notifications)
+  - [kavenegar.com](https://github.com/netdata/netdata/wiki/kavenegar-notifications)
+  - [messagebird.com](https://github.com/netdata/netdata/wiki/messagebird-notifications)
+  - [pagerduty.com](https://github.com/netdata/netdata/wiki/pagerduty-notifications)
+  - [pushbullet.com](https://github.com/netdata/netdata/wiki/pushbullet-notifications)
+  - [pushover.net](https://github.com/netdata/netdata/wiki/pushover-notifications)
+  - [rocketchat](https://github.com/netdata/netdata/wiki/RocketChat-notifications)
+  - [slack.com](https://github.com/netdata/netdata/wiki/slack-notifications)
+  - [system log](https://github.com/netdata/netdata/wiki/Syslog-Notifications)
+  - [telegram.org](https://github.com/netdata/netdata/wiki/telegram-notifications)
+  - [twilio.com](https://github.com/netdata/netdata/wiki/twilio-notifications)
+  - [Amazon SNS](https://github.com/netdata/netdata/wiki/Amazon-SNS-Notifications)
 * [[health API calls]]
 * [[troubleshooting alarms]]
 
@@ -79,7 +79,7 @@ Notes on memory management
 ---
 
 **Monitoring Info**
-* [Monitoring web servers](https://github.com/firehol/netdata/wiki/The-spectacles-of-a-web-server-log-file)
+* [Monitoring web servers](https://github.com/netdata/netdata/wiki/The-spectacles-of-a-web-server-log-file)
 <br/>The spectacles of a web server log file
 * [[monitoring ephemeral containers]]<br/>Use netdata to monitor **auto-scaled containers**.
 * [[monitoring systemd services]]
@@ -96,7 +96,7 @@ Notes on memory management
 ---
 
 **Data Collection**
-* **[Add more charts to netdata](https://github.com/firehol/netdata/wiki/Add-more-charts-to-netdata)**
+* **[Add more charts to netdata](https://github.com/netdata/netdata/wiki/Add-more-charts-to-netdata)**
 * [[Internal Plugins]]
 * [[External Plugins]]
 * [[statsd]]<br/>netdata is a fully featured statsd server
@@ -108,67 +108,67 @@ Notes on memory management
 
 **Python Modules**
 * [[How to write new module]]
-* [apache](https://github.com/firehol/netdata/tree/master/python.d#apache)
-* [apache_cache](https://github.com/firehol/netdata/tree/master/python.d#apache_cache)
-* [beanstalkd](https://github.com/firehol/netdata/tree/master/python.d#beanstalk)
-* [bind_rndc](https://github.com/firehol/netdata/tree/master/python.d#bind_rndc)
-* [ceph](https://github.com/firehol/netdata/tree/master/python.d#ceph)
-* [couchdb](https://github.com/firehol/netdata/tree/master/python.d#couchdb)
-* [cpuidle](https://github.com/firehol/netdata/tree/master/python.d#cpuidle)
-* [cpufreq](https://github.com/firehol/netdata/tree/master/python.d#cpufreq)
-* [dns_query_time](https://github.com/firehol/netdata/tree/master/python.d#dns_query_time)
-* [dovecot](https://github.com/firehol/netdata/tree/master/python.d#dovecot)
-* [elasticsearch](https://github.com/firehol/netdata/tree/master/python.d#elasticsearch)
-* [exim](https://github.com/firehol/netdata/tree/master/python.d#exim)
-* [fail2ban](https://github.com/firehol/netdata/tree/master/python.d#fail2ban)
-* [freeradius](https://github.com/firehol/netdata/tree/master/python.d#freeradius)
-* [go_expvar](https://github.com/firehol/netdata/tree/master/python.d#go_expvar)
-* [haproxy](https://github.com/firehol/netdata/tree/master/python.d#haproxy)
-* [hddtemp](https://github.com/firehol/netdata/tree/master/python.d#hddtemp)
-* [httpcheck](https://github.com/firehol/netdata/tree/master/python.d#httpcheck)
-* [icecast](https://github.com/firehol/netdata/tree/master/python.d#icecast)
-* [ipfs](https://github.com/firehol/netdata/tree/master/python.d#IPFS)
-* [isc_dhcpd](https://github.com/firehol/netdata/tree/master/python.d#isc_dhcpd)
-* [litespeed](https://github.com/firehol/netdata/tree/master/python.d#litespeed)
-* [mdstat](https://github.com/firehol/netdata/tree/master/python.d#mdstat)
-* [megacli](https://github.com/firehol/netdata/tree/master/python.d#megacli)
-* [memcached](https://github.com/firehol/netdata/tree/master/python.d#memcached)
-* [mongodb](https://github.com/firehol/netdata/tree/master/python.d#mongodb)
-* [mysql](https://github.com/firehol/netdata/tree/master/python.d#mysql)
-* [nginx](https://github.com/firehol/netdata/tree/master/python.d#nginx)
-* [nginx_plus](https://github.com/firehol/netdata/tree/master/python.d#nginx_plus)
-* [nsd](https://github.com/firehol/netdata/tree/master/python.d#nsd)
-* [ntpd](https://github.com/firehol/netdata/tree/master/python.d#ntpd)
-* [ovpn_status_log](https://github.com/firehol/netdata/tree/master/python.d#ovpn_status_log)
-* [phpfpm](https://github.com/firehol/netdata/tree/master/python.d#phpfpm)
-* [portcheck](https://github.com/firehol/netdata/tree/master/python.d#portcheck)
-* [postfix](https://github.com/firehol/netdata/tree/master/python.d#postfix)
-* [postgres](https://github.com/firehol/netdata/tree/master/python.d#postgres)
-* [powerdns](https://github.com/firehol/netdata/tree/master/python.d#powerdns)
-* [puppet](https://github.com/firehol/netdata/tree/master/python.d#puppet)
-* [rabbitmq](https://github.com/firehol/netdata/tree/master/python.d#rabbitmq)
-* [redis](https://github.com/firehol/netdata/tree/master/python.d#redis)
-* [rethinkdb](https://github.com/firehol/netdata/tree/master/python.d#rethinkdb)
-* [retroshare](https://github.com/firehol/netdata/tree/master/python.d#retroshare)
-* [sensors](https://github.com/firehol/netdata/tree/master/python.d#sensors)
-* [spigotmc](https://github.com/firehol/netdata/tree/master/python.d#spigotmc)
-* [springboot](https://github.com/firehol/netdata/tree/master/python.d#springboot)
-* [squid](https://github.com/firehol/netdata/tree/master/python.d#squid)
-* [smartd_log](https://github.com/firehol/netdata/tree/master/python.d#smartd_log)
-* [tomcat](https://github.com/firehol/netdata/tree/master/python.d#tomcat)
-* [traefik](https://github.com/firehol/netdata/tree/master/python.d#traefik)
-* [unbound](https://github.com/firehol/netdata/tree/master/python.d#unbound)
-* [varnish](https://github.com/firehol/netdata/tree/master/python.d#varnish-cache)
-* [w1sensor](https://github.com/firehol/netdata/tree/master/python.d#w1sensor)
-* [web_log](https://github.com/firehol/netdata/tree/master/python.d#web_log)
+* [apache](https://github.com/netdata/netdata/tree/master/python.d#apache)
+* [apache_cache](https://github.com/netdata/netdata/tree/master/python.d#apache_cache)
+* [beanstalkd](https://github.com/netdata/netdata/tree/master/python.d#beanstalk)
+* [bind_rndc](https://github.com/netdata/netdata/tree/master/python.d#bind_rndc)
+* [ceph](https://github.com/netdata/netdata/tree/master/python.d#ceph)
+* [couchdb](https://github.com/netdata/netdata/tree/master/python.d#couchdb)
+* [cpuidle](https://github.com/netdata/netdata/tree/master/python.d#cpuidle)
+* [cpufreq](https://github.com/netdata/netdata/tree/master/python.d#cpufreq)
+* [dns_query_time](https://github.com/netdata/netdata/tree/master/python.d#dns_query_time)
+* [dovecot](https://github.com/netdata/netdata/tree/master/python.d#dovecot)
+* [elasticsearch](https://github.com/netdata/netdata/tree/master/python.d#elasticsearch)
+* [exim](https://github.com/netdata/netdata/tree/master/python.d#exim)
+* [fail2ban](https://github.com/netdata/netdata/tree/master/python.d#fail2ban)
+* [freeradius](https://github.com/netdata/netdata/tree/master/python.d#freeradius)
+* [go_expvar](https://github.com/netdata/netdata/tree/master/python.d#go_expvar)
+* [haproxy](https://github.com/netdata/netdata/tree/master/python.d#haproxy)
+* [hddtemp](https://github.com/netdata/netdata/tree/master/python.d#hddtemp)
+* [httpcheck](https://github.com/netdata/netdata/tree/master/python.d#httpcheck)
+* [icecast](https://github.com/netdata/netdata/tree/master/python.d#icecast)
+* [ipfs](https://github.com/netdata/netdata/tree/master/python.d#IPFS)
+* [isc_dhcpd](https://github.com/netdata/netdata/tree/master/python.d#isc_dhcpd)
+* [litespeed](https://github.com/netdata/netdata/tree/master/python.d#litespeed)
+* [mdstat](https://github.com/netdata/netdata/tree/master/python.d#mdstat)
+* [megacli](https://github.com/netdata/netdata/tree/master/python.d#megacli)
+* [memcached](https://github.com/netdata/netdata/tree/master/python.d#memcached)
+* [mongodb](https://github.com/netdata/netdata/tree/master/python.d#mongodb)
+* [mysql](https://github.com/netdata/netdata/tree/master/python.d#mysql)
+* [nginx](https://github.com/netdata/netdata/tree/master/python.d#nginx)
+* [nginx_plus](https://github.com/netdata/netdata/tree/master/python.d#nginx_plus)
+* [nsd](https://github.com/netdata/netdata/tree/master/python.d#nsd)
+* [ntpd](https://github.com/netdata/netdata/tree/master/python.d#ntpd)
+* [ovpn_status_log](https://github.com/netdata/netdata/tree/master/python.d#ovpn_status_log)
+* [phpfpm](https://github.com/netdata/netdata/tree/master/python.d#phpfpm)
+* [portcheck](https://github.com/netdata/netdata/tree/master/python.d#portcheck)
+* [postfix](https://github.com/netdata/netdata/tree/master/python.d#postfix)
+* [postgres](https://github.com/netdata/netdata/tree/master/python.d#postgres)
+* [powerdns](https://github.com/netdata/netdata/tree/master/python.d#powerdns)
+* [puppet](https://github.com/netdata/netdata/tree/master/python.d#puppet)
+* [rabbitmq](https://github.com/netdata/netdata/tree/master/python.d#rabbitmq)
+* [redis](https://github.com/netdata/netdata/tree/master/python.d#redis)
+* [rethinkdb](https://github.com/netdata/netdata/tree/master/python.d#rethinkdb)
+* [retroshare](https://github.com/netdata/netdata/tree/master/python.d#retroshare)
+* [sensors](https://github.com/netdata/netdata/tree/master/python.d#sensors)
+* [spigotmc](https://github.com/netdata/netdata/tree/master/python.d#spigotmc)
+* [springboot](https://github.com/netdata/netdata/tree/master/python.d#springboot)
+* [squid](https://github.com/netdata/netdata/tree/master/python.d#squid)
+* [smartd_log](https://github.com/netdata/netdata/tree/master/python.d#smartd_log)
+* [tomcat](https://github.com/netdata/netdata/tree/master/python.d#tomcat)
+* [traefik](https://github.com/netdata/netdata/tree/master/python.d#traefik)
+* [unbound](https://github.com/netdata/netdata/tree/master/python.d#unbound)
+* [varnish](https://github.com/netdata/netdata/tree/master/python.d#varnish-cache)
+* [w1sensor](https://github.com/netdata/netdata/tree/master/python.d#w1sensor)
+* [web_log](https://github.com/netdata/netdata/tree/master/python.d#web_log)
 
 **Node.js Modules**
 * [[General Info - node.d]]
-* [named.node.js](https://github.com/firehol/netdata/blob/master/conf.d/node.d/named.conf.md)
-* [sma_webbox.node.js](https://github.com/firehol/netdata/blob/master/conf.d/node.d/sma_webbox.conf.md)
-* [fronius.node.js](https://github.com/firehol/netdata/blob/master/conf.d/node.d/fronius.conf.md)
-* [stiebeleltron.node.js](https://github.com/firehol/netdata/blob/master/conf.d/node.d/stiebeleltron.conf.md)
-* [snmp.node.js](https://github.com/firehol/netdata/blob/master/conf.d/node.d/snmp.conf.md)
+* [named.node.js](https://github.com/netdata/netdata/blob/master/conf.d/node.d/named.conf.md)
+* [sma_webbox.node.js](https://github.com/netdata/netdata/blob/master/conf.d/node.d/sma_webbox.conf.md)
+* [fronius.node.js](https://github.com/netdata/netdata/blob/master/conf.d/node.d/fronius.conf.md)
+* [stiebeleltron.node.js](https://github.com/netdata/netdata/blob/master/conf.d/node.d/stiebeleltron.conf.md)
+* [snmp.node.js](https://github.com/netdata/netdata/blob/master/conf.d/node.d/snmp.conf.md)
 
 **BASH Modules**
 * [[General Info - charts.d]]
@@ -180,9 +180,9 @@ Notes on memory management
   **APC UPSes**
 * [[example.chart.sh]]<br/>
   **Skeleton to copy and adapt**
-* [libreswan.chart.sh](https://github.com/firehol/netdata/tree/master/charts.d#libreswan)<br/>
+* [libreswan.chart.sh](https://github.com/netdata/netdata/tree/master/charts.d#libreswan)<br/>
   **LibreSWAN IPSEC tunnels**
-* [nut.chart.sh](https://github.com/firehol/netdata/tree/master/charts.d#nut)<br/>
+* [nut.chart.sh](https://github.com/netdata/netdata/tree/master/charts.d#nut)<br/>
   **NUT UPSes**
 * [[opensips.chart.sh]]<br/>
   **SIP Server**
@@ -196,7 +196,7 @@ Notes on memory management
   (see by apps.plugin)
 * ~[[exim.chart.sh]]~<br/>
   (see python.d/exim)
-* ~[hddtemp](https://github.com/firehol/netdata/tree/master/charts.d#hddtemp)~<br/>
+* ~[hddtemp](https://github.com/netdata/netdata/tree/master/charts.d#hddtemp)~<br/>
   (see python.d/hddtemp)
 * ~[[load_average.chart.sh]]~<br/>
   (now an netdata internal plugin)
@@ -208,18 +208,18 @@ Notes on memory management
   (see python.d/nginx)
 * ~[[phpfpm.chart.sh]]~<br/>
   (see python.d/phpfpm)
-* ~[postfix.chart.sh](https://github.com/firehol/netdata/tree/master/charts.d#postfix)~<br/>
+* ~[postfix.chart.sh](https://github.com/netdata/netdata/tree/master/charts.d#postfix)~<br/>
   (see python.d/postfix)
-* ~[sensors.chart.sh](https://github.com/firehol/netdata/tree/master/charts.d#sensors)~<br/>
+* ~[sensors.chart.sh](https://github.com/netdata/netdata/tree/master/charts.d#sensors)~<br/>
   (see python.d/sensors - but can be useful for reading RPi temperatures)
-* ~[squid.chart.sh](https://github.com/firehol/netdata/tree/master/charts.d#squid)~<br/>
+* ~[squid.chart.sh](https://github.com/netdata/netdata/tree/master/charts.d#squid)~<br/>
   (see python.d/squid)
 * ~[[tomcat.chart.sh]]~<br/>
   (see python.d/tomcat)
 
 
 **JAVA Modules**
-* [jmx](https://github.com/firehol/netdata/blob/master/java.d/README.md#Jmx)
+* [jmx](https://github.com/netdata/netdata/blob/master/java.d/README.md#Jmx)
 ---
 
 **API Documentation**

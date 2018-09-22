@@ -136,7 +136,7 @@ So, my `ssh` session is using 95% CPU time.
 
 Why `ssh`?
 
-`apps.plugin` groups all processes based on its configuration file ([`/etc/netdata/apps_groups.conf`](https://github.com/firehol/netdata/blob/master/conf.d/apps_groups.conf)). The default configuration has nothing for `bash`, but it has for `sshd`, so netdata accumulates all ssh sessions to a dimension on the charts, called `ssh`. This includes all the processes in the process tree of `sshd`, **including the exited children**.
+`apps.plugin` groups all processes based on its configuration file ([`/etc/netdata/apps_groups.conf`](https://github.com/netdata/netdata/blob/master/conf.d/apps_groups.conf)). The default configuration has nothing for `bash`, but it has for `sshd`, so netdata accumulates all ssh sessions to a dimension on the charts, called `ssh`. This includes all the processes in the process tree of `sshd`, **including the exited children**.
 
 > Distributions based on `systemd`, provide another way to get cpu utilization per user session or service running: control groups, or cgroups, commonly used as part of containers. `apps.plugin` does not use these mechanisms. The process grouping made by `apps.plugin` works on any Linux, `systemd` based or not.
 > Keep in mind **netdata** does detect containers and report resource utilization for each of them, but this is subject to another article...
@@ -145,7 +145,7 @@ Why `ssh`?
 
 netdata reads `/proc/<pid>/stat` for all processes, once per second and extracts `utime` and `stime` (user and system cpu utilization), much like all the console tools do.
 
-But it [also extracts `cutime` and `cstime`](https://github.com/firehol/netdata/blob/62596cc6b906b1564657510ca9135c08f6d4cdda/src/apps_plugin.c#L636-L642) that account the user and system time of the exited children of each process. By keeping a map in memory of the whole process tree, it is capable of assigning the right time to every process, taking into account all its exited children.
+But it [also extracts `cutime` and `cstime`](https://github.com/netdata/netdata/blob/62596cc6b906b1564657510ca9135c08f6d4cdda/src/apps_plugin.c#L636-L642) that account the user and system time of the exited children of each process. By keeping a map in memory of the whole process tree, it is capable of assigning the right time to every process, taking into account all its exited children.
 
 It is tricky, since a process may be running for 1 hour and once it exits, its parent should not receive the whole 1 hour of cpu time in just 1 second - you have to subtract the cpu time that has been reported for it prior to this iteration.
 

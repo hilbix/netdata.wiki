@@ -94,7 +94,7 @@ sysctl -p
 
 ## 2b. increase open files limit (systemd)
 
-Thanks to [@leleobhz](https://github.com/firehol/netdata/issues/655#issue-163932584), this is what you need to raise the limits using systemd:
+Thanks to [@leleobhz](https://github.com/netdata/netdata/issues/655#issue-163932584), this is what you need to raise the limits using systemd:
 
 This is based on https://ma.ttias.be/increase-open-files-limit-in-mariadb-on-centos-7-with-systemd/ and here worked as following:
 

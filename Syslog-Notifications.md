@@ -6,7 +6,7 @@ Logged messages will look like this:
 
 ## configuration
 
-System log targets are configured as recipients in [`/etc/netdata/health_alarm_notify.conf`](https://github.com/firehol/netdata/blob/36bedc044584dea791fd29455bdcd287c3306cb2/conf.d/health_alarm_notify.conf#L534).
+System log targets are configured as recipients in [`/etc/netdata/health_alarm_notify.conf`](https://github.com/netdata/netdata/blob/36bedc044584dea791fd29455bdcd287c3306cb2/conf.d/health_alarm_notify.conf#L534).
 
 You can als configure per-role targets in the same file a bit further down.
 

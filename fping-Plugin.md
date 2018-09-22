@@ -29,12 +29,12 @@ ping_every=200
 fping_opts="-R -b 56 -i 1 -r 0 -t 5000"
 ```
 
-The latest version of the config: https://github.com/firehol/netdata/blob/master/conf.d/fping.conf
+The latest version of the config: https://github.com/netdata/netdata/blob/master/conf.d/fping.conf
 
 ## alarms
 
 netdata will automatically attach a few alarms for each host.
-Check the latest versions of the fping alarms here: https://github.com/firehol/netdata/blob/master/conf.d/health.d/fping.conf
+Check the latest versions of the fping alarms here: https://github.com/netdata/netdata/blob/master/conf.d/health.d/fping.conf
 
 ## Additional Tips 
 

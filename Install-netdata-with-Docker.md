@@ -1,4 +1,4 @@
-> :warning: As of Sep 9th, 2018 we ship [new docker builds](https://github.com/firehol/netdata/pull/3995), running netdata in docker with an ENTRYPOINT directive, not a COMMAND directive. Please adapt your execution scripts accordingly.
+> :warning: As of Sep 9th, 2018 we ship [new docker builds](https://github.com/netdata/netdata/pull/3995), running netdata in docker with an ENTRYPOINT directive, not a COMMAND directive. Please adapt your execution scripts accordingly.
 > More information about ENTRYPOINT vs COMMAND is presented by goinbigdata [here](http://goinbigdata.com/docker-run-vs-cmd-vs-entrypoint/) and by docker docs [here](https://docs.docker.com/engine/reference/builder/#understand-how-cmd-and-entrypoint-interact).
 >
 > Also, the `latest` is now based on alpine, so **`alpine` is not updated any more** and `armv7hf` is now replaced with `armhf` (to comply with https://github.com/multiarch naming), so **`armv7hf` is not updated** either.
@@ -24,7 +24,7 @@ docker run -d --name=netdata \
   -v /var/run/docker.sock:/var/run/docker.sock:ro \
   --cap-add SYS_PTRACE \
   --security-opt apparmor=unconfined \
-  firehol/netdata
+  netdata/netdata
 ```
 
 above can be converted to docker-compose file for ease of management:
@@ -33,7 +33,7 @@ above can be converted to docker-compose file for ease of management:
 version: '3'
 services:
   netdata:
-    image: firehol/netdata
+    image: netdata/netdata
     hostname: example.com # set to fqdn of host
     ports:
       - 19999:19999
@@ -99,7 +99,7 @@ services:
   netdata:
     restart: always
     hostname: netdata.example.org
-    image: firehol/netdata
+    image: netdata/netdata
     cap_add:
       - SYS_PTRACE
     security_opt:

@@ -132,21 +132,21 @@ Try our experimental automatic requirements installer (no need to be root). This
 - **Debian** Linux and its derivatives (including **Ubuntu**, **Mint**)
 - **Fedora** and its derivatives (including **Red Hat Enterprise Linux**, **CentOS**, **Amazon Machine Image**)
 - **SuSe** Linux and its derivatives (including **openSuSe**)
-- **SLE12** Must have your system registered with Suse Customer Center or have the DVD. See [#1162](https://github.com/firehol/netdata/issues/1162)
+- **SLE12** Must have your system registered with Suse Customer Center or have the DVD. See [#1162](https://github.com/netdata/netdata/issues/1162)
 
 Install the packages for having a **basic netdata installation** (system monitoring and many applications, without  `mysql` / `mariadb`, `postgres`, `named`, hardware sensors and `SNMP`):
 
 ```sh
-curl -Ss 'https://raw.githubusercontent.com/firehol/netdata-demo-site/master/install-required-packages.sh' >/tmp/kickstart.sh && bash /tmp/kickstart.sh -i netdata
+curl -Ss 'https://raw.githubusercontent.com/netdata/netdata-demo-site/master/install-required-packages.sh' >/tmp/kickstart.sh && bash /tmp/kickstart.sh -i netdata
 ```
 
 Install all the required packages for **monitoring everything netdata can monitor**:
 
 ```sh
-curl -Ss 'https://raw.githubusercontent.com/firehol/netdata-demo-site/master/install-required-packages.sh' >/tmp/kickstart.sh && bash /tmp/kickstart.sh -i netdata-all
+curl -Ss 'https://raw.githubusercontent.com/netdata/netdata-demo-site/master/install-required-packages.sh' >/tmp/kickstart.sh && bash /tmp/kickstart.sh -i netdata-all
 ```
 
-If the above do not work for you, please [open a github issue](https://github.com/firehol/netdata/issues/new?title=packages%20installer%20failed&labels=installation%20help&body=The%20experimental%20packages%20installer%20failed.%0A%0AThis%20is%20what%20it%20says:%0A%0A%60%60%60txt%0A%0Aplease%20paste%20your%20screen%20here%0A%0A%60%60%60) with a copy of the message you get on screen. We are trying to make it work everywhere (this is also why the script [reports back](https://github.com/firehol/netdata/issues/2054) success or failure for all its runs).
+If the above do not work for you, please [open a github issue](https://github.com/netdata/netdata/issues/new?title=packages%20installer%20failed&labels=installation%20help&body=The%20experimental%20packages%20installer%20failed.%0A%0AThis%20is%20what%20it%20says:%0A%0A%60%60%60txt%0A%0Aplease%20paste%20your%20screen%20here%0A%0A%60%60%60) with a copy of the message you get on screen. We are trying to make it work everywhere (this is also why the script [reports back](https://github.com/netdata/netdata/issues/2054) success or failure for all its runs).
 
 ---
 
@@ -206,7 +206,7 @@ Do this to install and run netdata:
 ```sh
 
 # download it - the directory 'netdata' will be created
-git clone https://github.com/firehol/netdata.git --depth=1
+git clone https://github.com/netdata/netdata.git --depth=1
 cd netdata
 
 # run script with root privileges to build, install, start netdata
@@ -285,7 +285,7 @@ chmod +x /etc/init.d/netdata
 chkconfig --add netdata
 ```
 
-_There have been some recent work on the init script, see PR https://github.com/firehol/netdata/pull/403_
+_There have been some recent work on the init script, see PR https://github.com/netdata/netdata/pull/403_
 
 #### other systems
 
@@ -407,7 +407,7 @@ Delete the netdata files:
 
 ## Other Systems
 
-We are trying to collect all the information about netdata package maintainers at [issue 651](https://github.com/firehol/netdata/issues/651). So, please have a look there for ASUSTOR NAS, OpenWRT, ReadyNAS, etc.
+We are trying to collect all the information about netdata package maintainers at [issue 651](https://github.com/netdata/netdata/issues/651). So, please have a look there for ASUSTOR NAS, OpenWRT, ReadyNAS, etc.
 
 ##### FreeBSD
 
@@ -420,7 +420,7 @@ This is how to install the latest netdata version from sources on FreeBSD:
 pkg install bash e2fsprogs-libuuid git curl autoconf automake pkgconf pidof
 
 # download netdata
-git clone https://github.com/firehol/netdata.git --depth=1
+git clone https://github.com/netdata/netdata.git --depth=1
 
 # install netdata in /opt/netdata
 cd netdata
@@ -488,7 +488,7 @@ click `Install` in the software update popup window, then
 brew install ossp-uuid autoconf automake pkg-config
 
 # download netdata
-git clone https://github.com/firehol/netdata.git --depth=1
+git clone https://github.com/netdata/netdata.git --depth=1
 
 # install netdata in /usr/local/netdata
 cd netdata
@@ -509,7 +509,7 @@ apk add alpine-sdk bash curl zlib-dev util-linux-dev libmnl-dev gcc make git aut
 apk add nodejs
 
 # download netdata - the directory 'netdata' will be created
-git clone https://github.com/firehol/netdata.git --depth=1
+git clone https://github.com/netdata/netdata.git --depth=1
 cd netdata
 
 
@@ -541,7 +541,7 @@ When netdata is first installed, it will run as _root_. This may or may not be a
 
 1. Creat a group `netdata` via the Synology group interface. Give it no access to anything.
 2. Create a user `netdata` via the Synology user interface. Give it no access to anything and a random password. Assign the user to the `netdata` group. Netdata will chuid to this user when running.
-3. Change ownership of the following directories, as defined in [Netdata Security](https://github.com/firehol/netdata/wiki/netdata-security):
+3. Change ownership of the following directories, as defined in [Netdata Security](https://github.com/netdata/netdata/wiki/netdata-security):
 
 ```
 $ chown -R root:netdata /opt/netdata/usr/share/netdata

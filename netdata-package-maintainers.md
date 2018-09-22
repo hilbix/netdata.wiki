@@ -37,7 +37,7 @@ MacOS Homebrew Formula|[link](https://github.com/Homebrew/homebrew-core/blob/mas
 
 | Linux Distribution | Netdata Version | Maintainer | Related URL |
 | :-: | :-: | :-: | :-- |
-| Ubuntu | Release | @gslin | [netdata @ gslin ppa](https://launchpad.net/~gslin/+archive/ubuntu/netdata) https://github.com/firehol/netdata/issues/69#issuecomment-217458543 |
+| Ubuntu | Release | @gslin | [netdata @ gslin ppa](https://launchpad.net/~gslin/+archive/ubuntu/netdata) https://github.com/netdata/netdata/issues/69#issuecomment-217458543 |
 
 ---
 ## Embedded Linux

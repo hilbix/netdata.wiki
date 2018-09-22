@@ -1,1 +1,1 @@
-Documentation moved [here](https://github.com/firehol/netdata/blob/master/conf.d/node.d/snmp.conf.md).
+Documentation moved [here](https://github.com/netdata/netdata/blob/master/conf.d/node.d/snmp.conf.md).

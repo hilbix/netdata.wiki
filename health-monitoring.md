@@ -10,26 +10,26 @@
 ## table of contents
 
 - [Overview](#netdata-got-health-monitoring)
-- [Examples](https://github.com/firehol/netdata/wiki/health-configuration-examples)
-- [Health Configuration](https://github.com/firehol/netdata/wiki/health-configuration-reference)
-  - [Entities in the Health files](https://github.com/firehol/netdata/wiki/health-configuration-reference#entities-in-the-health-files)
-  - [The Format](https://github.com/firehol/netdata/wiki/health-configuration-reference#the-format)
-  - [Expressions](https://github.com/firehol/netdata/wiki/health-configuration-reference#expressions)
-  - [Variables](https://github.com/firehol/netdata/wiki/health-configuration-reference#variables)
-- [Alarm Actions](https://github.com/firehol/netdata/wiki/health-configuration-reference#alarm-actions)
-  - [web browser notifications](https://github.com/firehol/netdata/wiki/web-browser-notifications)
-  - [email messages](https://github.com/firehol/netdata/wiki/email-notifications)
-  - [slack.com team collaboration](https://github.com/firehol/netdata/wiki/slack-notifications)
-  - [Discord team collaboration](https://github.com/firehol/netdata/wiki/discord-notifications)
-  - [pushover.net push notifications](https://github.com/firehol/netdata/wiki/pushover-notifications)
-  - [pushbullet.com push notifications](https://github.com/firehol/netdata/wiki/pushbullet-notifications)
-  - [telegram.org push messages](https://github.com/firehol/netdata/wiki/telegram-notifications)
-  - [PagerDuty notifications](https://github.com/firehol/netdata/wiki/pagerduty-notifications)
-  - [Twilio SMS notifications](https://github.com/firehol/netdata/wiki/twilio-notifications)
-  - [Messagebird SMS notifications](https://github.com/firehol/netdata/wiki/messagebird-notifications)
-- [Alarm Statuses](https://github.com/firehol/netdata/wiki/health-configuration-reference#alarm-statuses)
-- [API Calls](https://github.com/firehol/netdata/wiki/health-API-calls)
-- [Troubleshooting](https://github.com/firehol/netdata/wiki/troubleshooting-alarms)
+- [Examples](https://github.com/netdata/netdata/wiki/health-configuration-examples)
+- [Health Configuration](https://github.com/netdata/netdata/wiki/health-configuration-reference)
+  - [Entities in the Health files](https://github.com/netdata/netdata/wiki/health-configuration-reference#entities-in-the-health-files)
+  - [The Format](https://github.com/netdata/netdata/wiki/health-configuration-reference#the-format)
+  - [Expressions](https://github.com/netdata/netdata/wiki/health-configuration-reference#expressions)
+  - [Variables](https://github.com/netdata/netdata/wiki/health-configuration-reference#variables)
+- [Alarm Actions](https://github.com/netdata/netdata/wiki/health-configuration-reference#alarm-actions)
+  - [web browser notifications](https://github.com/netdata/netdata/wiki/web-browser-notifications)
+  - [email messages](https://github.com/netdata/netdata/wiki/email-notifications)
+  - [slack.com team collaboration](https://github.com/netdata/netdata/wiki/slack-notifications)
+  - [Discord team collaboration](https://github.com/netdata/netdata/wiki/discord-notifications)
+  - [pushover.net push notifications](https://github.com/netdata/netdata/wiki/pushover-notifications)
+  - [pushbullet.com push notifications](https://github.com/netdata/netdata/wiki/pushbullet-notifications)
+  - [telegram.org push messages](https://github.com/netdata/netdata/wiki/telegram-notifications)
+  - [PagerDuty notifications](https://github.com/netdata/netdata/wiki/pagerduty-notifications)
+  - [Twilio SMS notifications](https://github.com/netdata/netdata/wiki/twilio-notifications)
+  - [Messagebird SMS notifications](https://github.com/netdata/netdata/wiki/messagebird-notifications)
+- [Alarm Statuses](https://github.com/netdata/netdata/wiki/health-configuration-reference#alarm-statuses)
+- [API Calls](https://github.com/netdata/netdata/wiki/health-API-calls)
+- [Troubleshooting](https://github.com/netdata/netdata/wiki/troubleshooting-alarms)
 
 ---
 
@@ -37,7 +37,7 @@
 
 Dear dev-ops and sys-admins, **netdata got alarms**!
 
-A few months ago, when [I decided to let the netdata users decide the features they need us to develop](https://github.com/firehol/netdata/issues/436), I was somewhat surprised that most users wanted **[health monitoring](https://github.com/firehol/netdata/issues/436#issuecomment-220832546)**.
+A few months ago, when [I decided to let the netdata users decide the features they need us to develop](https://github.com/netdata/netdata/issues/436), I was somewhat surprised that most users wanted **[health monitoring](https://github.com/netdata/netdata/issues/436#issuecomment-220832546)**.
 
 I think I get it now.
 

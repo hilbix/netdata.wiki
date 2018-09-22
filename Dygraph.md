@@ -2,7 +2,7 @@
 
 # Settings
 
-[Example settings here](https://github.com/firehol/netdata/blob/e91f00d99f4965e985981b93fa46ef33f94dd726/web/dashboard.js#L3793)
+[Example settings here](https://github.com/netdata/netdata/blob/e91f00d99f4965e985981b93fa46ef33f94dd726/web/dashboard.js#L3793)
 
 ## Value Range
 

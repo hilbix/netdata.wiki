@@ -2,7 +2,7 @@
 
 The `ap` collector visualizes data related to access points.
 
-The source code is [here](https://github.com/firehol/netdata/blob/master/charts.d/ap.chart.sh).
+The source code is [here](https://github.com/netdata/netdata/blob/master/charts.d/ap.chart.sh).
 
 ## Example netdata charts
 

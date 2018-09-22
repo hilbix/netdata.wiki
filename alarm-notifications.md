@@ -1,6 +1,6 @@
 Each netdata alarm can have its own alarm action.
 
-The default alarm action is the script [`alarm-notify.sh`](https://github.com/firehol/netdata/blob/master/plugins.d/alarm-notify.sh).
+The default alarm action is the script [`alarm-notify.sh`](https://github.com/netdata/netdata/blob/master/plugins.d/alarm-notify.sh).
 
 This script has the following features:
 
@@ -11,7 +11,7 @@ This script has the following features:
 
 ## Notifications Configuration
 
-Edit [`/etc/netdata/health_alarm_notify.conf`](https://github.com/firehol/netdata/blob/master/conf.d/health_alarm_notify.conf) to configure:
+Edit [`/etc/netdata/health_alarm_notify.conf`](https://github.com/netdata/netdata/blob/master/conf.d/health_alarm_notify.conf) to configure:
 
 1. settings per notification method
 
@@ -20,7 +20,7 @@ Edit [`/etc/netdata/health_alarm_notify.conf`](https://github.com/firehol/netdat
 2. **recipients** per **role** per **notification method**
 
 
-See also [alarm actions](https://github.com/firehol/netdata/wiki/health-configuration-reference#alarm-actions).
+See also [alarm actions](https://github.com/netdata/netdata/wiki/health-configuration-reference#alarm-actions).
 
 
 ## Testing Notifications

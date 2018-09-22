@@ -4,21 +4,21 @@ netdata supports several plugin methods:
 
 Plugins using the native netdata plugin API (described below in detail), go to `/usr/libexec/netdata/plugins.d/*.plugin`. These can be written in any computer language (i.e. `c`, `c++`, `go`, `lua`, `java`, `ruby`, or whatever...).
 
-  Examples: https://github.com/firehol/netdata/tree/master/plugins.d
+  Examples: https://github.com/netdata/netdata/tree/master/plugins.d
 
 Additionally, netdata offers a set of **modular plugins**. They are modular since they accept custom made modules to be included. Writing modules for these plugins is easier than accessing the native netdata API directly.
 
-1. modules of the default `bash` plugin ([charts.d.plugin](https://github.com/firehol/netdata/blob/master/plugins.d/charts.d.plugin)), go to `/usr/libexec/netdata/charts.d/*.chart.sh`.
+1. modules of the default `bash` plugin ([charts.d.plugin](https://github.com/netdata/netdata/blob/master/plugins.d/charts.d.plugin)), go to `/usr/libexec/netdata/charts.d/*.chart.sh`.
 
-   Examples: https://github.com/firehol/netdata/tree/master/charts.d
+   Examples: https://github.com/netdata/netdata/tree/master/charts.d
 
-2. modules of the default `python` plugin ([python.d.plugin](https://github.com/firehol/netdata/blob/master/plugins.d/python.d.plugin)), go to `/usr/libexec/netdata/python.d/*.chart.py`.
+2. modules of the default `python` plugin ([python.d.plugin](https://github.com/netdata/netdata/blob/master/plugins.d/python.d.plugin)), go to `/usr/libexec/netdata/python.d/*.chart.py`.
 
-   Examples: https://github.com/firehol/netdata/tree/master/python.d
+   Examples: https://github.com/netdata/netdata/tree/master/python.d
 
-3. modules of the default `node.js` plugin ([node.d.plugin](https://github.com/firehol/netdata/blob/master/plugins.d/node.d.plugin)), go to `/usr/libexec/netdata/node.d/*.node.js`.
+3. modules of the default `node.js` plugin ([node.d.plugin](https://github.com/netdata/netdata/blob/master/plugins.d/node.d.plugin)), go to `/usr/libexec/netdata/node.d/*.node.js`.
 
-   Examples: https://github.com/firehol/netdata/tree/master/node.d
+   Examples: https://github.com/netdata/netdata/tree/master/node.d
 
 Each of these modular plugins has each own methods for defining modules. Please check the examples and their documentation.
 
@@ -51,7 +51,7 @@ charts can also be added any time (not just the beginning).
 The plugin should accept just **one** parameter: **the number of seconds it is
 expected to update the values for its charts**. The value passed by netdata
 to the plugin is controlled via its configuration file (so there is not need
-for the plugin to handle this configuration option). Check **[External Plugins Configuration](https://github.com/firehol/netdata/wiki/Configuration#external-plugins)**
+for the plugin to handle this configuration option). Check **[External Plugins Configuration](https://github.com/netdata/netdata/wiki/Configuration#external-plugins)**
 
 The script can overwrite the update frequency. For example, the server may
 request per second updates, but the script may overwrite this to one update
@@ -302,15 +302,15 @@ or do not output the line at all.
 
 # Skeleton Plugins
 
-1. **python**, use `python.d.plugin`, there are many examples in the [python.d directory](https://github.com/firehol/netdata/tree/master/python.d)
+1. **python**, use `python.d.plugin`, there are many examples in the [python.d directory](https://github.com/netdata/netdata/tree/master/python.d)
 
    python is ideal for netdata plugins. It is a simple, yet powerful way to collect data, it has a very small memory footprint, although it is not the most CPU efficient way to do it.
 
-2. **node.js**, use `node.d.plugin`, there are a few examples in the [node.d directory](https://github.com/firehol/netdata/tree/master/node.d)
+2. **node.js**, use `node.d.plugin`, there are a few examples in the [node.d directory](https://github.com/netdata/netdata/tree/master/node.d)
 
    node.js is the fastest scripting language for collecting data. If your plugin needs to do a lot of work, compute values, etc, node.js is probably the best choice before moving to compiled code. Keep in mind though that node.js is not memory efficient; it will probably need more RAM compared to python.
 
-3. **BASH**, use `charts.d.plugin`, there are many examples in the [charts.d directory](https://github.com/firehol/netdata/tree/master/charts.d)
+3. **BASH**, use `charts.d.plugin`, there are many examples in the [charts.d directory](https://github.com/netdata/netdata/tree/master/charts.d)
 
    BASH is the simplest scripting language for collecting values. It is the less efficient though in terms of CPU resources. You can use it to collect data quickly, but extensive use of it might use a lot of system resources.
 

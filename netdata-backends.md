@@ -29,7 +29,7 @@ Since netdata collects thousands of metrics per server per second, which would e
 
       metrics are sent to a document db, `JSON` formatted.
 
-   4. **prometheus** is described at [its own wiki page](https://github.com/firehol/netdata/wiki/Using-Netdata-with-Prometheus) since it pulls data from netdata.
+   4. **prometheus** is described at [its own wiki page](https://github.com/netdata/netdata/wiki/Using-Netdata-with-Prometheus) since it pulls data from netdata.
 
 2. Only one backend may be active at a time.
 
@@ -94,7 +94,7 @@ In `/etc/netdata/netdata.conf` you should have something like this (if not downl
 
    When multiple servers are defined, netdata will try the next one when the first one fails. This allows you to load-balance different servers: give your backend servers in different order on each netdata.
 
-   netdata also ships [`nc-backend.sh`](https://github.com/firehol/netdata/blob/master/contrib/nc-backend.sh), a script that can be used as a fallback backend to save the metrics to disk and push them to the time-series database when it becomes available again. It can also be used to monitor / trace / debug the metrics netdata generates.
+   netdata also ships [`nc-backend.sh`](https://github.com/netdata/netdata/blob/master/contrib/nc-backend.sh), a script that can be used as a fallback backend to save the metrics to disk and push them to the time-series database when it becomes available again. It can also be used to monitor / trace / debug the metrics netdata generates.
 
 - `data source = as collected`, or `data source = average`, or `data source = sum`, selects the kind of data that will be sent to the backend.
 
@@ -130,7 +130,7 @@ netdata provides 5 charts:
 
 ## alarms
 
-The latest version of the alarms configuration for monitoring the backend is here: https://github.com/firehol/netdata/blob/master/conf.d/health.d/backend.conf
+The latest version of the alarms configuration for monitoring the backend is here: https://github.com/netdata/netdata/blob/master/conf.d/health.d/backend.conf
 
 netdata adds 4 alarms:
 
@@ -143,15 +143,15 @@ netdata adds 4 alarms:
 
 ## adding more backends
 
-netdata already has the code to connect to a TCP socket and send data: https://github.com/firehol/netdata/blob/master/src/backends.c
+netdata already has the code to connect to a TCP socket and send data: https://github.com/netdata/netdata/blob/master/src/backends.c
 
 To add new backends you will have to provide:
 
-1. Functions to construct the part of the message for each metric. This is an example for `opentsdb`: https://github.com/firehol/netdata/blob/46785b4cc1a3d5f7264e8e73dbe4dd16a246b9f6/src/backends.c#L78-L95
+1. Functions to construct the part of the message for each metric. This is an example for `opentsdb`: https://github.com/netdata/netdata/blob/46785b4cc1a3d5f7264e8e73dbe4dd16a246b9f6/src/backends.c#L78-L95
 
-2. A function to process the response from the backend (any any). This is an example for `opentsdb`: https://github.com/firehol/netdata/blob/46785b4cc1a3d5f7264e8e73dbe4dd16a246b9f6/src/backends.c#L114-L129
+2. A function to process the response from the backend (any any). This is an example for `opentsdb`: https://github.com/netdata/netdata/blob/46785b4cc1a3d5f7264e8e73dbe4dd16a246b9f6/src/backends.c#L114-L129
 
-3 Add the new backend at the configuration selection. This is an example for `opentsdb`: https://github.com/firehol/netdata/blob/46785b4cc1a3d5f7264e8e73dbe4dd16a246b9f6/src/backends.c#L195-L203
+3 Add the new backend at the configuration selection. This is an example for `opentsdb`: https://github.com/netdata/netdata/blob/46785b4cc1a3d5f7264e8e73dbe4dd16a246b9f6/src/backends.c#L195-L203
 
 By providing such code, netdata can send its metrics to any other TCP-based backend.
 
