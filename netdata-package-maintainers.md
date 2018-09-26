@@ -64,3 +64,8 @@ MacOS Homebrew Formula|[link](https://github.com/Homebrew/homebrew-core/blob/mas
 | :-: | :-: | :-: | :-- |
 | Ansible | git | @jffz | https://galaxy.ansible.com/jffz/netdata/ |
 | Chef | ? | @sergiopena | https://github.com/sergiopena/netdata-cookbook |
+
+---
+## Packages summary from repology.org
+
+[![Packaging status](https://repology.org/badge/vertical-allrepos/netdata.svg)](https://repology.org/metapackage/netdata/versions)
