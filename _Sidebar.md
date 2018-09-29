@@ -1,6 +1,6 @@
 **General**
 * [[Home]]
-* [[Why netdata?]]
+* [[Why netdata]]
 * **[[Installation]]**
 * [Installation with docker](https://github.com/firehol/netdata/wiki/Install-netdata-with-Docker)
 * [[Command Line Options]]
