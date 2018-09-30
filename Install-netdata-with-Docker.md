@@ -24,7 +24,7 @@ docker run -d --name=netdata \
   -v /var/run/docker.sock:/var/run/docker.sock:ro \
   --cap-add SYS_PTRACE \
   --security-opt apparmor=unconfined \
-  firehol/netdata
+  netdata/netdata
 ```
 
 above can be converted to docker-compose file for ease of management:
@@ -33,7 +33,7 @@ above can be converted to docker-compose file for ease of management:
 version: '3'
 services:
   netdata:
-    image: firehol/netdata
+    image: netdata/netdata
     hostname: example.com # set to fqdn of host
     ports:
       - 19999:19999
@@ -99,7 +99,7 @@ services:
   netdata:
     restart: always
     hostname: netdata.example.org
-    image: firehol/netdata
+    image: netdata/netdata
     cap_add:
       - SYS_PTRACE
     security_opt:
