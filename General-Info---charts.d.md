@@ -124,7 +124,7 @@ You can run `charts.d.plugin` by hand with something like this:
 
 ```sh
 
-/usr/libexec/netdata/plugins/charts.d.plugin debug 1 X Y Z
+/usr/libexec/netdata/plugins.d/charts.d.plugin debug 1 X Y Z
 ```
 
 Charts.d will run in `debug` mode, with an update frequency of `1`, evaluating only the collector scripts `X`, `Y` and `Z`. You can define zero or more collector scripts. If none is defined, charts.d will evaluate all collector script available.
