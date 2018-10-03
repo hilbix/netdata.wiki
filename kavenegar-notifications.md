@@ -11,7 +11,7 @@ You will need:
 3. Fill in KAVENEGAR_API_KEY="" KAVENEGAR_SENDER=""
 4. Add the recipient phone numbers to DEFAULT_RECIPIENT_KAVENEGAR=""
 
-Set them in `/etc/netdata/health_alarm_notify.conf`, like this:
+Set them in `/etc/netdata/health_alarm_notify.conf` (to edit it on your system run `/etc/netdata/edit-config health_alarm_notify.conf`), like this:
 
 ```
 ###############################################################################

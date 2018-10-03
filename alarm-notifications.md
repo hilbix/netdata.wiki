@@ -11,7 +11,7 @@ This script has the following features:
 
 ## Notifications Configuration
 
-Edit [`/etc/netdata/health_alarm_notify.conf`](https://github.com/netdata/netdata/blob/master/conf.d/health_alarm_notify.conf) to configure:
+Edit [`/etc/netdata/health_alarm_notify.conf`](https://github.com/netdata/netdata/blob/master/conf.d/health_alarm_notify.conf) by running `/etc/netdata/edit-config health_alarm_notify.conf` to configure:
 
 1. settings per notification method
 

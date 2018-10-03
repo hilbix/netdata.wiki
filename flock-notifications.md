@@ -10,7 +10,7 @@ The **incoming webhook URL** as given by flock.com. You can use the same on all 
 
 Get them here: https://admin.flock.com/webhooks
 
-Set them in `/etc/netdata/health_alarm_notify.conf`, like this:
+Set them in `/etc/netdata/health_alarm_notify.conf` (to edit it on your system run `/etc/netdata/edit-config health_alarm_notify.conf`), like this:
 
 ```
 ###############################################################################

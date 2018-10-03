@@ -79,6 +79,7 @@ Station 40:b8:37:5a:ed:5e (on wlan0)
 ## Configuration
 
 You can only set `ap_update_every=NUMBER` to `/etc/netdata/charts.d/ap.conf`, to give the data collection frequency.
+To edit this file on your system run `/etc/netdata/edit-config charts.d/ap.conf`.
 
 ## Auto-detection
 

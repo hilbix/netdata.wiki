@@ -62,7 +62,7 @@ I will use this API_KEY: `11111111-2222-3333-4444-555555555555`. Replace it with
 
 ### Configuring the `master`
 
-On the master, edit `/etc/netdata/stream.conf` and set these:
+On the master, edit `/etc/netdata/stream.conf` (to edit it on your system run `/etc/netdata/edit-config stream.conf`) and set these:
 
 ```bash
 [11111111-2222-3333-4444-555555555555]
@@ -86,7 +86,7 @@ When done, restart netdata on the `master` node. It is now ready to receive metr
 
 ### Configuring the `slaves`
 
-On each of the slaves, edit `/etc/netdata/stream.conf` and set these:
+On each of the slaves, edit `/etc/netdata/stream.conf` (to edit it on your system run `/etc/netdata/edit-config stream.conf`) and set these:
 
 ```bash
 [stream]

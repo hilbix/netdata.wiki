@@ -47,7 +47,7 @@ other auth methods, and more info on htdigest, can be found in lighttpd's [mod_a
 It seems that lighttpd (or some versions of it), fail to proxy compressed web responses.
 To solve this issue, disable web response compression in netdata.
 
-Open /etc/netdata/netdata.conf and set in [global]:
+Open `/etc/netdata/netdata.conf` and set in [global]:
 
 ```
 enable web responses gzip compression = no

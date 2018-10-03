@@ -1,4 +1,6 @@
-Everything related to health configuration is in `/etc/netdata/health.d`. In this directory you can put any number of files (in any number of sub-directories) with a suffix `.conf` to have them processed by netdata.
+Stock netdata health configuration is in `/usr/lib/netdata/conf.d/health.d`. These files can be overwritten by copying them and editing them in `/etc/netdata/health.d` (run `/etc/netdata/edit-config` to edit them).
+
+In `/etc/netdata/health.d` you can also put any number of files (in any number of sub-directories) with a suffix `.conf` to have them processed by netdata.
 
 Health configuration can be reloaded at any time, without restarting netdata. Just send netdata the SIGUSR2 signal, like this:
 
@@ -330,7 +332,7 @@ You can find all the variables that can be used for a given chart, using `http:/
 
 ## Alarm Actions
 
-The `exec` line in health configuration defines an external script that will be called once the alarm is triggered. The default script is **[alarm-notify.sh](https://github.com/netdata/netdata/blob/master/plugins.d/alarm-notify.sh)**. You can change the default script by editing `/etc/netdata/netdata.conf` (if you installation is old, you may need to download a fresh copy of it from netdata using the url `http://your.netdata:19999/netdata.conf).
+The `exec` line in health configuration defines an external script that will be called once the alarm is triggered. The default script is **[alarm-notify.sh](https://github.com/netdata/netdata/blob/master/plugins.d/alarm-notify.sh)**. You can change the default script by editing `/etc/netdata/netdata.conf` (if you installation is old, you may need to download a fresh copy of it from netdata using the url `http://your.netdata:19999/netdata.conf`).
 
 `alarm-notify.sh` is capable of:
 
@@ -342,7 +344,7 @@ The `exec` line in health configuration defines an external script that will be 
 
 It uses **roles**. For example `sysadmin`, `webmaster`, `dba`, etc.
 
-Each alarm is assigned to one or more roles, using the `to` line of the alarm configuration. Then `alarm-notify.sh` uses its own configuration (`/etc/netdata/health_alarm_notify.conf` the default is [here](https://github.com/netdata/netdata/blob/master/conf.d/health_alarm_notify.conf)) to find the destination address of the notification for each method. Each role may have one or more destinations.
+Each alarm is assigned to one or more roles, using the `to` line of the alarm configuration. Then `alarm-notify.sh` uses its own configuration file `/etc/netdata/health_alarm_notify.conf` the default is [here](https://github.com/netdata/netdata/blob/master/conf.d/health_alarm_notify.conf) (to edit it on your system run `/etc/netdata/edit-config health_alarm_notify.conf`) to find the destination address of the notification for each method. Each role may have one or more destinations.
 
 So, for example the `sysadmin` role may send:
 

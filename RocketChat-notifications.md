@@ -8,7 +8,7 @@ You need:
 
 Get them here: https://rocket.chat/docs/administrator-guides/integrations/index.html#how-to-create-a-new-incoming-webhook
 
-Set them in `/etc/netdata/health_alarm_notify.conf`, like this:
+Set them in `/etc/netdata/health_alarm_notify.conf` (to edit it on your system run `/etc/netdata/edit-config health_alarm_notify.conf`), like this:
 
 ```
 #------------------------------------------------------------------------------

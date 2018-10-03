@@ -193,11 +193,14 @@ Then create a API KEY with write permisions.
 
 ## configure Netdata to send alarms to Alerta
 
-In Netdata edit
+On your system run:
+
 ```
-nano /etc/netdata/health_alarm_notify.conf
+/etc/netdata/edit-config health_alarm_notify.conf
 ```
-set
+
+and set
+
 ```
 # enable/disable sending alerta notifications
 SEND_ALERTA="YES"
@@ -217,6 +220,7 @@ ALERTA_API_KEY="you last created API KEY"
 # this Environment (empty = do not send a notification for unconfigured roles):
 DEFAULT_RECIPIENT_ALERTA="Production"
 ```
+
 ## Test alarms
 
 We can test alarms with standard

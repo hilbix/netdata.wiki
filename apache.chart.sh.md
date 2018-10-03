@@ -87,6 +87,7 @@ From the apache status output it collects:
 ## Configuration
 
 The configuration is stored in `/etc/netdata/charts.d/apache.conf`.
+To edit this file on your system run `/etc/netdata/edit-config charts.d/apache.conf`.
 
 The internal default is:
 

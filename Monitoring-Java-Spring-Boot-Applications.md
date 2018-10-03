@@ -60,7 +60,7 @@ Please refer [Spring Boot Actuator: Production-ready features](https://docs.spri
 
 ## Using netdata springboot module
 
-The springboot module is enabled by default. It looks up `http://localhost:8080/metrics` and `http://127.0.0.1:8080/metrics` to detect Spring Boot application by default. You can change it by editing `/etc/netdata/python.d/springboot.conf`.
+The springboot module is enabled by default. It looks up `http://localhost:8080/metrics` and `http://127.0.0.1:8080/metrics` to detect Spring Boot application by default. You can change it by editing `/etc/netdata/python.d/springboot.conf` (to edit it on your system run `/etc/netdata/edit-config python.d/springboot.conf`).
 
 This module defines some common charts, and you can add custom charts by change the configurations.
 

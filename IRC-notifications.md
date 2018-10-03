@@ -11,7 +11,7 @@ Irssi terminal client:
 You need:
 1. The `nc` utility. If you do not set the path, netdata will search for it in your system `$PATH`.
 
-Set the path for `nc` in `/etc/netdata/health_alarm_notify.conf`, like this:
+Set the path for `nc` in `/etc/netdata/health_alarm_notify.conf` (to edit it on your system run `/etc/netdata/edit-config health_alarm_notify.conf`), like this:
 
 ```
 #------------------------------------------------------------------------------
@@ -28,7 +28,7 @@ nc="/usr/bin/nc"
 3. One or more channels ( `DEFAULT_RECIPIENT_IRC` ) to post the messages to.   
 4. An `IRC_NICKNAME` and an `IRC_REALNAME` to identify in IRC.   
 
-Set them in `/etc/netdata/health_alarm_notify.conf`, like this:
+Set them in `/etc/netdata/health_alarm_notify.conf` (to edit it on your system run `/etc/netdata/edit-config health_alarm_notify.conf`), like this:
 
 ```
 #------------------------------------------------------------------------------

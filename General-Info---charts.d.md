@@ -8,7 +8,7 @@ Charts.d looks for scripts in `/usr/lib/netdata/charts.d`. The scripts should ha
 
 ## Charts.d configuration
 
-Charts.d itself can be configured using the configuration file `/etc/netdata/charts.d.conf`. This file is also a BASH script.
+Charts.d itself can be configured using the configuration file `/etc/netdata/charts.d.conf` (to edit it on your system run `/etc/netdata/edit-config charts.d.conf`). This file is also a BASH script.
 
 In this file, you can place statements like this:
 
@@ -30,7 +30,7 @@ For a collector called `X`, the following criteria must be met:
 
 1. The collector script must be called `X.chart.sh` and placed in `/usr/libexec/netdata/charts.d`.
 
-2. If the collector script needs a configuration, it should be called `X.conf` and placed in `/etc/netdata/charts.d`. The configuration file `X.conf` is also a BASH script itself.
+2. If the collector script needs a configuration, it should be called `X.conf` and placed in `/etc/netdata/charts.d`. The configuration file `X.conf` is also a BASH script itself. To edit the default files supplied by netdata run `/etc/netdata/edit-config charts.d/X.conf`, where `X` is the name of the module.
 
 3. All functions and global variables defined in the script and its configuration, must begin with `X_`.
 
@@ -124,7 +124,7 @@ You can run `charts.d.plugin` by hand with something like this:
 
 ```sh
 
-/usr/libexec/netdata/plugins/charts.d.plugin debug 1 X Y Z
+/usr/libexec/netdata/plugins.d/charts.d.plugin debug 1 X Y Z
 ```
 
 Charts.d will run in `debug` mode, with an update frequency of `1`, evaluating only the collector scripts `X`, `Y` and `Z`. You can define zero or more collector scripts. If none is defined, charts.d will evaluate all collector script available.

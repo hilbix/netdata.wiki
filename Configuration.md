@@ -1,6 +1,11 @@
 # Netdata Configuration
 
-Configuration files are placed in `/etc/netdata`.
+User supplied configuration files are placed in `/etc/netdata`.
+
+Netdata supplied (stock) configuration files are place in `/usr/lib/netdata/conf.d`.
+To modify stock config files you should first copy them to `/etc/netdata`.
+We have supplied the script `/etc/netdata/edit-config` to help you in this process.
+Run it without any parameters to see the available stock files.
 
 ## Netdata Daemon
 

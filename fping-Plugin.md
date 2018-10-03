@@ -8,7 +8,7 @@ A recent version of `fping` is required (one that supports option ` -N `). The s
 
 The above will download, build and install the right version as `/usr/local/bin/fping`.
 
-Then you need to edit `/etc/netdata/fping.conf` like this:
+Then you need to edit `/etc/netdata/fping.conf` (to edit it on your system run `/etc/netdata/edit-config fping.conf`) like this:
 
 ```sh
 # uncomment the following line - it should already be there

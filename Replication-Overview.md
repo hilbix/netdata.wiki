@@ -85,7 +85,7 @@ These are options that affect the operation of netdata in this area:
 
 ## streaming configuration
 
-A new file is introduced: `/etc/netdata/stream.conf`. This file holds streaming configuration for both the sending and the receiving netdata.
+A new file is introduced: `/etc/netdata/stream.conf` (to edit it on your system run `/etc/netdata/edit-config stream.conf`). This file holds streaming configuration for both the sending and the receiving netdata.
 
 API keys are used to authorize the communication of a pair of sending-receiving netdata. Once the communication is authorized, the sending netdata can push metrics for any number of hosts.
 

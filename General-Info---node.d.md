@@ -12,7 +12,7 @@ In some older systems, the package named `node` is not node.js. It is a terminal
 
 ## configuring `node.d.plugin`
 
-`node.d.plugin` can work even without any configuration. Its default configuration file is [/etc/netdata/node.d.conf](https://github.com/netdata/netdata/blob/master/conf.d/node.d.conf).
+`node.d.plugin` can work even without any configuration. Its default configuration file is [/etc/netdata/node.d.conf](https://github.com/netdata/netdata/blob/master/conf.d/node.d.conf) (to edit it on your system run `/etc/netdata/edit-config node.d.conf`).
 
 ## debugging modules written for node.d.plugin
 
