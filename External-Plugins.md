@@ -8,15 +8,15 @@ Plugins using the native netdata plugin API (described below in detail), go to `
 
 Additionally, netdata offers a set of **modular plugins**. They are modular since they accept custom made modules to be included. Writing modules for these plugins is easier than accessing the native netdata API directly.
 
-1. modules of the default `bash` plugin ([charts.d.plugin](https://github.com/netdata/netdata/blob/master/plugins.d/charts.d.plugin)), go to `/usr/libexec/netdata/charts.d/*.chart.sh`.
+1. modules of the default `bash` plugin ([charts.d.plugin](https://github.com/netdata/netdata/blob/master/plugins.d/charts.d.plugin.in)), go to `/usr/libexec/netdata/charts.d/*.chart.sh`.
 
    Examples: https://github.com/netdata/netdata/tree/master/charts.d
 
-2. modules of the default `python` plugin ([python.d.plugin](https://github.com/netdata/netdata/blob/master/plugins.d/python.d.plugin)), go to `/usr/libexec/netdata/python.d/*.chart.py`.
+2. modules of the default `python` plugin ([python.d.plugin](https://github.com/netdata/netdata/blob/master/plugins.d/python.d.plugin.in)), go to `/usr/libexec/netdata/python.d/*.chart.py`.
 
    Examples: https://github.com/netdata/netdata/tree/master/python.d
 
-3. modules of the default `node.js` plugin ([node.d.plugin](https://github.com/netdata/netdata/blob/master/plugins.d/node.d.plugin)), go to `/usr/libexec/netdata/node.d/*.node.js`.
+3. modules of the default `node.js` plugin ([node.d.plugin](https://github.com/netdata/netdata/blob/master/plugins.d/node.d.plugin.in)), go to `/usr/libexec/netdata/node.d/*.node.js`.
 
    Examples: https://github.com/netdata/netdata/tree/master/node.d
 

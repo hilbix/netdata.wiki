@@ -127,7 +127,7 @@ Netdata also supports real-time alarms. Netdata alarms can be setup on any metri
 - kavenegar
 - syslog
 
-Alarms are role based (each alarm can go to one or more roles), roles are multi-recipient and multi-channel (i.e. `sysadmin` = several email recipients + pushover) and each recipient may filter severity. You can also add more notification methods quite easily ([it is a shell script](https://github.com/netdata/netdata/blob/master/plugins.d/alarm-notify.sh)).
+Alarms are role based (each alarm can go to one or more roles), roles are multi-recipient and multi-channel (i.e. `sysadmin` = several email recipients + pushover) and each recipient may filter severity. You can also add more notification methods quite easily ([it is a shell script](https://github.com/netdata/netdata/blob/master/plugins.d/alarm-notify.sh.in)).
 
 The number of metrics collected by netdata provides very interesting alarms. Install netdata and run this:
 
