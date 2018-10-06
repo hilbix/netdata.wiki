@@ -9,7 +9,7 @@ Linux:
 
    - Arch Linux (`sudo pacman -S netdata`)
    - Alpine Linux (`sudo apk add netdata`)
-   - Debian Linux (`sudo apt-get install netdata`)
+   - Debian Linux (`sudo apt install netdata`)
    - Gentoo Linux (`sudo emerge --ask netdata`)
    - OpenSUSE (`sudo zypper install netdata`)
    - Solus Linux (`sudo eopkg install netdata`)
