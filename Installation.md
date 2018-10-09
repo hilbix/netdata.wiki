@@ -401,7 +401,7 @@ Delete the netdata files:
 2. `groupdel netdata`
 3. `userdel netdata`
 4. `rm /etc/logrotate.d/netdata`
-5. `rm /etc/systemd/system/netdata.service` or `rm /etc/init.d/netdata`, depending on the distro.
+5. `rm /lib/systemd/system/netdata.service` or `rm /etc/init.d/netdata`, depending on the distro.
 
 ---
 
