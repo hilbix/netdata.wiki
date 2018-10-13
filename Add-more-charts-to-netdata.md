@@ -45,7 +45,7 @@ To make it easier to develop plugins, and minimize the number of threads and pro
 
 #### enabling and disabling plugins
 
-To control which plugins netdata runs, edit `netdata.conf` and check the `[plugins]` section. It looks like this:
+To control which plugins netdata run, edit `netdata.conf` and check the `[plugins]` section. It looks like this:
 
 ```
 [plugins]
