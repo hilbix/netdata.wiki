@@ -118,13 +118,13 @@ plugin | language | plugin<br/>configuration | modules<br/>configuration
 `tc.plugin`<br/>(internal plugin for collecting Linux traffic QoS)|`C`|`netdata.conf` section `[plugin:tc]`|The plugin runs an external helper called `tc-qos-helper.sh` to interface with the `tc` command. This helper supports a few additional options using `tc-qos-helper.conf`.
 
 
-## writing netdata plugins
+## writing data collection modules
 
 You can add custom plugins following the [External Plugins Guide](https://github.com/netdata/netdata/wiki/External-Plugins).
 
 ---
 
-# available netdata plugins
+# available data collection modules
 
 These are all the data collection plugins currently available.
 
