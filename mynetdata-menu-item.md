@@ -18,7 +18,7 @@ Netdata has a different approach:
 
 1. data collection happens per second
 2. thousands of metrics per server are collected
-3. data do not leave the server they are collected
+3. data do not leave the server where they are collected
 4. netdata servers do not talk to each other
 5. your browser connects all the netdata servers
 
