@@ -108,118 +108,94 @@ Notes on memory management
 
 **Python Modules**
 * [[How to write new module]]
-* [apache](https://github.com/netdata/netdata/tree/master/python.d#apache)
-* [apache_cache](https://github.com/netdata/netdata/tree/master/python.d#apache_cache)
-* [beanstalkd](https://github.com/netdata/netdata/tree/master/python.d#beanstalk)
-* [bind_rndc](https://github.com/netdata/netdata/tree/master/python.d#bind_rndc)
-* [ceph](https://github.com/netdata/netdata/tree/master/python.d#ceph)
-* [couchdb](https://github.com/netdata/netdata/tree/master/python.d#couchdb)
-* [cpuidle](https://github.com/netdata/netdata/tree/master/python.d#cpuidle)
-* [cpufreq](https://github.com/netdata/netdata/tree/master/python.d#cpufreq)
-* [dns_query_time](https://github.com/netdata/netdata/tree/master/python.d#dns_query_time)
-* [dovecot](https://github.com/netdata/netdata/tree/master/python.d#dovecot)
-* [elasticsearch](https://github.com/netdata/netdata/tree/master/python.d#elasticsearch)
-* [exim](https://github.com/netdata/netdata/tree/master/python.d#exim)
-* [fail2ban](https://github.com/netdata/netdata/tree/master/python.d#fail2ban)
-* [freeradius](https://github.com/netdata/netdata/tree/master/python.d#freeradius)
-* [go_expvar](https://github.com/netdata/netdata/tree/master/python.d#go_expvar)
-* [haproxy](https://github.com/netdata/netdata/tree/master/python.d#haproxy)
-* [hddtemp](https://github.com/netdata/netdata/tree/master/python.d#hddtemp)
-* [httpcheck](https://github.com/netdata/netdata/tree/master/python.d#httpcheck)
-* [icecast](https://github.com/netdata/netdata/tree/master/python.d#icecast)
-* [ipfs](https://github.com/netdata/netdata/tree/master/python.d#IPFS)
-* [isc_dhcpd](https://github.com/netdata/netdata/tree/master/python.d#isc_dhcpd)
-* [litespeed](https://github.com/netdata/netdata/tree/master/python.d#litespeed)
-* [mdstat](https://github.com/netdata/netdata/tree/master/python.d#mdstat)
-* [megacli](https://github.com/netdata/netdata/tree/master/python.d#megacli)
-* [memcached](https://github.com/netdata/netdata/tree/master/python.d#memcached)
-* [mongodb](https://github.com/netdata/netdata/tree/master/python.d#mongodb)
-* [mysql](https://github.com/netdata/netdata/tree/master/python.d#mysql)
-* [nginx](https://github.com/netdata/netdata/tree/master/python.d#nginx)
-* [nginx_plus](https://github.com/netdata/netdata/tree/master/python.d#nginx_plus)
-* [nsd](https://github.com/netdata/netdata/tree/master/python.d#nsd)
-* [ntpd](https://github.com/netdata/netdata/tree/master/python.d#ntpd)
-* [ovpn_status_log](https://github.com/netdata/netdata/tree/master/python.d#ovpn_status_log)
-* [phpfpm](https://github.com/netdata/netdata/tree/master/python.d#phpfpm)
-* [portcheck](https://github.com/netdata/netdata/tree/master/python.d#portcheck)
-* [postfix](https://github.com/netdata/netdata/tree/master/python.d#postfix)
-* [postgres](https://github.com/netdata/netdata/tree/master/python.d#postgres)
-* [powerdns](https://github.com/netdata/netdata/tree/master/python.d#powerdns)
-* [puppet](https://github.com/netdata/netdata/tree/master/python.d#puppet)
-* [rabbitmq](https://github.com/netdata/netdata/tree/master/python.d#rabbitmq)
-* [redis](https://github.com/netdata/netdata/tree/master/python.d#redis)
-* [rethinkdb](https://github.com/netdata/netdata/tree/master/python.d#rethinkdb)
-* [retroshare](https://github.com/netdata/netdata/tree/master/python.d#retroshare)
-* [sensors](https://github.com/netdata/netdata/tree/master/python.d#sensors)
-* [spigotmc](https://github.com/netdata/netdata/tree/master/python.d#spigotmc)
-* [springboot](https://github.com/netdata/netdata/tree/master/python.d#springboot)
-* [squid](https://github.com/netdata/netdata/tree/master/python.d#squid)
-* [smartd_log](https://github.com/netdata/netdata/tree/master/python.d#smartd_log)
-* [tomcat](https://github.com/netdata/netdata/tree/master/python.d#tomcat)
-* [traefik](https://github.com/netdata/netdata/tree/master/python.d#traefik)
-* [unbound](https://github.com/netdata/netdata/tree/master/python.d#unbound)
-* [varnish](https://github.com/netdata/netdata/tree/master/python.d#varnish-cache)
-* [w1sensor](https://github.com/netdata/netdata/tree/master/python.d#w1sensor)
-* [web_log](https://github.com/netdata/netdata/tree/master/python.d#web_log)
+* [apache](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/apache#apache)
+* [beanstalk](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/beanstalk#beanstalk)
+* [bind_rndc](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/bind_rndc#bind_rndc)
+* [ceph](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/ceph#ceph)
+* [couchdb](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/couchdb#couchdb)
+* [cpuidle](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/cpuidle#cpuidle)
+* [cpufreq](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/cpufreq#cpufreq)
+* [dns_query_time](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/dns_query_time#dns_query_time)
+* [dovecot](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/dovecot#dovecot)
+* [elasticsearch](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/elasticsearch#elasticsearch)
+* [exim](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/exim#exim)
+* [fail2ban](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/fail2ban#fail2ban)
+* [freeradius](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/freeradius#freeradius)
+* [go_expvar](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/go_expvar#go_expvar)
+* [haproxy](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/haproxy#haproxy)
+* [hddtemp](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/hddtemp#hddtemp)
+* [httpcheck](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/httpcheck#httpcheck)
+* [icecast](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/icecast#icecast)
+* [ipfs](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/ipfs#ipfs)
+* [isc_dhcpd](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/isc_dhcpd#isc_dhcpd)
+* [litespeed](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/litespeed#litespeed)
+* [mdstat](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/mdstat#mdstat)
+* [megacli](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/megacli#megacli)
+* [memcached](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/memcached#memcached)
+* [mongodb](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/mongodb#mongodb)
+* [mysql](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/mysql#mysql)
+* [nginx](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/nginx#nginx)
+* [nginx_plus](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/nginx_plus#nginx_plus)
+* [nsd](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/nsd#nsd)
+* [ntpd](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/ntpd#ntpd)
+* [ovpn_status_log](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/ovpn_status_log#ovpn_status_log)
+* [phpfpm](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/phpfpm#phpfpm)
+* [portcheck](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/portcheck#portcheck)
+* [postfix](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/postfix#postfix)
+* [postgres](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/postgres#postgres)
+* [powerdns](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/powerdns#powerdns)
+* [puppet](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/puppet#puppet)
+* [rabbitmq](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/rabbitmq#rabbitmq)
+* [redis](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/redis#redis)
+* [rethinkdbs](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/rethinkdbs#rethinkdbs)
+* [retroshare](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/retroshare#retroshare)
+* [sensors](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/sensors#sensors)
+* [spigotmc](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/spigotmc#spigotmc)
+* [springboot](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/springboot#springboot)
+* [squid](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/squid#squid)
+* [smartd_log](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/smartd_log#smartd_log)
+* [tomcat](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/tomcat#tomcat)
+* [traefik](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/traefik#traefik)
+* [unbound](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/unbound#unbound)
+* [varnish](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/varnish#varnish)
+* [w1sensor](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/w1sensor#w1sensor)
+* [web_log](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/web_log#web_log)
 
 **Node.js Modules**
 * [[General Info - node.d]]
-* [named.node.js](https://github.com/netdata/netdata/blob/master/conf.d/node.d/named.conf.md)
-* [sma_webbox.node.js](https://github.com/netdata/netdata/blob/master/conf.d/node.d/sma_webbox.conf.md)
-* [fronius.node.js](https://github.com/netdata/netdata/blob/master/conf.d/node.d/fronius.conf.md)
-* [stiebeleltron.node.js](https://github.com/netdata/netdata/blob/master/conf.d/node.d/stiebeleltron.conf.md)
-* [snmp.node.js](https://github.com/netdata/netdata/blob/master/conf.d/node.d/snmp.conf.md)
+* [named](https://github.com/netdata/netdata/tree/master/collectors/node.d.plugin/named#named)
+* [sma_webbox](https://github.com/netdata/netdata/tree/master/collectors/node.d.plugin/sma_webbox#sma_webbox)
+* [fronius](https://github.com/netdata/netdata/tree/master/collectors/node.d.plugin/fronius#fronius)
+* [stiebeleltron](https://github.com/netdata/netdata/tree/master/collectors/node.d.plugin/stiebeleltron#stiebeleltron)
+* [snmp](https://github.com/netdata/netdata/tree/master/collectors/node.d.plugin/snmp#snmp)
 
 **BASH Modules**
 * [[General Info - charts.d]]
 
 **Active BASH Modules**
-* [[ap.chart.sh]]<br/>
-  **hostapd access points**
-* [[apcupsd.chart.sh]]<br/>
-  **APC UPSes**
-* [[example.chart.sh]]<br/>
-  **Skeleton to copy and adapt**
-* [libreswan.chart.sh](https://github.com/netdata/netdata/tree/master/charts.d#libreswan)<br/>
-  **LibreSWAN IPSEC tunnels**
-* [nut.chart.sh](https://github.com/netdata/netdata/tree/master/charts.d#nut)<br/>
-  **NUT UPSes**
-* [[opensips.chart.sh]]<br/>
-  **SIP Server**
+* [ap - hostapd access points](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/ap#access-point-plugin-ap)
+* [apcupsd](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/apcupsd)
+* [example](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/example)
+* [libreswan](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/libreswan#libreswan)
+* [nut](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/nut#nut)<br/>
+* [opensips](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/opensips)
 
 **Obsolete BASH Modules**
-* ~[[apache.chart.sh]]~<br/>
-  (see python.d/apache)
-* ~[[cpufreq.chart.sh]]~<br/>
-  (see python.d/cpufreq)
-* ~[[cpu_apps.chart.sh]]~<br/>
-  (see by apps.plugin)
-* ~[[exim.chart.sh]]~<br/>
-  (see python.d/exim)
-* ~[hddtemp](https://github.com/netdata/netdata/tree/master/charts.d#hddtemp)~<br/>
-  (see python.d/hddtemp)
-* ~[[load_average.chart.sh]]~<br/>
-  (now an netdata internal plugin)
-* ~[[mem_apps.chart.sh]]~<br/>
-  (see apps.plugin)
-* ~[[mysql.chart.sh]]~<br/>
-  (see python.d/mysql)
-* ~[[nginx.chart.sh]]~<br/>
-  (see python.d/nginx)
-* ~[[phpfpm.chart.sh]]~<br/>
-  (see python.d/phpfpm)
-* ~[postfix.chart.sh](https://github.com/netdata/netdata/tree/master/charts.d#postfix)~<br/>
-  (see python.d/postfix)
-* ~[sensors.chart.sh](https://github.com/netdata/netdata/tree/master/charts.d#sensors)~<br/>
-  (see python.d/sensors - but can be useful for reading RPi temperatures)
-* ~[squid.chart.sh](https://github.com/netdata/netdata/tree/master/charts.d#squid)~<br/>
-  (see python.d/squid)
-* ~[[tomcat.chart.sh]]~<br/>
-  (see python.d/tomcat)
+* [apache](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/apache)
+* [cpufreq](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/cpufreq)
+* [cpu_apps](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/cpu_apps)
+* [exim](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/exim)
+* [hddtemp](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/hddtemp)
+* [load_average](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/load_average)
+* [mem_apps](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/mem_apps)
+* [mysql](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/mysql)
+* [nginx](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/nginx)
+* [phpfpm](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/phpfpm)
+* [postfix](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/postfix)
+* [sensors](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/sensors)
+* [squid](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/squid)
+* [tomcat](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/tomcat)
 
-
-**JAVA Modules**
-* [jmx](https://github.com/netdata/netdata/blob/master/java.d/README.md#Jmx)
 ---
 
 **API Documentation**
