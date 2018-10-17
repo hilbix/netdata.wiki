@@ -39,7 +39,7 @@ Notes on memory management
 <br/>archiving netdata collected metrics to a time-series database
 
 * [[netdata-backends]]<br/>`graphite`, `opentsdb`, `kairosdb`, `influxdb`, `elasticsearch`, `blueflood`
-* [netdata with prometheus](https://github.com/netdata/netdata/wiki/Using-Netdata-with-Prometheus)
+* [netdata with prometheus](https://github.com/netdata/netdata/tree/master/backends/prometheus)
 * Walk Through: [netdata with prometheus and grafana](https://github.com/netdata/netdata/wiki/Netdata,-Prometheus,-and-Grafana-Stack)
 
 ---
