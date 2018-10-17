@@ -1,1 +1,2 @@
-Documentation moved [here](https://github.com/netdata/netdata/blob/master/conf.d/node.d/snmp.conf.md).
+
+> Moved to [https://github.com/netdata/netdata/tree/master/collectors/node.d.plugin/snmp](https://github.com/netdata/netdata/tree/master/collectors/node.d.plugin/snmp)

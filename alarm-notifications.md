@@ -1,6 +1,6 @@
 Each netdata alarm can have its own alarm action.
 
-The default alarm action is the script [`alarm-notify.sh`](https://github.com/netdata/netdata/blob/master/plugins.d/alarm-notify.sh.in).
+The default alarm action is the script [`alarm-notify.sh`](https://github.com/netdata/netdata/blob/master/health/alarm-notify.sh.in).
 
 This script has the following features:
 
@@ -11,7 +11,7 @@ This script has the following features:
 
 ## Notifications Configuration
 
-Edit [`/etc/netdata/health_alarm_notify.conf`](https://github.com/netdata/netdata/blob/master/conf.d/health_alarm_notify.conf) by running `/etc/netdata/edit-config health_alarm_notify.conf` to configure:
+Edit [`/etc/netdata/health_alarm_notify.conf`](https://github.com/netdata/netdata/blob/master/health/health_alarm_notify.conf) by running `/etc/netdata/edit-config health_alarm_notify.conf` to configure:
 
 1. settings per notification method
 
