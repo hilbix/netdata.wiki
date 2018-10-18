@@ -3,42 +3,42 @@
 * [[Why netdata]]
 * **[[Installation]]**
 * [Installation with docker](https://github.com/netdata/netdata/wiki/Install-netdata-with-Docker)
-* [[Command Line Options]]
+* [Command Line Options](https://github.com/netdata/netdata/tree/master/daemon#command-line-options)
 * [[Configuration]]
-* [[Log Files]]
-* [[Tracing Options]]
+* [Log Files](https://github.com/netdata/netdata/tree/master/daemon#log-files)
+* [Tracing Options](https://github.com/netdata/netdata/tree/master/daemon#debugging)
 
 ---
 
 **Running Netdata**
 * [[Performance]]
-* [[Memory Requirements]]
+* [Memory Requirements](https://github.com/netdata/netdata/tree/master/database)
 * [[netdata Security]]
-* [[netdata OOMScore]]
-* [[netdata process priority]]
+* [netdata OOMScore](https://github.com/netdata/netdata/tree/master/daemon#oom-score)
+* [netdata process priority](https://github.com/netdata/netdata/tree/master/daemon#netdata-process-scheduling-policy)
 
 Special Uses
 * [[netdata for IoT]]<br/>lower netdata resource utilization
 * [[high performance netdata]]<br/>netdata public on the internet
 
 Notes on memory management
-* [Memory deduplication](https://github.com/netdata/netdata/wiki/Memory-Deduplication---Kernel-Same-Page-Merging---KSM)<br/>half netdata memory requirements
-* [[netdata virtual memory size]]
+* [Memory deduplication](https://github.com/netdata/netdata/tree/master/database#ksm)<br/>half netdata memory requirements
+* [netdata virtual memory size](https://github.com/netdata/netdata/tree/master/daemon#virtual-memory)
 
 ---
 
-**Database Replication and Mirroring**
+**Metrics Streaming, Database Replication and Mirroring**
 
-* [[Replication Overview]]
-* [[monitoring ephemeral nodes]]<br/>Use netdata to monitor auto-scaled cloud servers.
-* [[netdata proxies]]<br/>Streaming netdata metrics between netdata servers.
+* [Replication Overview](https://github.com/netdata/netdata/tree/master/streaming#metrics-streaming)
+* [monitoring ephemeral nodes](https://github.com/netdata/netdata/tree/master/streaming#monitoring-ephemeral-nodes)<br/>Use netdata to monitor auto-scaled cloud servers.
+* [netdata proxies](https://github.com/netdata/netdata/tree/master/streaming#proxies)<br/>Streaming netdata metrics between netdata servers.
 
 ---
 
 **Backends**
 <br/>archiving netdata collected metrics to a time-series database
 
-* [[netdata-backends]]<br/>`graphite`, `opentsdb`, `kairosdb`, `influxdb`, `elasticsearch`, `blueflood`
+* [netdata-backends](https://github.com/netdata/netdata/tree/master/backends)<br/>`graphite`, `opentsdb`, `kairosdb`, `influxdb`, `elasticsearch`, `blueflood`
 * [netdata with prometheus](https://github.com/netdata/netdata/tree/master/backends/prometheus)
 * Walk Through: [netdata with prometheus and grafana](https://github.com/netdata/netdata/wiki/Netdata,-Prometheus,-and-Grafana-Stack)
 
@@ -47,57 +47,57 @@ Notes on memory management
 **Health monitoring - Alarms**
 <br/>alarms and alarm notifications in netdata
 
-* [Overview](https://github.com/netdata/netdata/wiki/health-monitoring)
-* [Reference](https://github.com/netdata/netdata/wiki/health-configuration-reference)<br/>reference for writing alarms
-* [Examples](https://github.com/netdata/netdata/wiki/health-configuration-examples)<br/>simple how-to for writing alarms
-* [Notifications Configuration](https://github.com/netdata/netdata/wiki/alarm-notifications)<br/>
-  - [web notifications](https://github.com/netdata/netdata/wiki/web-browser-notifications)
-  - [alerta.io](https://github.com/netdata/netdata/wiki/Alerta-monitoring-system)
-  - [discordapp.com](https://github.com/netdata/netdata/wiki/discord-notifications)
-  - [emails](https://github.com/netdata/netdata/wiki/email-notifications)
-  - [flock.com](https://github.com/netdata/netdata/wiki/flock-notifications)
-  - [irc](https://github.com/netdata/netdata/wiki/IRC-notifications)
-  - [kavenegar.com](https://github.com/netdata/netdata/wiki/kavenegar-notifications)
-  - [messagebird.com](https://github.com/netdata/netdata/wiki/messagebird-notifications)
-  - [pagerduty.com](https://github.com/netdata/netdata/wiki/pagerduty-notifications)
-  - [pushbullet.com](https://github.com/netdata/netdata/wiki/pushbullet-notifications)
-  - [pushover.net](https://github.com/netdata/netdata/wiki/pushover-notifications)
-  - [rocketchat](https://github.com/netdata/netdata/wiki/RocketChat-notifications)
-  - [slack.com](https://github.com/netdata/netdata/wiki/slack-notifications)
-  - [system log](https://github.com/netdata/netdata/wiki/Syslog-Notifications)
-  - [telegram.org](https://github.com/netdata/netdata/wiki/telegram-notifications)
-  - [twilio.com](https://github.com/netdata/netdata/wiki/twilio-notifications)
-  - [Amazon SNS](https://github.com/netdata/netdata/wiki/Amazon-SNS-Notifications)
+* [Overview](https://github.com/netdata/netdata/tree/master/health#health-monitoring)
+* [Reference](https://github.com/netdata/netdata/tree/master/health#health-configuration-reference)<br/>reference for writing alarms
+* [Examples](https://github.com/netdata/netdata/tree/master/health#examples)<br/>simple how-to for writing alarms
+* [Notifications Configuration](https://github.com/netdata/netdata/tree/master/health/notifications#netdata-alarm-notifications)<br/>
+  - [web notifications](https://github.com/netdata/netdata/tree/master/health/notifications/web)
+  - [alerta.io](https://github.com/netdata/netdata/tree/master/health/notifications/alerta)
+  - [Amazon SNS](https://github.com/netdata/netdata/tree/master/health/notifications/awssns)
+  - [discordapp.com](https://github.com/netdata/netdata/tree/master/health/notifications/discord)
+  - [emails](https://github.com/netdata/netdata/tree/master/health/notifications/email)
+  - [flock.com](https://github.com/netdata/netdata/tree/master/health/notifications/flock)
+  - [irc](https://github.com/netdata/netdata/tree/master/health/notifications/irc)
+  - [kavenegar.com](https://github.com/netdata/netdata/tree/master/health/notifications/kavenegar)
+  - [messagebird.com](https://github.com/netdata/netdata/tree/master/health/notifications/messagebird)
+  - [pagerduty.com](https://github.com/netdata/netdata/tree/master/health/notifications/pagerduty)
+  - [pushbullet.com](https://github.com/netdata/netdata/tree/master/health/notifications/pushbullet)
+  - [pushover.net]https://github.com/netdata/netdata/tree/master/health/notifications/pushover)
+  - [rocketchat](https://github.com/netdata/netdata/tree/master/health/notifications/rocketchat)
+  - [slack.com](https://github.com/netdata/netdata/tree/master/health/notifications/slack)
+  - [syslog](https://github.com/netdata/netdata/tree/master/health/notifications/syslog)
+  - [telegram.org](https://github.com/netdata/netdata/tree/master/health/notifications/telegram)
+  - [twilio.com](https://github.com/netdata/netdata/tree/master/health/notifications/twilio)
 * [[health API calls]]
-* [[troubleshooting alarms]]
+* [troubleshooting alarms](https://github.com/netdata/netdata/tree/master/health#troubleshooting)
 
 ---
 
 **Netdata Registry**
-* [[mynetdata Menu Item]]
+* [mynetdata Menu Item](https://github.com/netdata/netdata/tree/master/registry#netdata-registry)
 
 ---
 
 **Monitoring Info**
 * [Monitoring web servers](https://github.com/netdata/netdata/wiki/The-spectacles-of-a-web-server-log-file)
 <br/>The spectacles of a web server log file
-* [[monitoring ephemeral containers]]<br/>Use netdata to monitor **auto-scaled containers**.
-* [[monitoring systemd services]]
+* [monitoring ephemeral containers](https://github.com/netdata/netdata/tree/master/collectors/cgroups.plugin#monitoring-ephemeral-containers)<br/>Use netdata to monitor **auto-scaled containers**.
+* [monitoring systemd services](https://github.com/netdata/netdata/tree/master/collectors/cgroups.plugin#monitoring-systemd-services)
 * [[monitoring cgroups]]<br/>Use netdata to monitor **containers** and **virtual machines**.
 * [monitoring IPMI]((https://github.com/netdata/netdata/tree/master/collectors/freeipmi.plugin)<br/>Use netdata to monitor **enterprise server hardware**
-* [[Monitoring disks]]
-* [[Monitoring Go Applications]]
+* [Monitoring disks](https://github.com/netdata/netdata/tree/master/collectors/proc.plugin#monitoring-disks)
+* [Monitoring Go Applications](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/go_expvar)
 
 ---
 
 **Netdata Badges**
-* [[Generating Badges]]
+* [Generating Badges](https://github.com/netdata/netdata/tree/master/web/api/badges#netdata-badges)
 
 ---
 
 **Data Collection**
 * **[Add more charts to netdata](https://github.com/netdata/netdata/wiki/Add-more-charts-to-netdata)**
-* [[Internal Plugins]]
+* [Internal Plugins](https://github.com/netdata/netdata/tree/master/collectors)
 * [External Plugins](https://github.com/netdata/netdata/tree/master/collectors/plugins.d)
 * [statsd](https://github.com/netdata/netdata/tree/master/collectors/statsd.plugin)<br/>netdata is a fully featured statsd server
 * [[Third Party Plugins]]<br/>netdata plugins distributed by third parties
@@ -171,7 +171,7 @@ Notes on memory management
 * [snmp](https://github.com/netdata/netdata/tree/master/collectors/node.d.plugin/snmp#snmp)
 
 **BASH Modules**
-* [[General Info - charts.d]]
+* [General Info - charts.d](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin#chartsdplugin)
 
 **Active BASH Modules**
 * [ap - hostapd access points](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/ap#access-point-plugin-ap)
@@ -200,9 +200,8 @@ Notes on memory management
 ---
 
 **API Documentation**
-* [[REST API v1]]
-* [[Obsolete REST API pre-v1]]
-* [[Receiving netdata metrics from shell scripts]]
+* [REST API v1](https://github.com/netdata/netdata/tree/master/web/api#netdata-rest-api)
+* [Receiving netdata metrics from shell scripts](https://github.com/netdata/netdata/tree/master/web/api#using-the-api-from-shell-scripts)
 
 ---
 
