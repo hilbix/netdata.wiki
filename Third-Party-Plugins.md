@@ -19,3 +19,8 @@ Collect [number of currently logged-on users](https://github.com/veksh/netdata-n
 
 ## CyberPower UPS
 [cyberups plugin](https://github.com/HawtDogFlvrWtr/netdata_cyberpwrups_plugin) polls the USB connected CyberPower UPS for stats.
+
+## Nim
+
+There is an unofficial [nim plugin helper](https://github.com/FedericoCeratto/nim-netdata-plugin)
+
