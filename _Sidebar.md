@@ -62,7 +62,7 @@ Notes on memory management
   - [messagebird.com](https://github.com/netdata/netdata/tree/master/health/notifications/messagebird)
   - [pagerduty.com](https://github.com/netdata/netdata/tree/master/health/notifications/pagerduty)
   - [pushbullet.com](https://github.com/netdata/netdata/tree/master/health/notifications/pushbullet)
-  - [pushover.net]https://github.com/netdata/netdata/tree/master/health/notifications/pushover)
+  - [pushover.net](https://github.com/netdata/netdata/tree/master/health/notifications/pushover)
   - [rocketchat](https://github.com/netdata/netdata/tree/master/health/notifications/rocketchat)
   - [slack.com](https://github.com/netdata/netdata/tree/master/health/notifications/slack)
   - [syslog](https://github.com/netdata/netdata/tree/master/health/notifications/syslog)
@@ -83,8 +83,8 @@ Notes on memory management
 <br/>The spectacles of a web server log file
 * [monitoring ephemeral containers](https://github.com/netdata/netdata/tree/master/collectors/cgroups.plugin#monitoring-ephemeral-containers)<br/>Use netdata to monitor **auto-scaled containers**.
 * [monitoring systemd services](https://github.com/netdata/netdata/tree/master/collectors/cgroups.plugin#monitoring-systemd-services)
-* [[monitoring cgroups]]<br/>Use netdata to monitor **containers** and **virtual machines**.
-* [monitoring IPMI]((https://github.com/netdata/netdata/tree/master/collectors/freeipmi.plugin)<br/>Use netdata to monitor **enterprise server hardware**
+* [monitoring cgroups](https://github.com/netdata/netdata/tree/master/collectors/cgroups.plugin)<br/>Use netdata to monitor **containers** and **virtual machines**.
+* [monitoring IPMI](https://github.com/netdata/netdata/tree/master/collectors/freeipmi.plugin)<br/>Use netdata to monitor **enterprise server hardware**
 * [Monitoring disks](https://github.com/netdata/netdata/tree/master/collectors/proc.plugin#monitoring-disks)
 * [Monitoring Go Applications](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/go_expvar)
 
