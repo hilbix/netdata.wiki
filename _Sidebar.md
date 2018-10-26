@@ -145,6 +145,7 @@ Notes on memory management
 * [postfix](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/postfix#postfix)
 * [postgres](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/postgres#postgres)
 * [powerdns](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/powerdns#powerdns)
+* [proxysql](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/proxysql#proxysql)
 * [puppet](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/puppet#puppet)
 * [rabbitmq](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/rabbitmq#rabbitmq)
 * [redis](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/redis#redis)
