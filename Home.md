@@ -74,7 +74,7 @@ Toronto (Canada)|**[toronto.my-netdata.io](https://toronto.my-netdata.io)**|[![R
 
 Click this image to interact with it (most icons link to related documentation):
 
-[![netdata-infographic](https://user-images.githubusercontent.com/2662304/47668895-4d291600-dbb2-11e8-8ce4-bb328cd60313.png)](https://my-netdata.io/infographic.html)
+[![netdata-infographic](https://user-images.githubusercontent.com/2662304/47672043-a47eb480-dbb9-11e8-92a4-fa422d053309.png)](https://my-netdata.io/infographic.html)
 
 
 ## Installation
