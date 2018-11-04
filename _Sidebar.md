@@ -164,7 +164,7 @@ Notes on memory management
 * [web_log](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/web_log#web_log)
 
 **Node.js Modules**
-* [[General Info - node.d]]
+* [General Info - node.d](https://github.com/netdata/netdata/tree/master/collectors/node.d.plugin)
 * [named](https://github.com/netdata/netdata/tree/master/collectors/node.d.plugin/named#named)
 * [sma_webbox](https://github.com/netdata/netdata/tree/master/collectors/node.d.plugin/sma_webbox#sma_webbox)
 * [fronius](https://github.com/netdata/netdata/tree/master/collectors/node.d.plugin/fronius#fronius)
