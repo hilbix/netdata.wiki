@@ -108,7 +108,7 @@ Notes on memory management
 * [freeipmi.plugin](https://github.com/netdata/netdata/tree/master/collectors/freeipmi.plugin)
 
 **Python Modules**
-* [[How to write new module]]
+* [How to write new module](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin)
 * [apache](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/apache#apache)
 * [beanstalk](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/beanstalk#beanstalk)
 * [bind_rndc](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/bind_rndc#bind_rndc)
