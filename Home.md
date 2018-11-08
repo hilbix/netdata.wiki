@@ -6,46 +6,18 @@
 >
 > [![New Users Today](http://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_entries&dimensions=persons&after=-86400&options=unaligned&group=incremental-sum&label=new%20users%20today&units=null&value_color=blue&precision=0&v42)](https://registry.my-netdata.io/#menu_netdata_submenu_registry) [![New Machines Today](https://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_entries&dimensions=machines&group=incremental-sum&after=-86400&options=unaligned&label=servers%20added%20today&units=null&value_color=orange&precision=0&v42)](https://registry.my-netdata.io/#menu_netdata_submenu_registry) [![Sessions Today](https://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_sessions&after=-86400&group=incremental-sum&options=unaligned&label=sessions%20served%20today&units=null&value_color=yellowgreen&precision=0&v42)](https://registry.my-netdata.io/#menu_netdata_submenu_registry)<br/>_Check **[[Generating Badges]]** for more information._
 
-`Mar 27th, 2018` - **[netdata v1.10.0 released!](https://github.com/netdata/netdata/releases)**
+`Nov 6th, 2018` - **[netdata v1.11.0 released!](https://github.com/netdata/netdata/releases)**
 
- - new web server, a lot faster and more secure
- - updated all javascript libraries to their latest versions (fixed compatibility issues - now netdata chart can now be embedded on **Atlassian Confluence** pages and remain fully interactive!)
- - new plugins:
-   - **BTRFS** (visualize BTRFS allocation with alarms)
-   - **bcache** (monitor hybrid setups HDD + SSD)
-   - **ceph**
-   - **nginx plus**
-   - **libreswan** (monitor the traffic of IPSEC tunnels)
-   - **traefik**
-   - **icecast**
-   - **ntpd**
-   - **httpcheck** (monitor any remote web server)
-   - **portcheck** (monitor any remote TCP port)
-   - **spring-boot** (monitor java spring-boot apps)
-   - **dnsdist**
-   - **Linux hugepages**
- - improved plugins:
-   - **statsd**
-   - **web_log**
-   - **cgroups** for containers and VMs monitoring (netdata now supports **systemd-nspawn** and **kubernetes** - fixed security issue with `cgroup-network`)
-   - **Linux memory**
-   - **diskspace**
-   - **network interfaces**
-   - **postgres**
-   - **rabbitmq**
-   - **apps.plugin** (now it also tracks swap usage per process)
-   - **haproxy**
-   - **uptime**
-   - **ksm** (kernel memory deduper)
-   - **mdstat** (software raid)
-   - **elasticsearch**
-   - **apcupsd**
-   - **dhcpd**
-   - **fronius**
-   - **stiebeletron**
- - new alarm notification methods
-   - **alerta**
-   - **IRC** (post on IRC channels)
+ - New query engine, supporting statistical functions.
+ - Fixed security issues identified by Red4Sec.com and Synacktiv.
+ - New Data Collection Modules: `rethinkdbs`, `proxysql`, `litespeed`, `uwsgi`, `unbound`, `powerdns`, `dockerd`, `puppet`, `logind`, `adaptec_raid`, `megacli`, `spigotmc`, `boinc`, `w1sensor`, `monit`, `linux_power_supplies`.
+ - Improved Data Collection Modules: `statsd.plugin`, `apps.plugin`, `freeipmi.plugin`, `proc.plugin`, `diskspace.plugin`, `freebsd.plugin`, `python.d.plugin`, `web_log`, `nginx_plus`, `ipfs`, `fail2ban`, `ceph`, `elasticsearch`, `nginx_plus`,  `redis`, 
+ `beanstalk`, `mysql`, `varnish`, `couchdb`, `phpfpm`, `apache`, `icecast`, `mongodb`, `postgress`, `elasticsearch`, `mdstat`, `openvpn_log`, `snmp`, `nut`.
+
+ - Added alarms for detecting abnormally high load average, `TCP` `SYN` and `TCP` accept queue overflows, network interfaces congestion and alarms for `bcache`, `mdstat`, `apcupsd`, `mysql`.
+ - system alarms are now enabled on FreeBSD.
+ - New notification methods: **rocket.chat**, **Microsoft Teams**, **syslog**, **fleep.io**, **Amazon SNS**.
+
  - and dozens more improvements, enhancements, features and compatibility fixes
 
 ---
