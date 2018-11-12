@@ -4,7 +4,7 @@
 * **[Installation](https://github.com/netdata/netdata/tree/master/installer#installation)**
 * [Installation with docker](https://github.com/netdata/netdata/tree/master/docker#install-netdata-with-docker)
 * [Command Line Options](https://github.com/netdata/netdata/tree/master/daemon#command-line-options)
-* [[Configuration]]
+* [Configuration](https://github.com/netdata/netdata/tree/master/daemon/config#configuration-guide)
 * [Log Files](https://github.com/netdata/netdata/tree/master/daemon#log-files)
 * [Tracing Options](https://github.com/netdata/netdata/tree/master/daemon#debugging)
 
