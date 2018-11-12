@@ -1,5 +1,5 @@
 **General**
-* [Home](https://github.com/netdata/netdata/tree/master)
+* [Home](https://github.com/netdata/netdata/tree/master/README.md)
 * [[Why netdata]]
 * **[[Installation]]**
 * [Installation with docker](https://github.com/netdata/netdata/wiki/Install-netdata-with-Docker)
