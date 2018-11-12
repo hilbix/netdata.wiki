@@ -208,8 +208,8 @@ Notes on memory management
 
 **Web Dashboards**
 * [Overview](https://github.com/netdata/netdata/tree/master/web#web-dashboards-overview)
-* [[Custom Dashboards]]
-* [[Custom Dashboard with Confluence]]
+* [Custom Dashboards](https://github.com/netdata/netdata/tree/master/web/gui/custom#custom-dashboards)
+* [Custom Dashboard with Confluence](https://github.com/netdata/netdata/tree/master/web/gui/confluence#atlassian-confluence-dashboards)
 * [[Chart Libraries]]
     - [[Dygraph]]
     - [[EasyPieChart]]
