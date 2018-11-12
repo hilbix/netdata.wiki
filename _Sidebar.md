@@ -100,7 +100,7 @@ Notes on memory management
 * [Internal Plugins](https://github.com/netdata/netdata/tree/master/collectors)
 * [External Plugins](https://github.com/netdata/netdata/tree/master/collectors/plugins.d)
 * [statsd](https://github.com/netdata/netdata/tree/master/collectors/statsd.plugin)<br/>netdata is a fully featured statsd server
-* [[Third Party Plugins]]<br/>netdata plugins distributed by third parties
+* [Third Party Plugins](https://github.com/netdata/netdata/blob/master/doc/Third-Party-Plugins.md#third-party-plugins)<br/>netdata plugins distributed by third parties
 
 **Binary Modules**
 * [apps.plugin](https://github.com/netdata/netdata/tree/master/collectors/apps.plugin)
