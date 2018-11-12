@@ -13,7 +13,7 @@
 **Running Netdata**
 * [Performance](https://github.com/netdata/netdata/blob/master/doc/Performance.md#netdata-performance)
 * [Memory Requirements](https://github.com/netdata/netdata/tree/master/database#netdata-database)
-* [[netdata Security]]
+* [netdata Security](https://github.com/netdata/netdata/blob/master/doc/netdata-security.md#netdata-security)
 * [netdata OOMScore](https://github.com/netdata/netdata/tree/master/daemon#oom-score)
 * [netdata process priority](https://github.com/netdata/netdata/tree/master/daemon#netdata-process-scheduling-policy)
 
