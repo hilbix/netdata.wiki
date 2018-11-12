@@ -68,7 +68,7 @@ Notes on memory management
   - [syslog](https://github.com/netdata/netdata/tree/master/health/notifications/syslog)
   - [telegram.org](https://github.com/netdata/netdata/tree/master/health/notifications/telegram)
   - [twilio.com](https://github.com/netdata/netdata/tree/master/health/notifications/twilio)
-* [[health API calls]]
+* [health API calls](https://github.com/netdata/netdata/tree/master/web/api/health#health-api-calls)
 * [troubleshooting alarms](https://github.com/netdata/netdata/tree/master/health#troubleshooting)
 
 ---
