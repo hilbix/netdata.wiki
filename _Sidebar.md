@@ -210,12 +210,7 @@ Notes on memory management
 * [Overview](https://github.com/netdata/netdata/tree/master/web#web-dashboards-overview)
 * [Custom Dashboards](https://github.com/netdata/netdata/tree/master/web/gui/custom#custom-dashboards)
 * [Custom Dashboard with Confluence](https://github.com/netdata/netdata/tree/master/web/gui/confluence#atlassian-confluence-dashboards)
-* [[Chart Libraries]]
-    - [[Dygraph]]
-    - [[EasyPieChart]]
-    - [[Gauge.js]]
-    - [[jQuery Sparkline]]
-    - [[Peity]]
+* [Chart Libraries](https://github.com/netdata/netdata/tree/master/web/gui/#netdata-agent-web-gui)
 
   Learn how to create dashboards with charts from one or more netdata servers!
 
