@@ -1,6 +1,6 @@
 **General**
 * [Home](https://github.com/netdata/netdata/tree/master/README.md)
-* [Why netdata](https://github.com/netdata/netdata/tree/master/doc/Why-Netdata.md)
+* [Why netdata](https://github.com/netdata/netdata/tree/master/doc/Why-Netdata.md#why-netdata)
 * **[[Installation]]**
 * [Installation with docker](https://github.com/netdata/netdata/wiki/Install-netdata-with-Docker)
 * [Command Line Options](https://github.com/netdata/netdata/tree/master/daemon#command-line-options)
