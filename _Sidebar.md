@@ -230,34 +230,31 @@ Notes on memory management
 ---
 
 **Donations**
- * [[Donations netdata has received]]
+ * [Donations netdata has received](https://github.com/netdata/netdata/blob/master/doc/Donations-netdata-has-received.md#donations-received)
 
 ---
 
 **Blog**
 * December, 2016
 
-  **[[Linux console tools, fail to report per process CPU usage properly]]**
+  **[Linux console tools, fail to report per process CPU usage properly](https://github.com/netdata/netdata/tree/master/collectors/apps.plugin#comparison-with-console-tools)**
 
 * April, 2016
 
   **[[netdata v1.1.0 released]]**
 
-  **[[You should install QoS on all your servers]]**
+  **[You should install QoS on all your servers](https://github.com/netdata/netdata/tree/master/collectors/tc.plugin#tcplugin)**
   (Linux QoS for humans)
 
-  **[[Monitor application bandwidth with Linux QoS]]**
+  **[Monitor application bandwidth with Linux QoS](https://github.com/netdata/netdata/tree/master/collectors/tc.plugin#tcplugin)**
   (Good to do it, anyway)
 
-  **[[Monitoring SYNPROXY]]**
+  **[Monitoring SYNPROXY](https://github.com/netdata/netdata/blob/master/collectors/proc.plugin/README.md#linux-anti-ddos)**
   (Linux TCP Anti-DDoS)
 
 
 * March, 2016
 
-  **[[Article: Introducing netdata]]**
+  **[Article: Introducing netdata](https://github.com/netdata/netdata/tree/master/README.md)**
   (the design principles of netdata)
 
----
-
-  **[[Other monitoring tools]]**
