@@ -96,7 +96,7 @@ Notes on memory management
 ---
 
 **Data Collection**
-* **[Add more charts to netdata](https://github.com/netdata/netdata/wiki/Add-more-charts-to-netdata)**
+* **[Add more charts to netdata](https://github.com/netdata/netdata/blob/master/doc/Add-more-charts-to-netdata.md#add-more-charts-to-netdata)**
 * [Internal Plugins](https://github.com/netdata/netdata/tree/master/collectors)
 * [External Plugins](https://github.com/netdata/netdata/tree/master/collectors/plugins.d)
 * [statsd](https://github.com/netdata/netdata/tree/master/collectors/statsd.plugin)<br/>netdata is a fully featured statsd server
