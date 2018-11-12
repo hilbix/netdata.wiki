@@ -11,7 +11,7 @@
 ---
 
 **Running Netdata**
-* [[Performance]]
+* [Performance](https://github.com/netdata/netdata/blob/master/doc/Performance.md#netdata-performance)
 * [Memory Requirements](https://github.com/netdata/netdata/tree/master/database#netdata-database)
 * [[netdata Security]]
 * [netdata OOMScore](https://github.com/netdata/netdata/tree/master/daemon#oom-score)
