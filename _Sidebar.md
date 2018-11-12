@@ -18,7 +18,7 @@
 * [netdata process priority](https://github.com/netdata/netdata/tree/master/daemon#netdata-process-scheduling-policy)
 
 Special Uses
-* [[netdata for IoT]]<br/>lower netdata resource utilization
+* [netdata for IoT](https://github.com/netdata/netdata/blob/master/doc/netdata-for-IoT.md#netdata-for-iot)<br/>lower netdata resource utilization
 * [[high performance netdata]]<br/>netdata public on the internet
 
 Notes on memory management
