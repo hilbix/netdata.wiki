@@ -225,7 +225,7 @@ Notes on memory management
 ---
 
 **Package Maintainers**
- * [[Netdata Package Maintainers]]
+ * [Netdata Package Maintainers](https://github.com/netdata/netdata/tree/master/packaging/maintainers#package-maintainers)
 
 ---
 
