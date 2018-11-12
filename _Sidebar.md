@@ -40,7 +40,7 @@ Notes on memory management
 
 * [netdata-backends](https://github.com/netdata/netdata/tree/master/backends)<br/>`graphite`, `opentsdb`, `kairosdb`, `influxdb`, `elasticsearch`, `blueflood`
 * [netdata with prometheus](https://github.com/netdata/netdata/tree/master/backends/prometheus)
-* Walk Through: [netdata with prometheus and grafana](https://github.com/netdata/netdata/wiki/Netdata,-Prometheus,-and-Grafana-Stack)
+* Walk Through: [netdata with prometheus and grafana](https://github.com/netdata/netdata/blob/master/backends/WALKTHROUGH.md#netdata-prometheus-grafana-stack)
 
 ---
 
