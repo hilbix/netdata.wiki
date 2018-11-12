@@ -217,10 +217,10 @@ Notes on memory management
 ---
 
 **Running behind another web server**
-* [[Running behind nginx]]
-* [[Running behind apache]]
-* [[Running behind lighttpd]]
-* [[Running behind caddy]]
+* [Running behind nginx](https://github.com/netdata/netdata/blob/master/doc/Running-behind-nginx.md#netdata-via-nginx)
+* [Running behind apache](https://github.com/netdata/netdata/blob/master/doc/Running-behind-apache.md#netdata-via-apaches-mod_proxy)
+* [Running behind lighttpd](https://github.com/netdata/netdata/blob/master/doc/Running-behind-lighttpd.md#lighttpd-v14x)
+* [Running behind caddy](https://github.com/netdata/netdata/blob/master/doc/Running-behind-caddy.md#netdata-via-caddy)
 
 ---
 
