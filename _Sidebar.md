@@ -207,7 +207,7 @@ Notes on memory management
 ---
 
 **Web Dashboards**
-* [[Overview]]
+* [Overview](https://github.com/netdata/netdata/tree/master/web#web-dashboards-overview)
 * [[Custom Dashboards]]
 * [[Custom Dashboard with Confluence]]
 * [[Chart Libraries]]
