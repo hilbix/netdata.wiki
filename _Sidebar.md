@@ -79,7 +79,7 @@ Notes on memory management
 ---
 
 **Monitoring Info**
-* [Monitoring web servers](https://github.com/netdata/netdata/wiki/The-spectacles-of-a-web-server-log-file)
+* [Monitoring web servers](https://github.com/netdata/netdata/blob/master/collectors/python.d.plugin/web_log/README.md#web_log)
 <br/>The spectacles of a web server log file
 * [monitoring ephemeral containers](https://github.com/netdata/netdata/tree/master/collectors/cgroups.plugin#monitoring-ephemeral-containers)<br/>Use netdata to monitor **auto-scaled containers**.
 * [monitoring systemd services](https://github.com/netdata/netdata/tree/master/collectors/cgroups.plugin#monitoring-systemd-services)
