@@ -1,1 +1,1 @@
-Moved to [https://github.com/netdata/netdata/blob/master/doc/Add-more-charts-to-netdata.md#add-more-charts-to-netdata](https://github.com/netdata/netdata/blob/master/doc/Add-more-charts-to-netdata.md#add-more-charts-to-netdata)
+Moved to [https://docs.netdata.cloud/docs/add-more-charts-to-netdata/](https://docs.netdata.cloud/docs/add-more-charts-to-netdata/)
