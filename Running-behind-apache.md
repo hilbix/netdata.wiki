@@ -1,1 +1,1 @@
-Moved to [https://github.com/netdata/netdata/blob/master/doc/Running-behind-apache.md#netdata-via-apaches-mod_proxy](https://github.com/netdata/netdata/blob/master/doc/Running-behind-apache.md#netdata-via-apaches-mod_proxy)
+Moved to [https://docs.netdata.cloud/docs/Running-behind-apache](https://docs.netdata.cloud/docs/Running-behind-apache)

@@ -1,1 +1,1 @@
-Moved to [https://github.com/netdata/netdata/blob/master/doc/Donations-netdata-has-received.md#donations-received](https://github.com/netdata/netdata/blob/master/doc/Donations-netdata-has-received.md#donations-received)
+Moved to [https://docs.netdata.cloud/docs/Donations-netdata-has-received](https://docs.netdata.cloud/docs/Donations-netdata-has-received)

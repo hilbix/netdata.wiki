@@ -1,1 +1,1 @@
-Moved to [https://github.com/netdata/netdata/blob/master/doc/Running-behind-lighttpd.md#lighttpd-v14x](https://github.com/netdata/netdata/blob/master/doc/Running-behind-lighttpd.md#lighttpd-v14x)
+Moved to [https://docs.netdata.cloud/docs/Running-behind-lighttpd](https://docs.netdata.cloud/docs/Running-behind-lighttpd)

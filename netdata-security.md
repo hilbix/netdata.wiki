@@ -1,1 +1,1 @@
-Moved to [https://github.com/netdata/netdata/blob/master/doc/netdata-security.md#netdata-security](https://github.com/netdata/netdata/blob/master/doc/netdata-security.md#netdata-security)
+Moved to [https://docs.netdata.cloud/docs/netdata-security](https://docs.netdata.cloud/docs/netdata-security)

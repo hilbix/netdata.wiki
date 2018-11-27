@@ -1,1 +1,1 @@
-Moved to [https://github.com/netdata/netdata/blob/master/doc/Third-Party-Plugins.md#third-party-plugins](https://github.com/netdata/netdata/blob/master/doc/Third-Party-Plugins.md#third-party-plugins)
+Moved to [https://docs.netdata.cloud/docs/Third-Party-Plugins](https://docs.netdata.cloud/docs/Third-Party-Plugins)

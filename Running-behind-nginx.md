@@ -1,1 +1,1 @@
-Moved to [https://github.com/netdata/netdata/blob/master/doc/Running-behind-nginx.md#netdata-via-nginx](https://github.com/netdata/netdata/blob/master/doc/Running-behind-nginx.md#netdata-via-nginx)
+Moved to [https://docs.netdata.cloud/docs/Running-behind-nginx](https://docs.netdata.cloud/docs/Running-behind-nginx)

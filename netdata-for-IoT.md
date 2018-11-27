@@ -1,1 +1,1 @@
-Moved to [https://github.com/netdata/netdata/blob/master/doc/netdata-for-IoT.md#netdata-for-iot](https://github.com/netdata/netdata/blob/master/doc/netdata-for-IoT.md#netdata-for-iot)
+Moved to [https://docs.netdata.cloud/docs/netdata-for-IoT](https://docs.netdata.cloud/docs/netdata-for-IoT)

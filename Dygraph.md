@@ -1,1 +1,1 @@
-Moved to [https://github.com/netdata/netdata/blob/master/web/gui/README.md#Dygraph](https://github.com/netdata/netdata/blob/master/web/gui/README.md#Dygraph)
+Moved to [https://docs.netdata.cloud/web/gui/#dygraph](https://docs.netdata.cloud/web/gui/#dygraph)

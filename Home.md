@@ -75,7 +75,7 @@ To do this, I decided that:
 
 Enterprises usually have dedicated resources and departments for collecting and analyzing system and application metrics at similar resolution and scale. netdata attempts to offer this functionality to everyone, without the dedicated resources - of course within limits.
 
-For big setups, netdata can [archive its metrics](https://github.com/netdata/netdata/wiki/netdata-backends) to `graphite`, `opentsdb`, `prometheus` and all compatible ones (`kairosdb`, `influxdb`, etc). This allows even enterprises with dedicated departments and infrastructure, to use netdata for data collection and real-time alarms.
+For big setups, netdata can [archive its metrics](https://docs.netdata.cloud/backends) to `graphite`, `opentsdb`, `prometheus` and all compatible ones (`kairosdb`, `influxdb`, etc). This allows even enterprises with dedicated departments and infrastructure, to use netdata for data collection and real-time alarms.
 
 Metrics in netdata are organized in collections called **charts**. Charts are meaningful entities, they have a purpose, a scope. This makes netdata extremely useful for learning the underlying technologies, for understanding how things work and what is available.
 
@@ -135,7 +135,7 @@ When you use **netdata**, adding 10 more servers or collecting 10000 more metric
 **netdata** collected metrics can be pushed to central time-series databases (like `graphite`, `opentsdb` or `prometheus`) for archiving (check **[[netdata backends]]**), and **netdata** can push these data at a lower frequency/detail to allow these servers scale. This is not required though. It exists only for long-term archiving and **netdata** never uses these databases as a data source.
 
 ### real-time
-Everything **netdata** does is **per-second** so that the dashboards presented are just a second behind reality, much like the console tools do. Of course, when [**netdata** is installed on weak IoT devices](https://github.com/netdata/netdata/wiki/Performance#running-netdata-in-embedded-devices), this frequency can be lowered, to control the CPU utilization of the device.
+Everything **netdata** does is **per-second** so that the dashboards presented are just a second behind reality, much like the console tools do. Of course, when [**netdata** is installed on weak IoT devices](https://docs.netdata.cloud/docs/Performance#running-netdata-in-embedded-devices), this frequency can be lowered, to control the CPU utilization of the device.
 
 **netdata** is adaptive. It adapts its internal structures to the system it runs, so that the repeating task of data collection is performed utilizing the minimum of CPU resources.
 
@@ -145,10 +145,10 @@ The web dashboards are also real-time and interactive. **netdata** achieves this
 - fully interactive real-time web dashboards, with some CPU pressure on the web browser while the dashboard is shown.
 
 ### performance monitoring
-**netdata** collects and visualizes metrics. If it is a number and it can be collected somehow, netdata can visualize it. Out of the box, it comes with plugins that collect hundreds of system metrics and metrics of [popular applications](https://github.com/netdata/netdata/wiki/Add-more-charts-to-netdata).
+**netdata** collects and visualizes metrics. If it is a number and it can be collected somehow, netdata can visualize it. Out of the box, it comes with plugins that collect hundreds of system metrics and metrics of [popular applications](https://docs.netdata.cloud/docs/Add-more-charts-to-netdata).
 
 ### health monitoring
-**netdata** provides powerful [alarms and notifications](https://github.com/netdata/netdata/wiki/health-monitoring). It comes preconfigured with dozens of alarms to detect common health and performance issues and it also accepts custom alarms defined by you.
+**netdata** provides powerful [alarms and notifications](https://docs.netdata.cloud/health). It comes preconfigured with dozens of alarms to detect common health and performance issues and it also accepts custom alarms defined by you.
 
 ---
 
