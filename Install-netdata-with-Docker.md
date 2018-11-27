@@ -1,1 +1,1 @@
-Moved to [https://github.com/netdata/netdata/tree/master/docker#install-netdata-with-docker](https://github.com/netdata/netdata/tree/master/docker#install-netdata-with-docker)
+Moved to [https://docs.netdata.cloud/docker#install-netdata-with-docker](https://docs.netdata.cloud/docker#install-netdata-with-docker)

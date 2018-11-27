@@ -1,2 +1,2 @@
 
-> Moved to [https://github.com/netdata/netdata/tree/master/collectors/freeipmi.plugin](https://github.com/netdata/netdata/tree/master/collectors/freeipmi.plugin)
+> Moved to [https://docs.netdata.cloud/collectors/freeipmi.plugin](https://docs.netdata.cloud/collectors/freeipmi.plugin)

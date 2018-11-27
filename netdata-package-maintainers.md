@@ -1,1 +1,1 @@
-Moved to [https://github.com/netdata/netdata/tree/master/packaging/maintainers#package-maintainers](https://github.com/netdata/netdata/tree/master/packaging/maintainers#package-maintainers)
+Moved to [https://docs.netdata.cloud/packaging/maintainers#package-maintainers](https://docs.netdata.cloud/packaging/maintainers#package-maintainers)

@@ -1,3 +1,3 @@
 
-> Moved to https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/cpufreq
+> Moved to [https://docs.netdata.cloud/collectors/charts.d.plugin/cpufreq](https://docs.netdata.cloud/collectors/charts.d.plugin/cpufreq)
 

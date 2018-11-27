@@ -1,2 +1,2 @@
 
-> Moved to [https://github.com/netdata/netdata/tree/master/health](https://github.com/netdata/netdata/tree/master/health)
+> Moved to [https://docs.netdata.cloud/health](https://docs.netdata.cloud/health)

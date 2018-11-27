@@ -1,2 +1,2 @@
 
-> Moved to [https://github.com/netdata/netdata/tree/master/collectors/cgroups.plugin#monitoring-ephemeral-containers](https://github.com/netdata/netdata/tree/master/collectors/cgroups.plugin#monitoring-ephemeral-containers)
+> Moved to [https://docs.netdata.cloud/collectors/cgroups.plugin#monitoring-ephemeral-containers](https://docs.netdata.cloud/collectors/cgroups.plugin#monitoring-ephemeral-containers)

@@ -1,1 +1,1 @@
-Moved to [https://github.com/netdata/netdata/tree/master/web#web-dashboards-overview](https://github.com/netdata/netdata/tree/master/web#web-dashboards-overview)
+Moved to [https://docs.netdata.cloud/web#web-dashboards-overview](https://docs.netdata.cloud/web#web-dashboards-overview)

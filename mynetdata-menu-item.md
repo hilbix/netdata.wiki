@@ -1,5 +1,5 @@
 
-Moved to [https://github.com/netdata/netdata/tree/master/registry](https://github.com/netdata/netdata/tree/master/registry)
+Moved to [https://docs.netdata.cloud/registry](https://docs.netdata.cloud/registry)
 
 (This page is used to by the netdata dashboard)
 

@@ -1,3 +1,3 @@
 
-> Moved to [https://github.com/netdata/netdata/tree/master/database#ksm](https://github.com/netdata/netdata/tree/master/database#ksm)
+> Moved to [https://docs.netdata.cloud/database#ksm](https://docs.netdata.cloud/database#ksm)
 

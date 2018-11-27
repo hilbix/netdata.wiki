@@ -1,3 +1,3 @@
 
-> Moved to [https://github.com/netdata/netdata/tree/master/health#troubleshooting](https://github.com/netdata/netdata/tree/master/health#troubleshooting).
+> Moved to [https://docs.netdata.cloud/health#troubleshooting](https://docs.netdata.cloud/health#troubleshooting).
 

@@ -1,2 +1,2 @@
 
-> Moved to [https://github.com/netdata/netdata/tree/master/collectors/tc.plugin](https://github.com/netdata/netdata/tree/master/collectors/tc.plugin)
+> Moved to [https://docs.netdata.cloud/collectors/tc.plugin](https://docs.netdata.cloud/collectors/tc.plugin)

@@ -1,1 +1,1 @@
-Moved to [https://github.com/netdata/netdata/tree/master/web/api/health#health-api-calls](https://github.com/netdata/netdata/tree/master/web/api/health#health-api-calls)
+Moved to [https://docs.netdata.cloud/web/api/health#health-api-calls](https://docs.netdata.cloud/web/api/health#health-api-calls)

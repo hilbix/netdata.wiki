@@ -1,4 +1,4 @@
 
-> Moved to [https://github.com/netdata/netdata/tree/master/health/notifications/alerta](https://github.com/netdata/netdata/tree/master/health/notifications/alerta)
+> Moved to [https://docs.netdata.cloud/health/notifications/alerta](https://docs.netdata.cloud/health/notifications/alerta)
 
 

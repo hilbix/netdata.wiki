@@ -1,1 +1,1 @@
-Moved to [https://github.com/netdata/netdata/tree/master/daemon/config#configuration-guide](https://github.com/netdata/netdata/tree/master/daemon/config#configuration-guide)
+Moved to [https://docs.netdata.cloud/daemon/config#configuration-guide](https://docs.netdata.cloud/daemon/config#configuration-guide)

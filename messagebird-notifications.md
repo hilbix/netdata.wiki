@@ -1,3 +1,3 @@
 
-> Moved to [https://github.com/netdata/netdata/tree/master/health/notifications/messagebird](https://github.com/netdata/netdata/tree/master/health/notifications/messagebird)
+> Moved to [https://docs.netdata.cloud/health/notifications/messagebird](https://docs.netdata.cloud/health/notifications/messagebird)
 

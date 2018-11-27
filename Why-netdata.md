@@ -1,1 +1,1 @@
-Moved to [https://github.com/netdata/netdata/tree/master/doc/Why-Netdata.md](https://github.com/netdata/netdata/tree/master/doc/Why-Netdata.md)
+Moved to [https://docs.netdata.cloud/docs/why-netdata/](https://docs.netdata.cloud/docs/why-netdata/)

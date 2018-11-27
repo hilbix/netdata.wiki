@@ -1,2 +1,2 @@
 
-> Moved to [https://github.com/netdata/netdata/tree/master/collectors/node.d.plugin/snmp](https://github.com/netdata/netdata/tree/master/collectors/node.d.plugin/snmp)
+> Moved to [https://docs.netdata.cloud/collectors/node.d.plugin/snmp](https://docs.netdata.cloud/collectors/node.d.plugin/snmp)

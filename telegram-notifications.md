@@ -1,3 +1,3 @@
 
-Moved to [https://github.com/netdata/netdata/tree/master/health/notifications/telegram](https://github.com/netdata/netdata/tree/master/health/notifications/telegram)
+Moved to [https://docs.netdata.cloud/health/notifications/telegram](https://docs.netdata.cloud/health/notifications/telegram)
 

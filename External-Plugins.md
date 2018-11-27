@@ -1,3 +1,3 @@
 
-> Moved to [https://github.com/netdata/netdata/tree/master/collectors/plugins.d](https://github.com/netdata/netdata/tree/master/collectors/plugins.d)
+> Moved to [https://docs.netdata.cloud/collectors/plugins.d](https://docs.netdata.cloud/collectors/plugins.d)
 

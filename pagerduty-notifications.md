@@ -1,3 +1,3 @@
 
-Moved to [https://github.com/netdata/netdata/tree/master/health/notifications/pagerduty](https://github.com/netdata/netdata/tree/master/health/notifications/pagerduty)
+Moved to [https://docs.netdata.cloud/health/notifications/pagerduty](https://docs.netdata.cloud/health/notifications/pagerduty)
 

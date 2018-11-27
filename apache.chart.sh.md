@@ -1,1 +1,1 @@
-> Moved to https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/apache
+> Moved to [https://docs.netdata.cloud/collectors/charts.d.plugin/apache](https://docs.netdata.cloud/collectors/charts.d.plugin/apache)

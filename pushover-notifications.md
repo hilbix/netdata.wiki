@@ -1,3 +1,3 @@
 
-Moved to [https://github.com/netdata/netdata/tree/master/health/notifications/pushover](https://github.com/netdata/netdata/tree/master/health/notifications/pushover)
+Moved to [https://docs.netdata.cloud/health/notifications/pushover](https://docs.netdata.cloud/health/notifications/pushover)
 

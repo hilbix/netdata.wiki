@@ -1,1 +1,1 @@
-Moved to [https://github.com/netdata/netdata/tree/master/web/gui/confluence#atlassian-confluence-dashboards](https://github.com/netdata/netdata/tree/master/web/gui/confluence#atlassian-confluence-dashboards)
+Moved to [https://docs.netdata.cloud/web/gui/confluence#atlassian-confluence-dashboards](https://docs.netdata.cloud/web/gui/confluence#atlassian-confluence-dashboards)

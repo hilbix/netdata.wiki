@@ -1,2 +1,2 @@
 
-Moved to [https://github.com/netdata/netdata/tree/master/web/api/badges](https://github.com/netdata/netdata/tree/master/web/api/badges)
+Moved to [https://docs.netdata.cloud/web/api/badges](https://docs.netdata.cloud/web/api/badges)

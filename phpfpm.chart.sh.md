@@ -1,2 +1,2 @@
 
-> Moved to [https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/phpfpm](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/phpfpm)
+> Moved to [https://docs.netdata.cloud/collectors/charts.d.plugin/phpfpm](https://docs.netdata.cloud/collectors/charts.d.plugin/phpfpm)

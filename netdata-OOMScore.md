@@ -1,3 +1,3 @@
 
-Moved to [https://github.com/netdata/netdata/tree/master/daemon#oom-score](https://github.com/netdata/netdata/tree/master/daemon#oom-score)
+Moved to [https://docs.netdata.cloud/daemon#oom-score](https://docs.netdata.cloud/daemon#oom-score)
 

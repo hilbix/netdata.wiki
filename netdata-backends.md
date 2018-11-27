@@ -1,2 +1,2 @@
 
-> Moved to [https://github.com/netdata/netdata/tree/master/backends](https://github.com/netdata/netdata/tree/master/backends)
+> Moved to [https://docs.netdata.cloud/backends](https://docs.netdata.cloud/backends)

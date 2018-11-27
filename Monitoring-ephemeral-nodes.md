@@ -1,3 +1,3 @@
 
-> Moved to [https://github.com/netdata/netdata/tree/master/streaming#monitoring-ephemeral-nodes](https://github.com/netdata/netdata/tree/master/streaming#monitoring-ephemeral-nodes)
+> Moved to [https://docs.netdata.cloud/streaming#monitoring-ephemeral-nodes](https://docs.netdata.cloud/streaming#monitoring-ephemeral-nodes)
 

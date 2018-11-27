@@ -1,2 +1,2 @@
 
-> Moved to [https://github.com/netdata/netdata/tree/master/collectors/statsd.plugin](https://github.com/netdata/netdata/tree/master/collectors/statsd.plugin)
+> Moved to [https://docs.netdata.cloud/collectors/statsd.plugin](https://docs.netdata.cloud/collectors/statsd.plugin)

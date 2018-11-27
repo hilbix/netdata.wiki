@@ -1,4 +1,4 @@
 
-> Moved to [https://github.com/netdata/netdata/tree/master/health/notifications/email](https://github.com/netdata/netdata/tree/master/health/notifications/email)
+> Moved to [https://docs.netdata.cloud/health/notifications/email](https://docs.netdata.cloud/health/notifications/email)
 
 

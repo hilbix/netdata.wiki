@@ -1,1 +1,1 @@
-Moved to [https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin#pythondplugin](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin#pythondplugin)
+Moved to [https://docs.netdata.cloud/collectors/python.d.plugin#pythondplugin](https://docs.netdata.cloud/collectors/python.d.plugin#pythondplugin)

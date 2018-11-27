@@ -1,4 +1,4 @@
 
-> Moved to [https://github.com/netdata/netdata/tree/master/health/notifications/twilio](https://github.com/netdata/netdata/tree/master/health/notifications/twilio).
+> Moved to [https://docs.netdata.cloud/health/notifications/twilio](https://docs.netdata.cloud/health/notifications/twilio).
 
 

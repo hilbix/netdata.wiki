@@ -1,1 +1,1 @@
-Moved to [https://github.com/netdata/netdata/tree/master/installer#installation](https://github.com/netdata/netdata/tree/master/installer#installation)
+Moved to [https://docs.netdata.cloud/installer#installation](https://docs.netdata.cloud/installer#installation)
