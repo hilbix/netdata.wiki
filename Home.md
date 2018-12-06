@@ -1,258 +1,479 @@
-![image7](https://cloud.githubusercontent.com/assets/2662304/14253734/536bd4c2-fa95-11e5-8872-81eed5178e4b.gif)
-
-# Welcome to netdata!
-
-> [![User Base](https://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_entries&dimensions=persons&label=user%20base&units=null&value_color=blue&precision=0&v42)](https://registry.my-netdata.io/#netdata_registry) [![Monitored Servers](https://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_entries&dimensions=machines&label=servers%20monitored&units=null&value_color=orange&precision=0&v42)](https://registry.my-netdata.io/#netdata_registry) [![Sessions Served](https://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_sessions&label=sessions%20served&units=null&value_color=yellowgreen&precision=0&v42)](https://registry.my-netdata.io/#netdata_registry)<br/>_(the figures come from **[netdata registry](https://github.com/netdata/netdata/wiki/mynetdata-menu-item)** data, showing only installations that use the public global registry, counting since May 16th 2016)_
->
-> [![New Users Today](http://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_entries&dimensions=persons&after=-86400&options=unaligned&group=incremental-sum&label=new%20users%20today&units=null&value_color=blue&precision=0&v42)](https://registry.my-netdata.io/#menu_netdata_submenu_registry) [![New Machines Today](https://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_entries&dimensions=machines&group=incremental-sum&after=-86400&options=unaligned&label=servers%20added%20today&units=null&value_color=orange&precision=0&v42)](https://registry.my-netdata.io/#menu_netdata_submenu_registry) [![Sessions Today](https://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_sessions&after=-86400&group=incremental-sum&options=unaligned&label=sessions%20served%20today&units=null&value_color=yellowgreen&precision=0&v42)](https://registry.my-netdata.io/#menu_netdata_submenu_registry)<br/>_Check **[[Generating Badges]]** for more information._
-
-`Nov 6th, 2018` - **[netdata v1.11.0 released!](https://github.com/netdata/netdata/releases)**
-
- - New query engine, supporting statistical functions.
- - Fixed security issues identified by Red4Sec.com and Synacktiv.
- - New Data Collection Modules: `rethinkdbs`, `proxysql`, `litespeed`, `uwsgi`, `unbound`, `powerdns`, `dockerd`, `puppet`, `logind`, `adaptec_raid`, `megacli`, `spigotmc`, `boinc`, `w1sensor`, `monit`, `linux_power_supplies`.
- - Improved Data Collection Modules: `statsd.plugin`, `apps.plugin`, `freeipmi.plugin`, `proc.plugin`, `diskspace.plugin`, `freebsd.plugin`, `python.d.plugin`, `web_log`, `nginx_plus`, `ipfs`, `fail2ban`, `ceph`, `elasticsearch`, `nginx_plus`,  `redis`, 
- `beanstalk`, `mysql`, `varnish`, `couchdb`, `phpfpm`, `apache`, `icecast`, `mongodb`, `postgress`, `elasticsearch`, `mdstat`, `openvpn_log`, `snmp`, `nut`.
-
- - Added alarms for detecting abnormally high load average, `TCP` `SYN` and `TCP` accept queue overflows, network interfaces congestion and alarms for `bcache`, `mdstat`, `apcupsd`, `mysql`.
- - system alarms are now enabled on FreeBSD.
- - New notification methods: **rocket.chat**, **Microsoft Teams**, **syslog**, **fleep.io**, **Amazon SNS**.
-
- - and dozens more improvements, enhancements, features and compatibility fixes
+# netdata [![Build Status](https://travis-ci.com/netdata/netdata.svg?branch=master)](https://travis-ci.com/netdata/netdata) [![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/2231/badge)](https://bestpractices.coreinfrastructure.org/projects/2231) [![License: GPL v3+](https://img.shields.io/badge/License-GPL%20v3%2B-blue.svg)](https://www.gnu.org/licenses/gpl-3.0) 
+  
+[![Code Climate](https://codeclimate.com/github/netdata/netdata/badges/gpa.svg)](https://codeclimate.com/github/netdata/netdata) [![Codacy Badge](https://api.codacy.com/project/badge/Grade/a994873f30d045b9b4b83606c3eb3498)](https://www.codacy.com/app/netdata/netdata?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=netdata/netdata&amp;utm_campaign=Badge_Grade) [![LGTM C](https://img.shields.io/lgtm/grade/cpp/g/netdata/netdata.svg?logo=lgtm)](https://lgtm.com/projects/g/netdata/netdata/context:cpp) [![LGTM JS](https://img.shields.io/lgtm/grade/javascript/g/netdata/netdata.svg?logo=lgtm)](https://lgtm.com/projects/g/netdata/netdata/context:javascript) [![LGTM PYTHON](https://img.shields.io/lgtm/grade/python/g/netdata/netdata.svg?logo=lgtm)](https://lgtm.com/projects/g/netdata/netdata/context:python)
 
 ---
 
-## demo sites
+**Netdata** is **distributed, real-time, performance and health monitoring for systems and applications**. It is a highly optimized monitoring agent you install on all your systems and containers.
 
-Live demo installations of netdata are available at **[https://my-netdata.io](https://my-netdata.io)**:
+Netdata provides **unparalleled insights**, **in real-time**, of everything happening on the systems it runs (including web servers, databases, applications), using **highly interactive web dashboards**.  It can run autonomously, without any third party components, or it can be integrated to existing monitoring toolchains (Prometheus, Graphite, OpenTSDB, Kafka, Grafana, etc).
 
-Location |  netdata demo URL | 60&nbsp;mins&nbsp;reqs | VM Donated by
-:-------:|:-----------------:|:----------:|:-------------
-London (UK)|**[london.my-netdata.io](https://london.my-netdata.io)**<br/>(this is the global netdata **registry** and has **named** and **mysql** charts)|[![Requests Per Second](http://london.my-netdata.io/api/v1/badge.svg?chart=netdata.requests&dimensions=requests&after=-3600&options=unaligned&group=sum&label=reqs&units=empty&value_color=blue&precision=0&v42)](http://london.my-netdata.io)|[DigitalOcean.com](https://m.do.co/c/83dc9f941745)
-Atlanta (USA)|**[cdn77.my-netdata.io](https://cdn77.my-netdata.io)**<br/>(with **named** and **mysql** charts)|[![Requests Per Second](http://cdn77.my-netdata.io/api/v1/badge.svg?chart=netdata.requests&dimensions=requests&after=-3600&options=unaligned&group=sum&label=reqs&units=empty&value_color=blue&precision=0&v42)](http://cdn77.my-netdata.io)|[CDN77.com](https://www.cdn77.com/)
-Israel|**[octopuscs.my-netdata.io](https://octopuscs.my-netdata.io)**|[![Requests Per Second](http://octopuscs.my-netdata.io/api/v1/badge.svg?chart=netdata.requests&dimensions=requests&after=-3600&options=unaligned&group=sum&label=reqs&units=empty&value_color=blue&precision=0&v42)](https://octopuscs.my-netdata.io)|[OctopusCS.com](https://www.octopuscs.com)
-Roubaix (France)|**[ventureer.my-netdata.io](https://ventureer.my-netdata.io)**|[![Requests Per Second](http://ventureer.my-netdata.io/api/v1/badge.svg?chart=netdata.requests&dimensions=requests&after=-3600&options=unaligned&group=sum&label=reqs&units=empty&value_color=blue&precision=0&v42)](http://ventureer.my-netdata.io)|[Ventureer.com](https://ventureer.com/)
-Madrid (Spain)|**[stackscale.my-netdata.io](https://stackscale.my-netdata.io)**|[![Requests Per Second](http://stackscale.my-netdata.io/api/v1/badge.svg?chart=netdata.requests&dimensions=requests&after=-3600&options=unaligned&group=sum&label=reqs&units=empty&value_color=blue&precision=0&v42)](http://stackscale.my-netdata.io)|[StackScale Spain](https://www.stackscale.es/)
-Bangalore (India)|**[bangalore.my-netdata.io](https://bangalore.my-netdata.io)**|[![Requests Per Second](http://bangalore.my-netdata.io/api/v1/badge.svg?chart=netdata.requests&dimensions=requests&after=-3600&options=unaligned&group=sum&label=reqs&units=empty&value_color=blue&precision=0&v42)](http://bangalore.my-netdata.io)|[DigitalOcean.com](https://m.do.co/c/83dc9f941745)
-Frankfurt (Germany)|**[frankfurt.my-netdata.io](https://frankfurt.my-netdata.io)**|[![Requests Per Second](http://frankfurt.my-netdata.io/api/v1/badge.svg?chart=netdata.requests&dimensions=requests&after=-3600&options=unaligned&group=sum&label=reqs&units=empty&value_color=blue&precision=0&v42)](http://frankfurt.my-netdata.io)|[DigitalOcean.com](https://m.do.co/c/83dc9f941745)
-New York (USA)|**[newyork.my-netdata.io](https://newyork.my-netdata.io)**|[![Requests Per Second](http://newyork.my-netdata.io/api/v1/badge.svg?chart=netdata.requests&dimensions=requests&after=-3600&options=unaligned&group=sum&label=reqs&units=empty&value_color=blue&precision=0&v42)](http://newyork.my-netdata.io)|[DigitalOcean.com](https://m.do.co/c/83dc9f941745)
-San Francisco (USA)|**[sanfrancisco.my-netdata.io](https://sanfrancisco.my-netdata.io)**|[![Requests Per Second](http://sanfrancisco.my-netdata.io/api/v1/badge.svg?chart=netdata.requests&dimensions=requests&after=-3600&options=unaligned&group=sum&label=reqs&units=empty&value_color=blue&precision=0&v42)](http://sanfrancisco.my-netdata.io)|[DigitalOcean.com](https://m.do.co/c/83dc9f941745)
-Singapore|**[singapore.my-netdata.io](https://singapore.my-netdata.io)**|[![Requests Per Second](http://singapore.my-netdata.io/api/v1/badge.svg?chart=netdata.requests&dimensions=requests&after=-3600&options=unaligned&group=sum&label=reqs&units=empty&value_color=blue&precision=0&v42)](http://singapore.my-netdata.io)|[DigitalOcean.com](https://m.do.co/c/83dc9f941745)
-Toronto (Canada)|**[toronto.my-netdata.io](https://toronto.my-netdata.io)**|[![Requests Per Second](http://toronto.my-netdata.io/api/v1/badge.svg?chart=netdata.requests&dimensions=requests&after=-3600&options=unaligned&group=sum&label=reqs&units=empty&value_color=blue&precision=0&v42)](http://toronto.my-netdata.io)|[DigitalOcean.com](https://m.do.co/c/83dc9f941745)
+_Netdata is **fast** and **efficient**, designed to permanently run on all systems (**physical** & **virtual** servers, **containers**, **IoT** devices), without disrupting their core function._
 
-*Netdata dashboards are mobile and touch friendly.*
+Netdata is **free, open-source software** and it currently runs on **Linux**, **FreeBSD**, and **MacOS**.  
 
-## netdata at a glance
+![cncf](https://www.cncf.io/wp-content/uploads/2016/09/logo_cncf.png)  
 
-Click this image to interact with it (most icons link to related documentation):
-
-[![netdata-infographic](https://user-images.githubusercontent.com/2662304/47672043-a47eb480-dbb9-11e8-92a4-fa422d053309.png)](https://my-netdata.io/infographic.html)
-
-
-## Installation
-
-Want to set it up on your systems now? Jump to **[[Installation]]**.
+Netdata is in the [Cloud Native Computing Foundation (CNCF) landscape](https://landscape.cncf.io/grouping=no&sort=stars).
+Check the [CNCF TOC Netdata presentation](https://docs.google.com/presentation/d/18C8bCTbtgKDWqPa57GXIjB2PbjjpjsUNkLtZEz6YK8s/edit?usp=sharing).  
 
 ---
 
-## A welcome note
+People get **addicted to netdata**.<br/>
+Once you use it on your systems, **there is no going back**! *You have been warned...*
 
-Welcome. I am [@ktsaou](https://github.com/ktsaou), the founder of [firehol.org](http://firehol.org) and [my-netdata.io](https://my-netdata.io).
+![image](https://user-images.githubusercontent.com/2662304/48305662-9de82980-e537-11e8-9f5b-aa1a60fbb82f.png)
 
-netdata is **a scalable, distributed, real-time, performance and health monitoring solution** for Linux, FreeBSD and MacOS. It is **open-source** too.
+[![Tweet about netdata!](https://img.shields.io/twitter/url/http/shields.io.svg?style=social&label=Tweet%20about%20netdata)](https://twitter.com/intent/tweet?text=Netdata,%20real-time%20performance%20and%20health%20monitoring,%20done%20right!&url=https://my-netdata.io/&via=linuxnetdata&hashtags=netdata,monitoring)
 
-Out of the box, it collects 1k to 5k metrics **per server per second**. It is the equivalent of running `top`, `vmstat`, `iostat`, `iotop`, `sar`, `systemd-cgtop` and a dozen more console tools in parallel. netdata is very efficient in this: the daemon needs just 1% to 3% cpu of a single core, even when it runs on IoT.
 
-Many people view netdata as a  `collectd` + `graphite` + `grafana` alternative, or compare it with `cacti` or `munin`. All these are really great tools, but they are not netdata. Let's see why.
+## Contents
 
-My primary goal when I was designing netdata was to help us find why our systems and applications are slow or misbehaving. To provide a system that could kill the console for performance monitoring.
+1. [How it looks](#how-it-looks) - have a quick look at it
+2. [User base](#user-base) - who uses netdata?
+3. [Quick Start](#quick-start) - try it now on your systems
+4. [Why Netdata](#why-netdata) - why people love netdata, how it compares with other solutions
+5. [News](#news) - latest news about netdata
+6. [How it works](#how-it-works) - high level diagram of how netdata works
+7. [infographic](#infographic) - everything about netdata, in a page
+8. [Features](#features) - what features does it have
+9. [Visualization](#visualization) - unique visualization features
+10. [What does it monitor](#what-does-it-monitor) - which metrics it collects
+11. [Documentation](https://docs.netdata.cloud/) - read the docs
+12. [Community](#community) - discuss with others and get support
+13. [License](#license) - check the license of netdata
 
-To do this, I decided that:
 
-- **high resolution metrics** is more important than long history
-- **the more metrics collected, the better** - we should not fear to add 1k metrics more per server
-- effective monitoring starts with **monitoring everything about each node**
+## How it looks
 
-Enterprises usually have dedicated resources and departments for collecting and analyzing system and application metrics at similar resolution and scale. netdata attempts to offer this functionality to everyone, without the dedicated resources - of course within limits.
+The following animated image, shows the top part of a typical netdata dashboard.
 
-For big setups, netdata can [archive its metrics](https://docs.netdata.cloud/backends) to `graphite`, `opentsdb`, `prometheus` and all compatible ones (`kairosdb`, `influxdb`, etc). This allows even enterprises with dedicated departments and infrastructure, to use netdata for data collection and real-time alarms.
+![peek 2018-11-11 02-40](https://user-images.githubusercontent.com/2662304/48307727-9175c800-e55b-11e8-92d8-a581d60a4889.gif)
 
-Metrics in netdata are organized in collections called **charts**. Charts are meaningful entities, they have a purpose, a scope. This makes netdata extremely useful for learning the underlying technologies, for understanding how things work and what is available.
+*A typical netdata dashboard, in 1:1 timing. Charts can be panned by dragging them, zoomed in/out with `SHIFT` + `mouse wheel`, an area can be selected for zoom-in with `SHIFT` + `mouse selection`. Netdata is highly interactive and **real-time**, optimized to get the work done!*
 
-The organization of the dashboard is such to allow us quickly and easily search metrics affecting or affected by an event. Just center and zoom the event time frame on a chart, mark it (with ALT or CONTROL + area select), and scroll the dashboard top to bottom. You will be able to spot all the charts that have been influenced or have influence the event. Using the `my-netdata` menu to navigate between netdata servers maintains all these dashboard states, so you quickly analyze even multi-server performance issues.
+> *We have a few online demos to experience it live: [https://my-netdata.io](https://my-netdata.io)*  
 
-Netdata also supports real-time alarms. Netdata alarms can be setup on any metric or combination of metrics and can send notifications to:
+## User base
 
-- email addresses
-- slack channels
-- discord channels
-- IRC channels
-- pushover
-- pushbullet
-- telegram.org
-- pagerduty
-- twilio
-- messagebird
-- alerta
-- flock
-- twillo
-- kavenegar
-- syslog
+Netdata is used by hundreds of thousands of users all over the world.
+Check our [GitHub watchers list](https://github.com/netdata/netdata/watchers).
+You will find people working for **Amazon**, **Atos**, **Baidu**, **Cisco Systems**, **Citrix**, **Deutsche Telekom**, **DigitalOcean**, 
+**Elastic**, **EPAM Systems**, **Ericsson**, **Google**, **Groupon**, **Hortonworks**, **HP**, **Huawei**,
+**IBM**, **Microsoft**, **NewRelic**, **Nvidia**, **Red Hat**, **SAP**, **Selectel**, **TicketMaster**,
+**Vimeo**, and many more!
 
-Alarms are role based (each alarm can go to one or more roles), roles are multi-recipient and multi-channel (i.e. `sysadmin` = several email recipients + pushover) and each recipient may filter severity. You can also add more notification methods quite easily ([it is a shell script](https://github.com/netdata/netdata/blob/master/health/alarm-notify.sh.in)).
+### Docker pulls
+We provide docker images for the most common architectures. These are statistics reported by docker hub:
 
-The number of metrics collected by netdata provides very interesting alarms. Install netdata and run this:
+[![netdata/netdata (official)](https://img.shields.io/docker/pulls/netdata/netdata.svg?label=netdata/netdata+%28official%29)](https://hub.docker.com/r/netdata/netdata/) [![firehol/netdata (deprecated)](https://img.shields.io/docker/pulls/firehol/netdata.svg?label=firehol/netdata+%28deprecated%29)](https://hub.docker.com/r/firehol/netdata/) [![titpetric/netdata (donated)](https://img.shields.io/docker/pulls/titpetric/netdata.svg?label=titpetric/netdata+%28third+party%29)](https://hub.docker.com/r/titpetric/netdata/)
+
+### Registry
+When you install multiple netdata, they are integrated into **one distributed application**, via a [netdata registry](https://docs.netdata.cloud/registry/#registry). This is a web browser feature and it allows us to count the number of unique users and unique netdata servers installed. The following information comes from the global public netdata registry we run:
+
+[![User Base](https://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_entries&dimensions=persons&label=user%20base&units=M&value_color=blue&precision=2&divide=1000000&v43)](https://registry.my-netdata.io/#menu_netdata_submenu_registry) [![Monitored Servers](https://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_entries&dimensions=machines&label=servers%20monitored&units=k&divide=1000&value_color=orange&precision=2&v43)](https://registry.my-netdata.io/#menu_netdata_submenu_registry) [![Sessions Served](https://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_sessions&label=sessions%20served&units=M&value_color=yellowgreen&precision=2&divide=1000000&v43)](https://registry.my-netdata.io/#menu_netdata_submenu_registry)  
+  
+*in the last 24 hours:*<br/> [![New Users Today](https://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_entries&dimensions=persons&after=-86400&options=unaligned&group=incremental-sum&label=new%20users%20today&units=null&value_color=blue&precision=0&v42)](https://registry.my-netdata.io/#menu_netdata_submenu_registry) [![New Machines Today](https://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_entries&dimensions=machines&group=incremental-sum&after=-86400&options=unaligned&label=servers%20added%20today&units=null&value_color=orange&precision=0&v42)](https://registry.my-netdata.io/#menu_netdata_submenu_registry) [![Sessions Today](https://registry.my-netdata.io/api/v1/badge.svg?chart=netdata.registry_sessions&after=-86400&group=incremental-sum&options=unaligned&label=sessions%20served%20today&units=null&value_color=yellowgreen&precision=0&v42)](https://registry.my-netdata.io/#menu_netdata_submenu_registry)  
+
+## Quick Start
+
+You can quickly install netdata on a Linux box (physical, virtual, container, IoT) with the following command:
 
 ```sh
-while [ 1 ]; do telnet HOST 12345; done
+# make sure you run `bash` for your shell
+bash
+
+# install netdata, directly from github sources
+bash <(curl -Ss https://my-netdata.io/kickstart.sh)
+```
+![](https://registry.my-netdata.io/api/v1/badge.svg?chart=web_log_nginx.requests_per_url&options=unaligned&dimensions=kickstart&group=sum&after=-3600&label=last+hour&units=installations&value_color=orange&precision=0) ![](https://registry.my-netdata.io/api/v1/badge.svg?chart=web_log_nginx.requests_per_url&options=unaligned&dimensions=kickstart&group=sum&after=-86400&label=today&units=installations&precision=0)
+
+The above command will:
+
+1. install any required packages on your system (it will ask you to confirm before doing so),
+2. download netdata source to `/usr/src/netdata.git`
+3. compile it, install it and start it
+
+More installation methods and additional options can be found at the [installation page](installer/#installation).
+
+To try netdata in a docker container, run this:
+
+```
+docker run -d --name=netdata \
+  -p 19999:19999 \
+  -v /proc:/host/proc:ro \
+  -v /sys:/host/sys:ro \
+  -v /var/run/docker.sock:/var/run/docker.sock:ro \
+  --cap-add SYS_PTRACE \
+  --security-opt apparmor=unconfined \
+  netdata/netdata
 ```
 
-where `HOST` is your default gateway (`12345` is a random not-used port). It will not work of course. But leave it running for a few seconds. You will get an alert that your system is receiving an abnormally high number of TCP resets. If `HOST` is also running netdata, you will receive another alert there, that the system is sending an abnormally high number of TCP resets. This means that if you run a busy daemon and it crashes, you will get notified, although netdata knows nothing specific about it.
+For more information about running netdata in docker, check the [docker installation page](packaging/docker/).
 
-Of course netdata is young and still far from a complete monitoring solution that could replace everything.
-We work on it... patience...
+![image](https://user-images.githubusercontent.com/2662304/48304090-fd384080-e51b-11e8-80ae-eecb03118dda.png)
 
-## What is it?
+## Why Netdata
 
-**netdata** is *scalable, distributed real-time performance and health monitoring*:
+Netdata has a quite different approach to monitoring.
 
-### distributed
-A **netdata** should be installed on each of your servers. It is the equivalent of a monitoring agent, as provided by all other monitoring solutions. It runs everywhere a Linux kernel runs: PCs, servers, embedded devices, IoT, etc.
+Netdata is a monitoring agent you install on all your systems. It is:
 
-Netdata is very resource efficient and you can control its resource consumption. It will use:
+- a **metrics collector** - for system and application metrics (including web servers, databases, containers, etc)
+- a **time-series database** - all stored in memory (does not touch the disks while it runs)
+- a **metrics visualizer** - super fast, interactive, modern, optimized for anomaly detection
+- an **alarms notification engine** - an advanced watchdog for detecting performance and availability issues
 
-- some spare CPU cycles, usually just 1-3% of a single core (check **[[Performance]]**),
-- the RAM you want it have (check **[[Memory Requirements]]**), and
-- no disk I/O at all, apart its logging (check **[[Log Files]]**). Of course it saves its DB to disk when it exits and loads it back when it starts.
+All the above, are packaged together in a very flexible, extremely modular, distributed application.
 
-### scalable
-Unlike traditional monitoring solutions that move all the metrics collected on all servers, to a central place, **netdata** by default keeps all the data on the server they are collected.
+This is how netdata compares to other monitoring solutions:
 
-This allows **netdata** to collect _thousands of metrics **per second**_ on each server.
+netdata|others (open-source and commercial)
+:---:|:---:
+**High resolution metrics** (1s granularity)|Low resolution metrics (10s granularity at best)
+Monitors everything, **thousands of metrics per node**|Monitor just a few metrics
+UI is super fast, optimized for **anomaly detection**|UI is good for just an abstract view
+**Meaningful presentation**, to help you understand the metrics|You have to know the metrics before you start
+Install and get results **immediately**|Long preparation is required to get any useful results
+Use it for **troubleshooting** performance problems|Use them to get *statistics of past performance*
+**Kills the console** for tracing performance issues|The console is always required for troubleshooting
+Requires **zero dedicated resources**|Require large dedicated resources
 
-When you use **netdata**, adding 10 more servers or collecting 10000 more metrics does not have any measurable impact on the monitoring infrastructure or the servers they are collected. This provides virtually **unlimited scalability**.
+Netdata is **open-source**, **free**, super **fast**, very **easy**, completely **open**, extremely **efficient**,
+**flexible** and integrate-able.
 
-**netdata** collected metrics can be pushed to central time-series databases (like `graphite`, `opentsdb` or `prometheus`) for archiving (check **[[netdata backends]]**), and **netdata** can push these data at a lower frequency/detail to allow these servers scale. This is not required though. It exists only for long-term archiving and **netdata** never uses these databases as a data source.
+It has been designed by **SysAdmins**, **DevOps** and **Developers** for troubleshooting performance problems,
+not just visualize metrics.
 
-### real-time
-Everything **netdata** does is **per-second** so that the dashboards presented are just a second behind reality, much like the console tools do. Of course, when [**netdata** is installed on weak IoT devices](https://docs.netdata.cloud/docs/Performance#running-netdata-in-embedded-devices), this frequency can be lowered, to control the CPU utilization of the device.
+## News  
+  
+`Nov 22nd, 2018` - **[netdata v1.11.1 released!](https://github.com/netdata/netdata/releases)**  
 
-**netdata** is adaptive. It adapts its internal structures to the system it runs, so that the repeating task of data collection is performed utilizing the minimum of CPU resources.
+- Improved internal database to support values above 64bit.
+- New data collection plugins: [`openldap`](https://docs.netdata.cloud/collectors/python.d.plugin/openldap/), [`tor`](https://docs.netdata.cloud/collectors/python.d.plugin/tor/), [`nvidia_smi`](https://docs.netdata.cloud/collectors/python.d.plugin/nvidia_smi/).
+- Improved data collection plugins: netdata now supports monitoring network interface aliases, [`smartd_log`](https://docs.netdata.cloud/collectors/python.d.plugin/smartd_log/), [`cpufreq`](https://docs.netdata.cloud/collectors/python.d.plugin/cpufreq/), [`sensors`](https://docs.netdata.cloud/collectors/python.d.plugin/sensors/).
+- Health monitoring improvements: network interface congestion alarm restored, [`alerta.io`](https://docs.netdata.cloud/health/notifications/alerta/), `conntrack_max`.
+- `my-netdata`menu has been refactored. 
+- Packaging: `openrc` service definition got a few improvements.
 
-The web dashboards are also real-time and interactive. **netdata** achieves this, by splitting the work load, between the server and the dashboard client (i.e. your web browser). Each server is collecting the metrics and maintaining a very fast round-robin database in memory, while providing basic data manipulation tasks (like data reduction functions), while each web client accessing these metrics is taking care of everything for data visualization. The result is:
+  
 
-- minimum CPU resources on the servers
-- fully interactive real-time web dashboards, with some CPU pressure on the web browser while the dashboard is shown.
+  
+---  
+  
+`Sep 18, 2018` - **netdata has its own organization**  
+  
+Netdata used to be a [firehol.org](https://firehol.org) project, accessible as `firehol/netdata`.  
+  
+Netdata now has its own github organization `netdata`, so all github URLs are now `netdata/netdata`. The old github URLs, repo clones, forks, etc redirect automatically to the new repo.    
 
-### performance monitoring
-**netdata** collects and visualizes metrics. If it is a number and it can be collected somehow, netdata can visualize it. Out of the box, it comes with plugins that collect hundreds of system metrics and metrics of [popular applications](https://docs.netdata.cloud/docs/Add-more-charts-to-netdata).
+## How it works
 
-### health monitoring
-**netdata** provides powerful [alarms and notifications](https://docs.netdata.cloud/health). It comes preconfigured with dozens of alarms to detect common health and performance issues and it also accepts custom alarms defined by you.
+Netdata is a highly efficient, highly modular, metrics management engine. Its lockless design makes it ideal for concurrent operations on the metrics.
 
----
+![image](https://user-images.githubusercontent.com/2662304/48323827-b4c17580-e636-11e8-842c-0ee72fcb4115.png)
 
-# Documentation
+This is how it works:
 
-This wiki is the whole of it. Other than the wiki, currently there is the... source code.
+Function|Description|Documentation
+:---:|:---|:---:
+**Collect**|Multiple independent data collection workers are collecting metrics from their sources using the optimal protocol for each application and push the metrics to the database. Each data collection worker has lockless write access to the metrics it collects.|[`collectors`](https://docs.netdata.cloud/collectors/#data-collection-plugins)
+**Store**|Metrics are stored in RAM in a round robin database (ring buffer), using a custom made floating point number for minimal footprint.|[`database`](https://docs.netdata.cloud/database/#database)
+**Check**|A lockless independent watchdog is evaluating **health checks** on the collected metrics, triggers alarms, maintains a health transaction log and dispatches alarm notifications.|[`health`](https://docs.netdata.cloud/health/#health-monitoring)
+**Stream**|An lockless independent worker is streaming metrics, in full detail and in real-time, to remote netdata servers, as soon as they are collected.|[`streaming`](https://docs.netdata.cloud/streaming/#streaming-and-replication)
+**Archive**|A lockless independent worker is down-sampling the metrics and pushes them to **backend** time-series databases.|[`backends`](https://docs.netdata.cloud/backends/)
+**Query**|Multiple independent workers are attached to the [internal web server](https://docs.netdata.cloud/web/server/#web-server), servicing API requests, including [data queries](https://docs.netdata.cloud/web/api/queries/#database-queries).|[`web/api`](https://docs.netdata.cloud/web/api/#api)
 
-You should at least walk through the pages of the wiki. They have a good overview of netdata, what it can do and how to use it.
+The result is a highly efficient, low latency system, supporting multiple readers and one writer on each metric.
 
----
+## Infographic  
+  
+This is a high level overview of netdata feature set and architecture.  
+Click it to to interact with it (it has direct links to documentation).  
+  
+[![image](https://user-images.githubusercontent.com/2662304/47672043-a47eb480-dbb9-11e8-92a4-fa422d053309.png)](https://my-netdata.io/infographic.html)  
 
-# Support
 
-If you need help, please use the github issues section.
+## Features
 
----
+![finger-video](https://user-images.githubusercontent.com/2662304/48346998-96cf3180-e685-11e8-9f4e-059d23aa3aa5.gif)
 
+This is what you should expect from Netdata:
 
-# FAQ
+### General
+- **1s granularity** - the highest possible resolution for all metrics.
+- **Unlimited metrics** - collects all the available metrics, the more the better.
+- **1% CPU utilization of a single core** - it is super fast, unbelievably optimized.
+- **A few MB of RAM** - by default it uses 25MB RAM. [You size it](database).
+- **Zero disk I/O** - while it runs, it does not load or save anything (except `error` and `access` logs).
+- **Zero configuration** - auto-detects everything, it can collect up to 10000 metrics per server out of the box.
+- **Zero maintenance** - You just run it, it does the rest.
+- **Zero dependencies** - it is even its own web server, for its static web files and its web API (though its plugins may require additional libraries, depending on the applications monitored).  
+- **Scales to infinity** - you can install it on all your servers, containers, VMs and IoTs. Metrics are not centralized by default, so there is no limit.
+- **Several operating modes** - Autonomous host monitoring (the default), headless data collector, forwarding proxy, store and forward proxy, central multi-host monitoring, in all possible configurations. Each node may have different metrics retention policy and run with or without health monitoring.
 
-## Is it ready?
+### Health Monitoring & Alarms
+- **Sophisticated alerting** - comes with hundreds of alarms, **out of the box**! Supports dynamic thresholds, hysteresis, alarm templates, multiple role-based notification methods.
+- **Notifications**: [alerta.io](https://docs.netdata.cloud/health/notifications/alerta/), [amazon sns](https://docs.netdata.cloud/health/notifications/awssns/), [discordapp.com](https://docs.netdata.cloud/health/notifications/discord/), [email](https://docs.netdata.cloud/health/notifications/email/), [flock.com](https://docs.netdata.cloud/health/notifications/flock/), [irs](https://docs.netdata.cloud/health/notifications/irc/), [kavenegar.com](https://docs.netdata.cloud/health/notifications/kavenegar/), [messagebird.com](https://docs.netdata.cloud/health/notifications/messagebird/), [pagerduty.com](https://docs.netdata.cloud/health/notifications/pagerduty/), [pushbullet.com](health/notifications/pushbullet/), [pushover.net](https://docs.netdata.cloud/health/notifications/pushover/), [rocket.chat](https://docs.netdata.cloud/health/notifications/rocketchat/), [slack.com](https://docs.netdata.cloud/health/notifications/slack/), [syslog](health/notifications/syslog/), [telegram.org](https://docs.netdata.cloud/health/notifications/telegram/), [twilio.com](https://docs.netdata.cloud/health/notifications/twilio/), [web](https://docs.netdata.cloud/health/notifications/web/).
 
-Software is never ready. There is always something to improve.
+### Integrations
+- **time-series dbs** - can archive its metrics to `graphite`, `opentsdb`, `prometheus`, json document DBs, in the same or lower resolution (lower: to prevent it from congesting these servers due to the amount of data collected).
 
-Netdata is stable. We use it on production systems without any issues.
+## Visualization
 
-## Is it released?
+- **Stunning interactive dashboards** - mouse, touchpad and touch-screen friendly in 2 themes: `slate` (dark) and `white`.
+- **Amazingly fast visualization** - responds to all queries in less than 1 ms per metric, even on low-end hardware.
+- **Visual anomaly detection** - the dashboards are optimized for detecting anomalies visually.
+- **Embeddable** - its charts can be embedded on your web pages, wikis and blogs. You can even use [Atlassian's Confluence as a monitoring dashboard](https://docs.netdata.cloud/web/gui/confluence/).
+- **Customizable** - custom dashboards can be built using simple HTML (no javascript necessary).
 
-Yeap! Check the [releases page](https://github.com/netdata/netdata/releases).
+### Positive and negative values
 
-## Why did you write another data collector system?
+To improve clarity on charts, netdata dashboards present **positive** values for metrics representing `read`, `input`, `inbound`, `received` and **negative** values for metrics representing `write`, `output`, `outbound`, `sent`.
 
-Well... there are plenty of data collectors already. But we have one or more of the following problems with them:
+![positive-and-negative-values](https://user-images.githubusercontent.com/2662304/48309090-7c5c6180-e57a-11e8-8e03-3a7538c14223.gif)
 
-- They are not able for per second data collection
-- They can do per second data collection, but they are not optimized enough for always running on all systems
-- They need to be configured, while we need auto-detection
+*Netdata charts showing the bandwidth and packets of a network interface. `received` is positive and `sent` is negative.*
 
-Of course, we could use them just to get data at a slower rate, and this can be done, but it was not our priority. netdata proves that **real-time data collection and visualization can be done efficiently**.
+### Autoscaled y-axis
 
-## Is it practical to have so short historical data?
+Netdata charts automatically zoom vertically, to visualize the variation of each metric within the visible time-frame.
 
-For a few purposes yes, for others no.
+![non-zero-based](https://user-images.githubusercontent.com/2662304/48309139-3d2f1000-e57c-11e8-9a44-b91758134b00.gif)
 
-Our focus is **real-time data collection and visualization**. Our (let's say) "competitors" are the console tools. If you are looking for a tool to get "statistics about past performance", netdata is the wrong tool.
+*A zero based `stacked` chart, automatically switches to an auto-scaled `area` chart when a single dimension is selected.*
 
-Of course, historical data is our next priority.
+### Charts are synchronized
 
-## Why there is no "central" netdata?
+Charts on netdata dashboards are synchronized to each other. There is no master chart. Any chart can be panned or zoomed at any time, and all other charts will follow.
 
-There is. You can configure a netdata to act as a central netdata for your network, where all hosts stream metrics in real-time to it. netdata also supports headless collectors, headless proxies, store and forward proxies, in all possible combinations.
+![charts-are-synchronized](https://user-images.githubusercontent.com/2662304/48309003-b4fb3b80-e578-11e8-86f6-f505c7059c15.gif)
 
-However, we strongly believe monitoring should be scaled out, not up. A "central" monitoring server is just another problem and should be avoided.
+*Charts are panned by dragging them with the mouse. Charts can be zoomed in/out with`SHIFT` + `mouse wheel` while the mouse pointer is over a chart.*
 
-We all have a wonderful tool on our desktops, which connects us to the entire world: the **web browser**! This is the "central" netdata that connects all the netdata installations. We have done a lot of work towards this and we believe we are very close to show you what we mean.
+> The visible time-frame (pan and zoom) is propagated from netdata server to netdata server, when navigating via the [`my-netdata` menu](registry#registry).
 
-Keep in mind netdata versions 1.6+ support data replication and mirroring by streaming collected metrics in real-time to other netdata and versions 1.5+ support data archiving the time-series databases.
 
-## Can I help?
+### Highlighted time-frame
 
-Of course! Please do!
+To improve visual anomaly detection across charts, the user can highlight a time-frame (by pressing `ALT` + `mouse selection`) on all charts.
 
-As with all open source projects, **the more people using it, the better the project is**. So give it a github star, post about it on facebook, twitter, reddit, google+, hacker news, etc. Spreading the word costs you nothing and helps the project improve. It is the minimum you should give back for using a project that has thousands of hours of work in it and you get it for free.
+![highlighted-timeframe](https://user-images.githubusercontent.com/2662304/48311876-f9093300-e5ae-11e8-9c74-e3e291741990.gif)
 
-Also important is to **open github issues** for the things that are not working well for you. This will help us make netdata better.
+*A highlighted time-frame can be given by pressing `ALT` + `mouse selection` on any chart. Netdata will highlight the same range on all charts.*
 
-These are others areas we need help:
+> Highlighted ranges are propagated from netdata server to netdata server, when navigating via the [`my-netdata` menu](registry#registry).
+
 
-- _Can you code?_
-
-  - you can **write plugins for data collection**. This is very easy and any language can be used.
-  - you can **write dashboards**, specially optimised for monitoring the applications you use.
-
-- _Can you write documentation?_
-
-  - We have left the wiki open for anyone to edit. If any area needs further details, you can edit that page. (Of course we monitor all edits - so please try to contribute and not destroy things.)
-
-- _Do you have special skills?_
-
-  - are you a **marketing** guy? Help us setup a **social media strategy** to build and grow the netdata community.
-  - are you a **devops** guy? Help us setup and maintain the public global servers.
-  - are you a **linux packaging** guy? Help us **distribute pre-compiled packages** of netdata for all major distributions, or help netdata be included in official distributions.
-
-## Is there a roadmap?
-
-These are what we currently work on (in that order):
-
-1. Finish packaging for the various distros.
-
-2. Add health monitoring (alarms, notifications, etc)
-
-3. More plugins - a lot more plugins!
-
- - monitor more applications (hadoop and friends, postgres, etc)
- - rewrite the netfilter plugin to use libnlm.
- - allow internal plugins to be forked to external processes (this will protect the netdata daemon from plugin crashes, allow different security schemes for each plugin, etc).
-
-4. Improve the memory database (possibly using an internal deduper, compression, disk archiving, mirroring it to third party databases, etc).
-
-5. Invent a flexible UI to connect multiple netdata server together. We have done a lot of progress with the registry and the `my-netdata` menu, but still there are a lot more to do.
-
-5. Document everything (this is a work in progress already).
-
-There are a lot more enhancements requested from our users (just navigate through the issues to get an idea).
-Enhancements like authentication on UI, alarms and alerts, etc will fit somehow into this list.
-Patience...
-
+## What does it monitor  
+
+Netdata data collection is **extensible** - you can monitor anything you can get a metric for.
+Its [Plugin API](https://docs.netdata.cloud/collectors/plugins.d/) supports all programing languages (anything can be a netdata plugin, BASH, python, perl, node.js, java, Go, ruby, etc).
+
+- For better performance, most system related plugins (cpu, memory, disks, filesystems, networking, etc) have been written in `C`.
+- For faster development and easier contributions, most application related plugins (databases, web servers, etc) have been written in `python`.
+
+#### APM (Application Performance Monitoring)
+- **[statsd](https://docs.netdata.cloud/collectors/statsd.plugin/)** - netdata is a fully featured statsd server.
+- **[Go expvar](https://docs.netdata.cloud/collectors/python.d.plugin/go_expvar/)** - collects metrics exposed by applications written in the Go programming language using the expvar package.
+- **[Spring Boot](https://docs.netdata.cloud/collectors/python.d.plugin/springboot/)** - monitors running Java Spring Boot applications that expose their metrics with the use of the Spring Boot Actuator included in Spring Boot library.
+- **[uWSGI](https://docs.netdata.cloud/collectors/python.d.plugin/uwsgi/)** - collects performance metrics from uWSGI applications.
+
+#### System Resources
+- **[CPU Utilization](https://docs.netdata.cloud/collectors/proc.plugin/)** - total and per core CPU usage.
+- **[Interrupts](https://docs.netdata.cloud/collectors/proc.plugin/)** - total and per core CPU interrupts.
+- **[SoftIRQs](https://docs.netdata.cloud/collectors/proc.plugin/)** - total and per core SoftIRQs.
+- **[SoftNet](https://docs.netdata.cloud/collectors/proc.plugin/)** - total and per core SoftIRQs related to network activity.
+- **[CPU Throttling](https://docs.netdata.cloud/collectors/proc.plugin/)** - collects per core CPU throttling.
+- **[CPU Frequency](https://docs.netdata.cloud/collectors/python.d.plugin/couchdb/)** - collects the current CPU frequency.
+- **[CPU Idle](https://docs.netdata.cloud/collectors/python.d.plugin/cpuidle/)** - collects the time spent per processor state.
+- **[IdleJitter](https://docs.netdata.cloud/collectors/idlejitter.plugin/)** - measures CPU latency.
+- **[Entropy](https://docs.netdata.cloud/collectors/proc.plugin/)** - random numbers pool, using in cryptography.
+- **[Interprocess Communication - IPC](https://docs.netdata.cloud/collectors/proc.plugin/)** - such as semaphores and semaphores arrays.
+
+#### Memory
+- **[ram](https://docs.netdata.cloud/collectors/proc.plugin/)** - collects info about RAM usage.
+- **[swap](https://docs.netdata.cloud/collectors/proc.plugin/)** - collects info about swap memory usage.
+- **[available memory](https://docs.netdata.cloud/collectors/proc.plugin/)** - collects the amount of RAM available for userspace processes.
+- **[committed memory](https://docs.netdata.cloud/collectors/proc.plugin/)** - collects the amount of RAM committed to userspace processes.
+- **[Page Faults](https://docs.netdata.cloud/collectors/proc.plugin/)** - collects the system page faults (major and minor).
+- **[writeback memory](https://docs.netdata.cloud/collectors/proc.plugin/)** - collects the system dirty memory and writeback activity.
+- **[huge pages](https://docs.netdata.cloud/collectors/proc.plugin/)** - collects the amount of RAM used for huge pages.
+- **[KSM](https://docs.netdata.cloud/collectors/proc.plugin/)** - collects info about Kernel Same Merging (memory dedupper).
+- **[Numa](https://docs.netdata.cloud/collectors/proc.plugin/)** - collects Numa info on systems that support it.
+- **[slab](https://docs.netdata.cloud/collectors/proc.plugin/)** - collects info about the Linux kernel memory usage.
+
+#### Disks
+- **[block devices](https://docs.netdata.cloud/collectors/proc.plugin/)** - per disk: I/O, operations, backlog, utilization, space, etc.  
+- **[BCACHE](https://docs.netdata.cloud/collectors/proc.plugin/)** - detailed performance of SSD caching devices.
+- **[DiskSpace](https://docs.netdata.cloud/collectors/proc.plugin/)** - monitors disk space usage.
+- **[mdstat](https://docs.netdata.cloud/collectors/python.d.plugin/mdstat/)** - software RAID.
+- **[hddtemp](https://docs.netdata.cloud/collectors/python.d.plugin/hddtemp/)** - disk temperatures.
+- **[smartd](https://docs.netdata.cloud/collectors/python.d.plugin/smartd_log/)** - disk S.M.A.R.T. values.
+- **[device mapper](https://docs.netdata.cloud/collectors/proc.plugin/)** - naming disks.
+- **[Veritas Volume Manager](https://docs.netdata.cloud/collectors/proc.plugin/)** - naming disks.
+- **[megacli](https://docs.netdata.cloud/collectors/python.d.plugin/megacli/)** - adapter, physical drives and battery stats.
+- **[adaptec_raid](https://docs.netdata.cloud/collectors/python.d.plugin/adaptec_raid/)** -  logical and physical devices health metrics.
+
+#### Filesystems
+- **[BTRFS](https://docs.netdata.cloud/collectors/proc.plugin/)** - detailed disk space allocation and usage.
+- **[Ceph](https://docs.netdata.cloud/collectors/python.d.plugin/ceph/)** - OSD usage, Pool usage, number of objects, etc.
+- **[NFS file servers and clients](https://docs.netdata.cloud/collectors/proc.plugin/)** - NFS v2, v3, v4: I/O, cache, read ahead, RPC calls  
+- **[Samba](https://docs.netdata.cloud/collectors/python.d.plugin/samba/)** - performance metrics of Samba SMB2 file sharing.
+- **[ZFS](https://docs.netdata.cloud/collectors/proc.plugin/)** - detailed performance and resource usage.
+
+#### Networking
+- **[Network Stack](https://docs.netdata.cloud/collectors/proc.plugin/)** - everything about the networking stack (both IPv4 and IPv6 for all protocols: TCP, UDP, SCTP, UDPLite, ICMP, Multicast, Broadcast, etc), and all network interfaces (per interface: bandwidth, packets, errors, drops).
+- **[Netfilter](https://docs.netdata.cloud/collectors/proc.plugin/)** - everything about the netfilter connection tracker.
+- **[SynProxy](https://docs.netdata.cloud/collectors/proc.plugin/)** - collects performance data about the linux SYNPROXY (DDoS).
+- **[NFacct](https://docs.netdata.cloud/collectors/nfacct.plugin/)** - collects accounting data from iptables.
+- **[Network QoS](https://docs.netdata.cloud/collectors/tc.plugin/)** - the only tool that visualizes network `tc` classes in real-time  
+- **[FPing](https://docs.netdata.cloud/collectors/fping.plugin/)** - to measure latency and packet loss between any number of hosts.
+- **[ISC dhcpd](https://docs.netdata.cloud/collectors/python.d.plugin/isc_dhcpd/)** - pools utilization, leases, etc.
+- **[AP](https://docs.netdata.cloud/collectors/charts.d.plugin/ap/)** - collects Linux access point performance data (`hostapd`).
+- **[SNMP](https://docs.netdata.cloud/collectors/node.d.plugin/snmp/)** - SNMP devices can be monitored too (although you will need to configure these).
+- **[port_check](https://docs.netdata.cloud/collectors/python.d.plugin/portcheck/)** - checks TCP ports for availability and response time.
+
+#### Virtual Private Networks
+- **[OpenVPN](https://docs.netdata.cloud/collectors/python.d.plugin/ovpn_status_log/)** - collects status per tunnel.
+- **[LibreSwan](https://docs.netdata.cloud/collectors/charts.d.plugin/libreswan/)** - collects metrics per IPSEC tunnel.
+- **[Tor](https://docs.netdata.cloud/collectors/python.d.plugin/tor/)** - collects Tor traffic statistics.
+
+#### Processes
+- **[System Processes](https://docs.netdata.cloud/collectors/proc.plugin/)** - running, blocked, forks, active.
+- **[Applications](https://docs.netdata.cloud/collectors/apps.plugin/)** - by grouping the process tree and reporting CPU, memory, disk reads, disk writes, swap, threads, pipes, sockets - per process group.  
+- **[systemd](https://docs.netdata.cloud/collectors/cgroups.plugin/)** - monitors systemd services using CGROUPS.
+
+#### Users
+- **[Users and User Groups resource usage](https://docs.netdata.cloud/collectors/apps.plugin/)** - by summarizing the process tree per user and group, reporting: CPU, memory, disk reads, disk writes, swap, threads, pipes, sockets
+- **[logind](https://docs.netdata.cloud/collectors/python.d.plugin/logind/)** - collects sessions, users and seats connected.
+
+#### Containers and VMs
+- **[Containers](https://docs.netdata.cloud/collectors/cgroups.plugin/)** - collects resource usage for all kinds of containers, using CGROUPS (systemd-nspawn, lxc, lxd, docker, kubernetes, etc).
+- **[libvirt VMs](https://docs.netdata.cloud/collectors/cgroups.plugin/)** - collects resource usage for all kinds of VMs, using CGROUPS.
+- **[dockerd](https://docs.netdata.cloud/collectors/python.d.plugin/dockerd/)** - collects docker health metrics.
+
+#### Web Servers
+- **[Apache and lighttpd](https://docs.netdata.cloud/collectors/python.d.plugin/apache/)** - `mod-status` (v2.2, v2.4) and cache log statistics, for multiple servers.
+- **[IPFS](https://docs.netdata.cloud/collectors/python.d.plugin/ipfs/)** - bandwidth, peers.
+- **[LiteSpeed](https://docs.netdata.cloud/collectors/python.d.plugin/litespeed/)** - reads the litespeed rtreport files to collect metrics.
+- **[Nginx](https://docs.netdata.cloud/collectors/python.d.plugin/nginx/)** - `stub-status`, for multiple servers.
+- **[Nginx+](https://docs.netdata.cloud/collectors/python.d.plugin/nginx_plus/)** - connects to multiple nginx_plus servers (local or remote) to collect real-time performance metrics.
+- **[PHP-FPM](https://docs.netdata.cloud/collectors/python.d.plugin/phpfpm/)** - multiple instances, each reporting connections, requests, performance, etc.
+- **[Tomcat](https://docs.netdata.cloud/collectors/python.d.plugin/tomcat/)** - accesses, threads, free memory, volume, etc.
+- **[web server `access.log` files](https://docs.netdata.cloud/collectors/python.d.plugin/web_log/)** - extracting in real-time, web server and proxy performance metrics and applying several health checks, etc.
+- **[HTTP check](https://docs.netdata.cloud/collectors/python.d.plugin/httpcheck/)** - checks one or more web servers for HTTP status code and returned content.
+
+#### Proxies, Balancers, Accelerators
+- **[HAproxy](https://docs.netdata.cloud/collectors/python.d.plugin/haproxy/)** - bandwidth, sessions, backends, etc.
+- **[Squid](https://docs.netdata.cloud/collectors/python.d.plugin/squid/)** - multiple servers, each showing: clients bandwidth and requests, servers bandwidth and requests.
+- **[Traefik](https://docs.netdata.cloud/collectors/python.d.plugin/traefik/)** - connects to multiple traefik instances (local or remote) to collect API metrics (response status code, response time, average response time and server uptime).
+- **[Varnish](https://docs.netdata.cloud/collectors/python.d.plugin/varnish/)** - threads, sessions, hits, objects, backends, etc.
+- **[IPVS](https://docs.netdata.cloud/collectors/proc.plugin/)** - collects metrics from the Linux IPVS load balancer.
+
+#### Database Servers
+- **[CouchDB](https://docs.netdata.cloud/collectors/python.d.plugin/couchdb/)** - reads/writes, request methods, status codes, tasks, replication, per-db, etc.
+- **[MemCached](https://docs.netdata.cloud/collectors/python.d.plugin/memcached/)** - multiple servers, each showing: bandwidth, connections, items, etc.
+- **[MongoDB](https://docs.netdata.cloud/collectors/python.d.plugin/mongodb/)** - operations, clients, transactions, cursors, connections, asserts, locks, etc.
+- **[MySQL and mariadb](https://docs.netdata.cloud/collectors/python.d.plugin/mysql/)** - multiple servers, each showing: bandwidth, queries/s, handlers, locks, issues, tmp operations, connections, binlog metrics, threads, innodb metrics, and more.
+- **[PostgreSQL](https://docs.netdata.cloud/collectors/python.d.plugin/postgres/)** - multiple servers, each showing: per database statistics (connections, tuples read - written - returned, transactions, locks), backend processes, indexes, tables, write ahead, background writer and more.
+- **[Proxy SQL](https://docs.netdata.cloud/collectors/python.d.plugin/proxysql/)** - collects Proxy SQL backend and frontend performance metrics.
+- **[Redis](https://docs.netdata.cloud/collectors/python.d.plugin/redis/)** - multiple servers, each showing: operations, hit rate, memory, keys, clients, slaves.
+- **[RethinkDB](https://docs.netdata.cloud/collectors/python.d.plugin/rethinkdbs/)** - connects to multiple rethinkdb servers (local or remote) to collect real-time metrics.
+
+#### Message Brokers
+- **[beanstalkd](https://docs.netdata.cloud/collectors/python.d.plugin/beanstalk/)** - global and per tube monitoring.
+- **[RabbitMQ](https://docs.netdata.cloud/collectors/python.d.plugin/rabbitmq/)** - performance and health metrics.
+
+#### Search and Indexing
+- **[ElasticSearch](https://docs.netdata.cloud/collectors/python.d.plugin/elasticsearch/)** - search and index performance, latency, timings, cluster statistics, threads statistics, etc.
+
+#### DNS Servers
+- **[bind_rndc](https://docs.netdata.cloud/collectors/python.d.plugin/bind_rndc/)** - parses `named.stats` dump file to collect real-time performance metrics. All versions of bind after 9.6 are supported.
+- **[dnsdist](https://docs.netdata.cloud/collectors/python.d.plugin/dnsdist/)** - performance and health metrics.
+- **[ISC Bind (named)](https://docs.netdata.cloud/collectors/node.d.plugin/named/)** - multiple servers, each showing: clients, requests, queries, updates, failures and several per view metrics. All versions of bind after 9.9.10 are supported.
+- **[NSD](https://docs.netdata.cloud/collectors/python.d.plugin/nsd/)** - queries, zones, protocols, query types, transfers, etc.
+- **[PowerDNS](https://docs.netdata.cloud/collectors/python.d.plugin/powerdns/)** - queries, answers, cache, latency, etc.
+- **[unbound](https://docs.netdata.cloud/collectors/python.d.plugin/unbound/)** - performance and resource usage metrics.
+- **[dns_query_time](https://docs.netdata.cloud/collectors/python.d.plugin/dns_query_time/)** - DNS query time statistics.
+
+#### Time Servers
+- **[chrony](https://docs.netdata.cloud/collectors/python.d.plugin/chrony/)** - uses the `chronyc` command to collect chrony statistics (Frequency, Last offset, RMS offset, Residual freq, Root delay, Root dispersion, Skew, System time).  
+- **[ntpd](https://docs.netdata.cloud/collectors/python.d.plugin/ntpd/)** - connects to multiple ntpd servers (local or remote) to provide statistics of system variables and optional also peer variables.
+
+#### Mail Servers
+- **[Dovecot](https://docs.netdata.cloud/collectors/python.d.plugin/dovecot/)** - POP3/IMAP servers.
+- **[Exim](https://docs.netdata.cloud/collectors/python.d.plugin/exim/)** - message queue (emails queued).
+- **[Postfix](https://docs.netdata.cloud/collectors/python.d.plugin/postfix/)** - message queue (entries, size).
+
+#### Hardware Sensors
+- **[IPMI](https://docs.netdata.cloud/collectors/freeipmi.plugin/)** - enterprise hardware sensors and events.
+- **[lm-sensors](https://docs.netdata.cloud/collectors/python.d.plugin/sensors/)** - temperature, voltage, fans, power, humidity, etc.
+- **[Nvidia](https://docs.netdata.cloud/collectors/python.d.plugin/nvidia_smi/)** - collects information for Nvidia GPUs.
+- **[RPi](https://docs.netdata.cloud/collectors/charts.d.plugin/sensors/)** - Raspberry Pi temperature sensors.
+- **[w1sensor](https://docs.netdata.cloud/collectors/python.d.plugin/w1sensor/)** - collects data from connected 1-Wire sensors.
+
+#### UPSes
+- **[apcupsd](https://docs.netdata.cloud/collectors/charts.d.plugin/apcupsd/)** - load, charge, battery voltage, temperature, utility metrics, output metrics
+- **[NUT](https://docs.netdata.cloud/collectors/charts.d.plugin/nut/)** - load, charge, battery voltage, temperature, utility metrics, output metrics
+- **[Linux Power Supply](https://docs.netdata.cloud/collectors/python.d.plugin/linux_power_supply/)** - collects metrics reported by power supply drivers on Linux.
+
+#### Social Sharing Servers
+- **[RetroShare](https://docs.netdata.cloud/collectors/python.d.plugin/retroshare/)** - connects to multiple retroshare servers (local or remote) to collect real-time performance metrics.
+
+#### Security
+- **[Fail2Ban](https://docs.netdata.cloud/collectors/python.d.plugin/fail2ban/)** - monitors the fail2ban log file to check all bans for all active jails.
+
+#### Authentication, Authorization, Accounting (AAA, RADIUS, LDAP) Servers
+- **[FreeRadius](https://docs.netdata.cloud/collectors/python.d.plugin/freeradius/)** - uses the `radclient` command to provide freeradius statistics (authentication, accounting, proxy-authentication, proxy-accounting).
+
+#### Telephony Servers
+- **[opensips](https://docs.netdata.cloud/collectors/charts.d.plugin/opensips/)** - connects to an opensips server (localhost only) to collect real-time performance metrics.
+
+#### Household Appliances
+- **[SMA webbox](https://docs.netdata.cloud/collectors/node.d.plugin/sma_webbox/)** - connects to multiple remote SMA webboxes to collect real-time performance metrics of the photovoltaic (solar) power generation.
+- **[Fronius](https://docs.netdata.cloud/collectors/node.d.plugin/fronius/)** - connects to multiple remote Fronius Symo servers to collect real-time performance metrics of the photovoltaic (solar) power generation.
+- **[StiebelEltron](https://docs.netdata.cloud/collectors/node.d.plugin/stiebeleltron/)** - collects the temperatures and other metrics from your Stiebel Eltron heating system using their Internet Service Gateway (ISG web).
+
+#### Game Servers
+- **[SpigotMC](https://docs.netdata.cloud/collectors/python.d.plugin/spigotmc/)** - monitors Spigot Minecraft server ticks per second and number of online players using the Minecraft remote console.
+
+#### Distributed Computing
+- **[BOINC](https://docs.netdata.cloud/collectors/python.d.plugin/boinc/)** - monitors task states for local and remote BOINC client software using the remote GUI RPC interface. Also provides alarms for a handful of error conditions.
+
+#### Media Streaming Servers
+- **[IceCast](https://docs.netdata.cloud/collectors/python.d.plugin/icecast/)** - collects the number of listeners for active sources.
+
+### Monitoring Systems
+- **[Monit](https://docs.netdata.cloud/collectors/python.d.plugin/monit/)** - collects metrics about monit targets (filesystems, applications, networks).
+
+#### Provisioning Systems
+- **[Puppet](https://docs.netdata.cloud/collectors/python.d.plugin/puppet/)** - connects to multiple Puppet Server and Puppet DB instances (local or remote) to collect real-time status metrics.
+
+And you can extend it, by writing plugins that collect data from any source, using any computer language.  
+  
+---  
+  
+## Documentation
+
+The netdata documentation site 
+
+## Community
+
+We welcome contributions. So, feel free to join the team.
+
+To report bugs, or get help, use [GitHub Issues](https://github.com/netdata/netdata/issues).
+
+You can also find netdata on:
+
+- [Facebook](https://www.facebook.com/linuxnetdata/)
+- [Twitter](https://twitter.com/linuxnetdata)
+- [OpenHub](https://www.openhub.net/p/netdata)
+- [Repology](https://repology.org/metapackage/netdata/versions)
+- [StackShare](https://stackshare.io/netdata)
+
+## License  
+  
+netdata is [GPLv3+](https://github.com/netdata/netdata/blob/master/LICENSE).  
+
+Netdata re-distributes other open-source tools and libraries. Please check the [third party licenses](https://docs.netdata.cloud/redistributed/).
