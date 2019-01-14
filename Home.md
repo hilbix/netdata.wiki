@@ -456,7 +456,7 @@ And you can extend it, by writing plugins that collect data from any source, usi
   
 ## Documentation
 
-The netdata documentation site 
+The netdata documentation [site](https://docs.netdata.cloud).
 
 ## Community
 
