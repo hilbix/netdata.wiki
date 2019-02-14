@@ -7,7 +7,7 @@ The key improvements are:
 - High performance plugins with go.d.plugin (data collection orchestrator written in Go)
 - 7 new data collectors and 11 rewrites of existing data collectors for improved performance
 - A new management API for all netdata servers
-- Bind different functions of its APIs to different ports
+- Bind different functions of the netdata APIs to different ports
 - Improved installation and updates
 
 ## `netdata.cloud`
@@ -23,7 +23,7 @@ Using `netdata.cloud` we plan to provide the following features:
 
 and many more.
 
-Read more about `netdata.cloud` [here](XXXXXXXXXXXXXXXXXXXXX).
+Read more about `netdata.cloud` [here](https://netdata.cloud/about).
 
 ## Bind API functions to different ports
 
@@ -38,19 +38,19 @@ The following API functions can be isolated:
 - `registry` for accessing the netdata registry
 - `netdata.conf` for downloading the current configuration
 
-To bind API functions to different ports, append `;function` to the port definition, like this:
+To bind API functions to different ports, append `=function|function|...` to the port definition, like this:
 
 ```
 [web]
-   bind to = *:19999;dashboard *:20000;streaming
+   bind to = *:19999=dashboard|netdata.conf *:20000=streaming
 ```
 
 The above will bind netdata:
 
-- on all IPs (`*`) at port `19999` for dashboard access
+- on all IPs (`*`) at port `19999` for dashboard access and access to `netdata.conf`
 - on all IPs (`*`) at port `20000` for receiving streamed data from remote netdata servers
 
-For more information about binding API functions to different ports, check [this](XXXXXXXXXXXXXXX).
+For more information about binding API functions to different ports, check [this](https://docs.netdata.cloud/web/server/#binding-netdata-to-multiple-ports).
 
 ## Management API
 
@@ -58,19 +58,27 @@ Netdata now has a management API. We plan to provide a full set of configuration
 
 In this release, the management API supports disabling or silencing alarms during maintenance periods.
 
-For more information about the management API, check [this](XXXXXXXXXXXXXXX).
+For more information about the management API, check [this](https://docs.netdata.cloud/web/api/health/#health-management-api).
 
 ## Anonymous statistics
 
-???
-   
--   Anonymous statistics.
--   Do not send host and URL info to the global registry without signing in to the Cloud
-    
+Anonymous usage information is collected by default and sent to Google Analytics. The statistics calculated from this information will be used for:
+
+1. **Quality assurance**, to help us understand if netdata behaves as expected and help us identify repeating issues for certain distributions or environment.
+
+2. **Usage statistics**, to help us focus on the parts of netdata that are used the most, or help us identify the extend our development decisions influence the community.
+
+Information is sent to Netdata via two different channels:
+- Google Tag Manager is used when an agent's dashboard is accessed.
+- The script `anonymous-statistics.sh` is executed by the Netdata daemon, when Netdata starts, stops cleanly, or fails.
+
+Both methods are controlled via the same [opt-out mechanism](https://docs.netdata.cloud/docs/anonymous-statistics/#opt-out).
+ 
+For more information, [check this](https://docs.netdata.cloud/docs/anonymous-statistics/).
 
 ## Data collection
 
-This release introduces a new Go plugin orchestrator. This plugin has its own [github repo](XXXXXXXXXXXXXX). It is open-source, using the same license and we welcome contributions. The orchestrator can also be used to build custom data collection plugins written in Go. For more information [check this](XXXXXXXXXXXXXXX).
+This release introduces a new Go plugin orchestrator. This plugin has its own [github repo](https://github.com/netdata/go-orchestrator). It is open-source, using the same license and we welcome contributions. The orchestrator can also be used to build custom data collection plugins written in Go. We have used the orchestrator to write many new Go plugins in our [go.d plugin github repo](https://github.com/netdata/go.d.plugin). For more information, [check this](https://github.com/netdata/go-orchestrator#go-orchestrator-wip).
 
 New data collectors:
 
