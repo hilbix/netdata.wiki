@@ -10,7 +10,7 @@ The key improvements are:
 - Bind different functions of the netdata APIs to different ports
 - Improved installation and updates
 
-## `netdata.cloud`
+## netdata.cloud
 
 `netdata.cloud` is a free service for all netdata users. Currently it replaces the old netdata registry, while providing single sign on with GitHub and Google accounts.
 
