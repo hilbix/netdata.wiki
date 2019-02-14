@@ -50,7 +50,7 @@ The above will bind netdata:
 - on all IPs (`*`) at port `19999` for dashboard access and access to `netdata.conf`
 - on all IPs (`*`) at port `20000` for receiving streamed data from remote netdata servers
 
-For more information about binding API functions to different ports, check [this](https://docs.netdata.cloud/web/server/#binding-netdata-to-multiple-ports).
+For more information about binding API functions to different ports, [check this](https://docs.netdata.cloud/web/server/#binding-netdata-to-multiple-ports).
 
 ## Management API
 
