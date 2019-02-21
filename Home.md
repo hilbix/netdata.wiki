@@ -93,7 +93,7 @@ The above command will:
 1. install any required packages on your system (it will ask you to confirm before doing so),
 2. compile it, install it and start it
 
-More installation methods and additional options can be found at the [installation page](installer/#installation).
+More installation methods and additional options can be found at the [installation page](https://docs.netdata.cloud/packaging/installer/).
 
 To try netdata in a docker container, run this:
 
@@ -108,7 +108,7 @@ docker run -d --name=netdata \
   netdata/netdata
 ```
 
-For more information about running netdata in docker, check the [docker installation page](packaging/docker/).
+For more information about running netdata in docker, check the [docker installation page](https://docs.netdata.cloud/packaging/docker/).
 
 ![image](https://user-images.githubusercontent.com/2662304/48304090-fd384080-e51b-11e8-80ae-eecb03118dda.png)
 
