@@ -6,7 +6,7 @@ A large part of the Netdata Agent Core is not testable, i.e. was never written w
 
 | module                   |  action |
 ---------------------------|-----------|
-| adaptive_resortable_list | probably ok |                                                                                                              
+| adaptive_resortable_list | ok to test. |                                                                                                              
 | simple_pattern           | investigate                                                                                                               
 | url                      | ignore |
 | socket                   | ignore, need system call mocking |
