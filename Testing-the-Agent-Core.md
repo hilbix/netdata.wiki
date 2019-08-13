@@ -33,4 +33,6 @@ Within `libnetdata` the following tasks directly affect testability and/or {stab
 - Unify use of json parsing/processing across the netdata daemon
 - Getting rid of useless `#ifdefs`
 - Get rid of thread cancellation because it's buggy.
-- Create a mechanism to have our own reliable thread cancellation method. 
+- Create a mechanism to have our own reliable thread cancellation method.
+
+Consider the testing framework and methodology of [libuv](https://github.com/libuv/libuv/tree/v1.x/test) as reference for our own testing.
