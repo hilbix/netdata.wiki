@@ -1,1 +1,1 @@
-Moved to [https://docs.netdata.cloud/collectors/proc.plugin/#linux-anti-ddos](https://docs.netdata.cloud/collectors/proc.plugin/#linux-anti-ddos)
+Moved to [https://github.com/netdata/netdata/blob/master/collectors/proc.plugin/README.md#linux-anti-ddos](https://github.com/netdata/netdata/blob/master/collectors/proc.plugin/README.md#linux-anti-ddos)

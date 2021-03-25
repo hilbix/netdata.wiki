@@ -1,1 +1,1 @@
-Moved to [https://docs.netdata.cloud/docs/high-performance-netdata](https://docs.netdata.cloud/docs/high-performance-netdata)
+Moved to [https://github.com/netdata/netdata/blob/master/doc/high-performance-netdata.md#high-performance-netdata](https://github.com/netdata/netdata/blob/master/doc/high-performance-netdata.md#high-performance-netdata)

@@ -1,1 +1,1 @@
-Moved to [https://docs.netdata.cloud/collectors/python.d.plugin/web_log/](https://docs.netdata.cloud/collectors/python.d.plugin/web_log/)
+Moved to [https://github.com/netdata/netdata/blob/master/collectors/python.d.plugin/web_log/README.md#web_log](https://github.com/netdata/netdata/blob/master/collectors/python.d.plugin/web_log/README.md#web_log)

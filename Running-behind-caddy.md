@@ -1,1 +1,1 @@
-Moved to [https://docs.netdata.cloud/docs/Running-behind-caddy](https://docs.netdata.cloud/docs/Running-behind-caddy)
+Moved to [https://github.com/netdata/netdata/blob/master/doc/Running-behind-caddy.md#netdata-via-caddy](https://github.com/netdata/netdata/blob/master/doc/Running-behind-caddy.md#netdata-via-caddy)

@@ -1,1 +1,1 @@
-Moved to [https://docs.netdata.cloud/web/gui/#easypiechart](https://docs.netdata.cloud/web/gui/#easypiechart)
+Moved to [https://github.com/netdata/netdata/blob/master/web/gui/README.md#EasyPieChart](https://github.com/netdata/netdata/blob/master/web/gui/README.md#EasyPieChart)

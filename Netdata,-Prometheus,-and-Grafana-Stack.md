@@ -1,1 +1,1 @@
-Moved to [https://docs.netdata.cloud/backends/walkthrough/](https://docs.netdata.cloud/backends/walkthrough/)
+Moved to [https://github.com/netdata/netdata/blob/master/backends/WALKTHROUGH.md#netdata-prometheus-grafana-stack](https://github.com/netdata/netdata/blob/master/backends/WALKTHROUGH.md#netdata-prometheus-grafana-stack)
