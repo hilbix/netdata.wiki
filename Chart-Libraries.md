@@ -1,1 +1,1 @@
- Moved to [https://github.com/netdata/netdata/tree/master/web/gui/#netdata-agent-web-gui](https://github.com/netdata/netdata/tree/master/web/gui/#netdata-agent-web-gui)
+ 
