@@ -1,1 +1,1 @@
-Moved to [https://docs.netdata.cloud/health/#examples](https://docs.netdata.cloud/health/#examples)
+Check [Health Configuration](https://github.com/netdata/netdata/wiki/health-monitoring#examples)
