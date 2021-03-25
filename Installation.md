@@ -1,1 +1,1 @@
-Moved to [https://docs.netdata.cloud/packaging/installer/](https://docs.netdata.cloud/packaging/installer/)
+Moved to [https://docs.netdata.cloud/installer#installation](https://docs.netdata.cloud/installer#installation)
