@@ -1,5 +1,5 @@
 
-Check the **[health.d directory](https://github.com/netdata/netdata/tree/master/health/health.d)** for all alarms shipped with netdata.
+Check the **[health.d directory](https://github.com/netdata/netdata/tree/master/conf.d/health.d)** for all alarms shipped with netdata.
 
 Here are a few examples:
 

@@ -84,7 +84,7 @@ Notes on memory management
 * [[monitoring ephemeral containers]]<br/>Use netdata to monitor **auto-scaled containers**.
 * [[monitoring systemd services]]
 * [[monitoring cgroups]]<br/>Use netdata to monitor **containers** and **virtual machines**.
-* [monitoring IPMI]((https://github.com/netdata/netdata/tree/master/collectors/freeipmi.plugin)<br/>Use netdata to monitor **enterprise server hardware**
+* [[monitoring IPMI]]<br/>Use netdata to monitor **enterprise server hardware**
 * [[Monitoring disks]]
 * [[Monitoring Go Applications]]
 
@@ -98,14 +98,13 @@ Notes on memory management
 **Data Collection**
 * **[Add more charts to netdata](https://github.com/netdata/netdata/wiki/Add-more-charts-to-netdata)**
 * [[Internal Plugins]]
-* [External Plugins](https://github.com/netdata/netdata/tree/master/collectors/plugins.d)
-* [statsd](https://github.com/netdata/netdata/tree/master/collectors/statsd.plugin)<br/>netdata is a fully featured statsd server
+* [[External Plugins]]
+* [[statsd]]<br/>netdata is a fully featured statsd server
 * [[Third Party Plugins]]<br/>netdata plugins distributed by third parties
 
 **Binary Modules**
-* [apps.plugin](https://github.com/netdata/netdata/tree/master/collectors/apps.plugin)
-* [fping.plugin](https://github.com/netdata/netdata/tree/master/collectors/fping.plugin)
-* [freeipmi.plugin](https://github.com/netdata/netdata/tree/master/collectors/freeipmi.plugin)
+* [[Apps Plugin]]
+* [[fping Plugin]]
 
 **Python Modules**
 * [[How to write new module]]

@@ -1,2 +1,1 @@
-
-> Moved to [https://github.com/netdata/netdata/tree/master/collectors/node.d.plugin/sma_webbox](https://github.com/netdata/netdata/tree/master/collectors/node.d.plugin/sma_webbox).
+Documentation moved [here](https://github.com/netdata/netdata/blob/master/conf.d/node.d/sma_webbox.conf.md).
