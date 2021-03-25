@@ -1,2 +1,2 @@
 
-> Moved to [https://docs.netdata.cloud/collectors/python.d.plugin/springboot](https://docs.netdata.cloud/collectors/python.d.plugin/springboot)
+> Moved to [https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/springboot#monitoring-java-spring-boot-applications](https://github.com/netdata/netdata/tree/master/collectors/python.d.plugin/springboot#monitoring-java-spring-boot-applications)

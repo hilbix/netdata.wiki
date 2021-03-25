@@ -1,1 +1,1 @@
-> Moved to [https://docs.netdata.cloud/collectors/charts.d.plugin/example](https://docs.netdata.cloud/collectors/charts.d.plugin/example)
+> Moved to [https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/example](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/example)

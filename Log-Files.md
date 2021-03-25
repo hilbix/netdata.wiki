@@ -1,3 +1,3 @@
 
-> Moved to [https://docs.netdata.cloud/daemon#log-files](https://docs.netdata.cloud/daemon#log-files)
+> Moved to [https://github.com/netdata/netdata/tree/master/daemon#log-files](https://github.com/netdata/netdata/tree/master/daemon#log-files)
 

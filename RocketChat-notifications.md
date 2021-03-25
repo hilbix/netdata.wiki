@@ -1,3 +1,3 @@
 
-Moved to [https://docs.netdata.cloud/health/notifications/rocketchat](https://docs.netdata.cloud/health/notifications/rocketchat)
+Moved to [https://github.com/netdata/netdata/tree/master/health/notifications/rocketchat](https://github.com/netdata/netdata/tree/master/health/notifications/rocketchat)
 

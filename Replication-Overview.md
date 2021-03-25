@@ -1,3 +1,3 @@
 
-> Moved to [https://docs.netdata.cloud/streaming](https://docs.netdata.cloud/streaming)
+> Moved to [https://github.com/netdata/netdata/tree/master/streaming](https://github.com/netdata/netdata/tree/master/streaming)
 

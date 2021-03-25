@@ -1,1 +1,1 @@
-Moved to [https://docs.netdata.cloud/web/gui/custom#custom-dashboards](https://docs.netdata.cloud/web/gui/custom#custom-dashboards)
+Moved to [https://github.com/netdata/netdata/tree/master/web/gui/custom#custom-dashboards](https://github.com/netdata/netdata/tree/master/web/gui/custom#custom-dashboards)

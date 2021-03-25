@@ -1,2 +1,2 @@
 
-> Moved to [https://docs.netdata.cloud/collectors/node.d.plugin/sma_webbox](https://docs.netdata.cloud/collectors/node.d.plugin/sma_webbox).
+> Moved to [https://github.com/netdata/netdata/tree/master/collectors/node.d.plugin/sma_webbox](https://github.com/netdata/netdata/tree/master/collectors/node.d.plugin/sma_webbox).

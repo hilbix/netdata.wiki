@@ -1,3 +1,3 @@
 
-Moved to [https://docs.netdata.cloud/health/notifications/syslog](https://docs.netdata.cloud/health/notifications/syslog)
+Moved to [https://github.com/netdata/netdata/tree/master/health/notifications/syslog](https://github.com/netdata/netdata/tree/master/health/notifications/syslog)
 

@@ -1,3 +1,3 @@
 
-> Moved to [https://docs.netdata.cloud/streaming#proxies](https://docs.netdata.cloud/streaming#proxies)
+> Moved to [https://github.com/netdata/netdata/tree/master/streaming#proxies](https://github.com/netdata/netdata/tree/master/streaming#proxies)
 

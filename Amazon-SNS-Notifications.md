@@ -1,4 +1,4 @@
 
-> Moved to [https://docs.netdata.cloud/health/notifications/awssns](https://docs.netdata.cloud/health/notifications/awssns)
+> Moved to [https://github.com/netdata/netdata/tree/master/health/notifications/awssns](https://github.com/netdata/netdata/tree/master/health/notifications/awssns)
 
 

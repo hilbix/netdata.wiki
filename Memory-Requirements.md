@@ -1,3 +1,3 @@
 
-> Moved to [https://docs.netdata.cloud/database](https://docs.netdata.cloud/database)
+> Moved to [https://github.com/netdata/netdata/tree/master/database](https://github.com/netdata/netdata/tree/master/database)
 

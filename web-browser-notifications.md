@@ -1,4 +1,4 @@
 
-> Moved to [https://docs.netdata.cloud/health/notifications/web](https://docs.netdata.cloud/health/notifications/web).
+> Moved to [https://github.com/netdata/netdata/tree/master/health/notifications/web](https://github.com/netdata/netdata/tree/master/health/notifications/web).
 
 

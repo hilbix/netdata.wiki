@@ -1,2 +1,2 @@
 
-Moved to [https://docs.netdata.cloud/daemon#virtual-memory](https://docs.netdata.cloud/daemon#virtual-memory)
+Moved to [https://github.com/netdata/netdata/tree/master/daemon#virtual-memory](https://github.com/netdata/netdata/tree/master/daemon#virtual-memory)

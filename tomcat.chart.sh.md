@@ -1,2 +1,2 @@
 
-> Moved to [https://docs.netdata.cloud/collectors/charts.d.plugin/tomcat](https://docs.netdata.cloud/collectors/charts.d.plugin/tomcat)
+> Moved to [https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/tomcat](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/tomcat)

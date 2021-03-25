@@ -1,3 +1,3 @@
 
-> Moved to [https://docs.netdata.cloud/health/notifications](https://docs.netdata.cloud/health/notifications)
+> Moved to [https://github.com/netdata/netdata/tree/master/health/notifications](https://github.com/netdata/netdata/tree/master/health/notifications)
 

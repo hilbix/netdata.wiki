@@ -1,2 +1,2 @@
 
-> Moved to [https://docs.netdata.cloud/collectors/node.d.plugin](https://docs.netdata.cloud/collectors/node.d.plugin)
+> Moved to [https://github.com/netdata/netdata/tree/master/collectors/node.d.plugin](https://github.com/netdata/netdata/tree/master/collectors/node.d.plugin)

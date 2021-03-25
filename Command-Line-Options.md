@@ -1,2 +1,2 @@
 
-> Moved to [https://docs.netdata.cloud/daemon](https://docs.netdata.cloud/daemon#command-line-options)
+> Moved to [https://github.com/netdata/netdata/tree/master/daemon](https://github.com/netdata/netdata/tree/master/daemon#command-line-options)

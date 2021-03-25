@@ -1,2 +1,2 @@
 
-> Moved to [https://docs.netdata.cloud/collectors/charts.d.plugin/mysql](https://docs.netdata.cloud/collectors/charts.d.plugin/mysql)
+> Moved to [https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/mysql](https://github.com/netdata/netdata/tree/master/collectors/charts.d.plugin/mysql)

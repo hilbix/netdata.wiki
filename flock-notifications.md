@@ -1,4 +1,4 @@
 
-> Moved to [https://docs.netdata.cloud/health/notifications/flock](https://docs.netdata.cloud/health/notifications/flock)
+> Moved to [https://github.com/netdata/netdata/tree/master/health/notifications/flock](https://github.com/netdata/netdata/tree/master/health/notifications/flock)
 
 

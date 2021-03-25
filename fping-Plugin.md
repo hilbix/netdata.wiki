@@ -1,4 +1,4 @@
 
 
-> Moved to [https://docs.netdata.cloud/collectors/fping.plugin](https://docs.netdata.cloud/collectors/fping.plugin)
+> Moved to https://github.com/netdata/netdata/tree/master/collectors/fping.plugin
 
