@@ -28,7 +28,7 @@ I will show you how you can turn this "useless" log file, into a powerful perfor
 
 ## install [**netdata**](https://my-netdata.io/)
 
-If you haven't already, it is probably now a good time to [install **netdata**](https://github.com/netdata/netdata/wiki/Installation).
+If you haven't already, it is probably now a good time to [install **netdata**](https://github.com/hilbix/netdata/netdata/wiki/Installation).
 
 [**netdata**](https://my-netdata.io/) is a performance and health monitoring system for Linux, FreeBSD and MacOS. [**netdata**](https://my-netdata.io/) is **real-time**, meaning that everything it does is **per second**, so all the information presented, is just a second behind.
 
@@ -88,7 +88,7 @@ This is a nice view of the traffic the web server is receiving and is sending.
 
 What is important to know for this chart, is that the bandwidth used for each request and response is accounted at the time the log is written. Since [**netdata**](https://my-netdata.io/) refreshes this chart every single second, you may have unrealistic spikes is the size of the requests or responses is too big. The reason is simple: a response may have needed 1 minute to be completed, but all the bandwidth used during that minute for the specific response will be accounted at the second the log line is written.
 
-As the legend on the chart suggests, you can use FireQoS to setup QoS on the web server ports and IPs to accurately measure the bandwidth the web server is using. Actually, [there may be a few more reasons to install QoS on your servers](https://github.com/netdata/netdata/wiki/You-should-install-QoS-on-all-your-servers)...
+As the legend on the chart suggests, you can use FireQoS to setup QoS on the web server ports and IPs to accurately measure the bandwidth the web server is using. Actually, [there may be a few more reasons to install QoS on your servers](https://github.com/hilbix/netdata/netdata/wiki/You-should-install-QoS-on-all-your-servers)...
 
 ![image](https://cloud.githubusercontent.com/assets/2662304/22902266/245141d6-f23d-11e6-90f9-98729733e0da.png)
 

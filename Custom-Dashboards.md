@@ -188,7 +188,7 @@ Each chart can get data from a different netdata server. You can give per chart 
      ></div>
 ```
 
-If you have ephemeral monitoring setup ([More info here](https://github.com/netdata/netdata/wiki/Monitoring-ephemeral-nodes)) and have no direct access to the nodes dashboards, you can use the following:
+If you have ephemeral monitoring setup ([More info here](https://github.com/hilbix/netdata/netdata/wiki/Monitoring-ephemeral-nodes)) and have no direct access to the nodes dashboards, you can use the following:
 
 ```html
 <div data-netdata="unique.id"
@@ -283,7 +283,7 @@ You can select specific dimensions using this:
      ></div>
 ```
 
-netdata supports coma (` , `) or pipe (` | `) separated [simple patterns](https://github.com/netdata/netdata/wiki/Configuration#netdata-simple-patterns) for dimensions. By default it searches for both dimension IDs and dimension NAMEs. You can control the target of the match with: `data-append-options="match-ids"` or `data-append-options="match-names"`. Spaces in `data-dimensions=""` are matched in the dimension names and IDs.
+netdata supports coma (` , `) or pipe (` | `) separated [simple patterns](https://github.com/hilbix/netdata/netdata/wiki/Configuration#netdata-simple-patterns) for dimensions. By default it searches for both dimension IDs and dimension NAMEs. You can control the target of the match with: `data-append-options="match-ids"` or `data-append-options="match-names"`. Spaces in `data-dimensions=""` are matched in the dimension names and IDs.
 
 ### Chart title
 

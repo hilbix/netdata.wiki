@@ -20,7 +20,7 @@ Edit [`/etc/netdata/health_alarm_notify.conf`](https://github.com/netdata/netdat
 2. **recipients** per **role** per **notification method**
 
 
-See also [alarm actions](https://github.com/netdata/netdata/wiki/health-configuration-reference#alarm-actions).
+See also [alarm actions](https://github.com/hilbix/netdata/netdata/wiki/health-configuration-reference#alarm-actions).
 
 
 ## Testing Notifications

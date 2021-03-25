@@ -1,1 +1,1 @@
-Check [Health Configuration](https://github.com/netdata/netdata/wiki/health-monitoring#examples)
+Check [Health Configuration](https://github.com/hilbix/netdata/netdata/wiki/health-monitoring#examples)

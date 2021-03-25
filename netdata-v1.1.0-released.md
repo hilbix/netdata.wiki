@@ -4,7 +4,7 @@ Live Demo: **http://netdata.firehol.org**
 
 Full Specifications: https://github.com/netdata/netdata
 
-Wiki: https://github.com/netdata/netdata/wiki
+Wiki: https://github.com/hilbix/netdata/netdata/wiki
 
 Download v1.1.0 release packages: https://github.com/netdata/netdata/releases/tag/v1.1.0
 

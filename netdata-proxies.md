@@ -8,4 +8,4 @@ To configure a proxy, configure it as a receiving and a sending netdata at the s
 
 The sending side of a netdata proxy, connects and disconnects to the final destination of the metrics, following the same pattern of the receiving side.
 
-For a practical example see [Monitoring ephemeral nodes](https://github.com/netdata/netdata/wiki/Monitoring-ephemeral-nodes).
+For a practical example see [Monitoring ephemeral nodes](https://github.com/hilbix/netdata/netdata/wiki/Monitoring-ephemeral-nodes).

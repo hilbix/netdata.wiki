@@ -133,8 +133,8 @@ The `extra_charts` variable is a YaML list of netdata chart definitions. Each ch
 
 Please see these two links to the official netdata documentation for more information about the values:
 
-- [External plugins - charts](https://github.com/netdata/netdata/wiki/External-Plugins#chart)
-- [Chart variables](https://github.com/netdata/netdata/wiki/How-to-write-new-module#global-variables-order-and-chart)
+- [External plugins - charts](https://github.com/hilbix/netdata/netdata/wiki/External-Plugins#chart)
+- [Chart variables](https://github.com/hilbix/netdata/netdata/wiki/How-to-write-new-module#global-variables-order-and-chart)
 
 **Line definitions**
 
@@ -153,7 +153,7 @@ Each chart can define multiple lines (dimensions). A line definition is a key-va
     hidden: False
 
 Please see the following link for more information about the options and their default values:
-[External plugins - dimensions](https://github.com/netdata/netdata/wiki/External-Plugins#dimension)
+[External plugins - dimensions](https://github.com/hilbix/netdata/netdata/wiki/External-Plugins#dimension)
 
 Apart from top-level expvars, this plugin can also parse expvars stored in a multi-level map; All dicts in the resulting JSON document are then flattened to one level. Expvar names are joined together with '.' when flattening.
 

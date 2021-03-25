@@ -116,7 +116,7 @@ The format is:
 lookup: METHOD AFTER [at BEFORE] [every DURATION] [OPTIONS] [of DIMENSIONS]
 ```
 
-Everything is the same with [badges](https://github.com/netdata/netdata/wiki/Generating-Badges). In short:
+Everything is the same with [badges](https://github.com/hilbix/netdata/netdata/wiki/Generating-Badges). In short:
 
 - `METHOD` is one of `average`, `min`, `max`, `sum`, `incremental-sum`. This is required.
 

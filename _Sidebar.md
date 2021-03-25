@@ -2,7 +2,7 @@
 * [[Home]]
 * [[Why netdata]]
 * **[[Installation]]**
-* [Installation with docker](https://github.com/netdata/netdata/wiki/Install-netdata-with-Docker)
+* [Installation with docker](https://github.com/hilbix/netdata/netdata/wiki/Install-netdata-with-Docker)
 * [[Command Line Options]]
 * [[Configuration]]
 * [[Log Files]]
@@ -22,7 +22,7 @@ Special Uses
 * [[high performance netdata]]<br/>netdata public on the internet
 
 Notes on memory management
-* [Memory deduplication](https://github.com/netdata/netdata/wiki/Memory-Deduplication---Kernel-Same-Page-Merging---KSM)<br/>half netdata memory requirements
+* [Memory deduplication](https://github.com/hilbix/netdata/netdata/wiki/Memory-Deduplication---Kernel-Same-Page-Merging---KSM)<br/>half netdata memory requirements
 * [[netdata virtual memory size]]
 
 ---
@@ -40,34 +40,34 @@ Notes on memory management
 
 * [[netdata-backends]]<br/>`graphite`, `opentsdb`, `kairosdb`, `influxdb`, `elasticsearch`, `blueflood`
 * [netdata with prometheus](https://github.com/netdata/netdata/tree/master/backends/prometheus)
-* Walk Through: [netdata with prometheus and grafana](https://github.com/netdata/netdata/wiki/Netdata,-Prometheus,-and-Grafana-Stack)
+* Walk Through: [netdata with prometheus and grafana](https://github.com/hilbix/netdata/netdata/wiki/Netdata,-Prometheus,-and-Grafana-Stack)
 
 ---
 
 **Health monitoring - Alarms**
 <br/>alarms and alarm notifications in netdata
 
-* [Overview](https://github.com/netdata/netdata/wiki/health-monitoring)
-* [Reference](https://github.com/netdata/netdata/wiki/health-configuration-reference)<br/>reference for writing alarms
-* [Examples](https://github.com/netdata/netdata/wiki/health-configuration-examples)<br/>simple how-to for writing alarms
-* [Notifications Configuration](https://github.com/netdata/netdata/wiki/alarm-notifications)<br/>
-  - [web notifications](https://github.com/netdata/netdata/wiki/web-browser-notifications)
-  - [alerta.io](https://github.com/netdata/netdata/wiki/Alerta-monitoring-system)
-  - [discordapp.com](https://github.com/netdata/netdata/wiki/discord-notifications)
-  - [emails](https://github.com/netdata/netdata/wiki/email-notifications)
-  - [flock.com](https://github.com/netdata/netdata/wiki/flock-notifications)
-  - [irc](https://github.com/netdata/netdata/wiki/IRC-notifications)
-  - [kavenegar.com](https://github.com/netdata/netdata/wiki/kavenegar-notifications)
-  - [messagebird.com](https://github.com/netdata/netdata/wiki/messagebird-notifications)
-  - [pagerduty.com](https://github.com/netdata/netdata/wiki/pagerduty-notifications)
-  - [pushbullet.com](https://github.com/netdata/netdata/wiki/pushbullet-notifications)
-  - [pushover.net](https://github.com/netdata/netdata/wiki/pushover-notifications)
-  - [rocketchat](https://github.com/netdata/netdata/wiki/RocketChat-notifications)
-  - [slack.com](https://github.com/netdata/netdata/wiki/slack-notifications)
-  - [system log](https://github.com/netdata/netdata/wiki/Syslog-Notifications)
-  - [telegram.org](https://github.com/netdata/netdata/wiki/telegram-notifications)
-  - [twilio.com](https://github.com/netdata/netdata/wiki/twilio-notifications)
-  - [Amazon SNS](https://github.com/netdata/netdata/wiki/Amazon-SNS-Notifications)
+* [Overview](https://github.com/hilbix/netdata/netdata/wiki/health-monitoring)
+* [Reference](https://github.com/hilbix/netdata/netdata/wiki/health-configuration-reference)<br/>reference for writing alarms
+* [Examples](https://github.com/hilbix/netdata/netdata/wiki/health-configuration-examples)<br/>simple how-to for writing alarms
+* [Notifications Configuration](https://github.com/hilbix/netdata/netdata/wiki/alarm-notifications)<br/>
+  - [web notifications](https://github.com/hilbix/netdata/netdata/wiki/web-browser-notifications)
+  - [alerta.io](https://github.com/hilbix/netdata/netdata/wiki/Alerta-monitoring-system)
+  - [discordapp.com](https://github.com/hilbix/netdata/netdata/wiki/discord-notifications)
+  - [emails](https://github.com/hilbix/netdata/netdata/wiki/email-notifications)
+  - [flock.com](https://github.com/hilbix/netdata/netdata/wiki/flock-notifications)
+  - [irc](https://github.com/hilbix/netdata/netdata/wiki/IRC-notifications)
+  - [kavenegar.com](https://github.com/hilbix/netdata/netdata/wiki/kavenegar-notifications)
+  - [messagebird.com](https://github.com/hilbix/netdata/netdata/wiki/messagebird-notifications)
+  - [pagerduty.com](https://github.com/hilbix/netdata/netdata/wiki/pagerduty-notifications)
+  - [pushbullet.com](https://github.com/hilbix/netdata/netdata/wiki/pushbullet-notifications)
+  - [pushover.net](https://github.com/hilbix/netdata/netdata/wiki/pushover-notifications)
+  - [rocketchat](https://github.com/hilbix/netdata/netdata/wiki/RocketChat-notifications)
+  - [slack.com](https://github.com/hilbix/netdata/netdata/wiki/slack-notifications)
+  - [system log](https://github.com/hilbix/netdata/netdata/wiki/Syslog-Notifications)
+  - [telegram.org](https://github.com/hilbix/netdata/netdata/wiki/telegram-notifications)
+  - [twilio.com](https://github.com/hilbix/netdata/netdata/wiki/twilio-notifications)
+  - [Amazon SNS](https://github.com/hilbix/netdata/netdata/wiki/Amazon-SNS-Notifications)
 * [[health API calls]]
 * [[troubleshooting alarms]]
 
@@ -79,7 +79,7 @@ Notes on memory management
 ---
 
 **Monitoring Info**
-* [Monitoring web servers](https://github.com/netdata/netdata/wiki/The-spectacles-of-a-web-server-log-file)
+* [Monitoring web servers](https://github.com/hilbix/netdata/netdata/wiki/The-spectacles-of-a-web-server-log-file)
 <br/>The spectacles of a web server log file
 * [[monitoring ephemeral containers]]<br/>Use netdata to monitor **auto-scaled containers**.
 * [[monitoring systemd services]]
@@ -96,7 +96,7 @@ Notes on memory management
 ---
 
 **Data Collection**
-* **[Add more charts to netdata](https://github.com/netdata/netdata/wiki/Add-more-charts-to-netdata)**
+* **[Add more charts to netdata](https://github.com/hilbix/netdata/netdata/wiki/Add-more-charts-to-netdata)**
 * [[Internal Plugins]]
 * [[External Plugins]]
 * [[statsd]]<br/>netdata is a fully featured statsd server
